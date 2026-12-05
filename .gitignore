@@ -1,0 +1,52 @@
+# =====================================================================
+# FSDS 仓库纳管范围
+#   跟踪：训练/评估代码 · 模型权重(每个 run 仅 best.pth) · 训练日志与指标
+#         文档与图 · 数据集压缩包校验和清单(DATA.md)
+#   不跟踪：仿真软件、地图、未压缩数据集、数据集压缩包、采集临时产物
+# 详见 DATA.md
+# =====================================================================
+
+# ---- 仿真软件 / 运行环境（仅本地）----
+/Formula-Student-Driverless-Simulator/
+/install/
+/OpenPCDet/
+/1_lidar-lidar_ros2_trt/
+/.venv/
+/.tmp/
+
+# ---- 地图信息（仅本地，含上游 fsd_racetrack_dataset）----
+/maps/
+/fsd_racetrack_dataset/
+
+# ---- 未压缩数据集（仅本地；仓库只保留压缩包校验和）----
+/data/
+/dataset_*/
+
+# ---- 数据集压缩包（体积超出 GitHub 限制，本地保留，见 DATA.md）----
+*.zip
+
+# ---- 仿真采集 / 调试临时产物（仅本地）----
+/sim_capture/
+/sim_capture_belgium/
+/sim_drive/
+/sim_drive2/
+/sim_frames/
+/sim_probe/
+/sim_try/
+
+# ---- 训练中间权重：每个 run 只保留 best.pth ----
+runs/**/*.pth
+!runs/*/best.pth
+
+# ---- Python / 构建缓存 ----
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+*.swp
+*~

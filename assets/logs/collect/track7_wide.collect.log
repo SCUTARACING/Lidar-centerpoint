@@ -1,0 +1,21 @@
+[track7_wide] 0/110 pts=73212 boxes=41 far35=17
+[track7_wide] 20/110 pts=73466 boxes=19 far35=0
+[track7_wide] 40/110 pts=79280 boxes=52 far35=13
+[track7_wide] 60/110 pts=72508 boxes=29 far35=0
+[track7_wide] 80/110 pts=80376 boxes=23 far35=0
+[track7_wide] 100/110 pts=72606 boxes=24 far35=4
+[done] track7_wide: 110 frames, 3574 boxes, 747 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track7_wide] 0/110 pts=73156 boxes=40 far35=16
+[track7_wide] 20/110 pts=74767 boxes=19 far35=0
+[track7_wide] 40/110 pts=76880 boxes=54 far35=13
+[track7_wide] 60/110 pts=73617 boxes=29 far35=0
+[track7_wide] 80/110 pts=73535 boxes=21 far35=0
+[track7_wide] 100/110 pts=92550 boxes=23 far35=3
+[done] track7_wide: 110 frames, 3579 boxes, 743 boxes >=35m -> dataset_fsds_at128_2cls
+[track7_wide] 0/110 pts=73184 boxes=40 far35=16
+[track7_wide] 20/110 pts=73790 boxes=19 far35=0
+[track7_wide] 40/110 pts=79388 boxes=53 far35=14
+[track7_wide] 60/110 pts=74208 boxes=29 far35=0
+[track7_wide] 80/110 pts=73492 boxes=23 far35=0
+[track7_wide] 100/110 pts=73511 boxes=19 far35=0
+[done] track7_wide: 110 frames, 3485 boxes, 668 boxes >=35m -> dataset_fsds_at128_2cls_v2

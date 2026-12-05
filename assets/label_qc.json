@@ -1,0 +1,36 @@
+{
+ "frames": 63,
+ "boxes_ge3pts": 995,
+ "offset_median_m": [
+  0.0281,
+  0.0324
+ ],
+ "offset_p90_m": 0.0941,
+ "pts_median": 9.0,
+ "by_range": {
+  "0-10": {
+   "boxes": 517,
+   "offset_median_m": [
+    0.0281,
+    0.0333
+   ],
+   "pts_median": 37.0
+  },
+  "10-20": {
+   "boxes": 457,
+   "offset_median_m": [
+    0.0271,
+    0.032
+   ],
+   "pts_median": 5.0
+  },
+  "20-35": {
+   "boxes": 21,
+   "offset_median_m": [
+    0.0285,
+    0.0283
+   ],
+   "pts_median": 3.0
+  }
+ }
+}

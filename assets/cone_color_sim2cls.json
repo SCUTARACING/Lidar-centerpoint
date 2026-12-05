@@ -1,0 +1,147 @@
+{
+ "root": "dataset_fsds_at128_fsg",
+ "frames": 500,
+ "min_pts": 1,
+ "z_near_m": 10.0,
+ "bands": {
+  "0-10": {
+   "Cone_Blue": {
+    "boxes": 1431,
+    "npts_med": 182.0,
+    "frac_ge2pts": 1.0,
+    "i_med_med": 34.265,
+    "i_p90_med": 60.274,
+    "z_max_med": 0.299,
+    "z_mean": 0.142
+   },
+   "Cone_Yellow": {
+    "boxes": 1397,
+    "npts_med": 159.0,
+    "frac_ge2pts": 0.999,
+    "i_med_med": 35.311,
+    "i_p90_med": 44.001,
+    "z_max_med": 0.299,
+    "z_mean": 0.132
+   }
+  },
+  "10-20": {
+   "Cone_Blue": {
+    "boxes": 2030,
+    "npts_med": 27.0,
+    "frac_ge2pts": 1.0,
+    "i_med_med": 12.306,
+    "i_p90_med": 19.121,
+    "z_max_med": 0.282,
+    "z_mean": 0.143
+   },
+   "Cone_Yellow": {
+    "boxes": 2188,
+    "npts_med": 21.0,
+    "frac_ge2pts": 0.996,
+    "i_med_med": 11.042,
+    "i_p90_med": 13.352,
+    "z_max_med": 0.276,
+    "z_mean": 0.122
+   }
+  },
+  "20-35": {
+   "Cone_Blue": {
+    "boxes": 3159,
+    "npts_med": 8.0,
+    "frac_ge2pts": 0.996,
+    "i_med_med": 6.001,
+    "i_p90_med": 9.656,
+    "z_max_med": 0.261,
+    "z_mean": 0.146
+   },
+   "Cone_Yellow": {
+    "boxes": 3119,
+    "npts_med": 4.0,
+    "frac_ge2pts": 0.957,
+    "i_med_med": 6.891,
+    "i_p90_med": 7.229,
+    "z_max_med": 0.245,
+    "z_mean": 0.109
+   }
+  },
+  "35-50": {
+   "Cone_Blue": {
+    "boxes": 1217,
+    "npts_med": 3.0,
+    "frac_ge2pts": 0.952,
+    "i_med_med": 3.848,
+    "i_p90_med": 5.234,
+    "z_max_med": 0.222,
+    "z_mean": 0.15
+   },
+   "Cone_Yellow": {
+    "boxes": 893,
+    "npts_med": 2.0,
+    "frac_ge2pts": 0.731,
+    "i_med_med": 4.129,
+    "i_p90_med": 4.233,
+    "z_max_med": 0.088,
+    "z_mean": 0.112
+   }
+  },
+  ">50": {
+   "Cone_Blue": {
+    "boxes": 346,
+    "npts_med": 2.0,
+    "frac_ge2pts": 0.673,
+    "i_med_med": 2.137,
+    "i_p90_med": 3.005,
+    "z_max_med": 0.193,
+    "z_mean": 0.151
+   },
+   "Cone_Yellow": {
+    "boxes": 150,
+    "npts_med": 2.0,
+    "frac_ge2pts": 0.527,
+    "i_med_med": 2.888,
+    "i_p90_med": 2.942,
+    "z_max_med": 0.114,
+    "z_mean": 0.124
+   }
+  }
+ },
+ "z_profile": {
+  "Cone_Blue": {
+   "boxes": 1431,
+   "frac_per_bin": [
+    0.078,
+    0.109,
+    0.101,
+    0.094,
+    0.154,
+    0.14,
+    0.127,
+    0.082,
+    0.056,
+    0.048,
+    0.011
+   ]
+  },
+  "Cone_Yellow": {
+   "boxes": 1395,
+   "frac_per_bin": [
+    0.088,
+    0.126,
+    0.116,
+    0.105,
+    0.163,
+    0.135,
+    0.114,
+    0.067,
+    0.041,
+    0.036,
+    0.008
+   ]
+  }
+ },
+ "separation": {
+  "i_med_blue": 34.265,
+  "i_med_yellow": 35.311,
+  "ratio_yellow_over_blue": 1.031
+ }
+}

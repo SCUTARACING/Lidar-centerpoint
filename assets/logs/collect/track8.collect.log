@@ -1,0 +1,30 @@
+[track8] 0/180 pts=74400 boxes=21 far35=0
+[track8] 20/180 pts=73923 boxes=30 far35=0
+[track8] 40/180 pts=71576 boxes=28 far35=2
+[track8] 60/180 pts=76199 boxes=60 far35=5
+[track8] 80/180 pts=73318 boxes=54 far35=6
+[track8] 100/180 pts=73200 boxes=31 far35=0
+[track8] 120/180 pts=73541 boxes=17 far35=0
+[track8] 140/180 pts=90155 boxes=57 far35=8
+[track8] 160/180 pts=73325 boxes=28 far35=0
+[done] track8: 180 frames, 7451 boxes, 813 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track8] 0/180 pts=73791 boxes=21 far35=0
+[track8] 20/180 pts=88792 boxes=30 far35=0
+[track8] 40/180 pts=73027 boxes=28 far35=1
+[track8] 60/180 pts=73145 boxes=57 far35=3
+[track8] 80/180 pts=79144 boxes=52 far35=5
+[track8] 100/180 pts=73974 boxes=30 far35=0
+[track8] 120/180 pts=72143 boxes=17 far35=0
+[track8] 140/180 pts=74285 boxes=64 far35=12
+[track8] 160/180 pts=74205 boxes=26 far35=0
+[done] track8: 180 frames, 7503 boxes, 802 boxes >=35m -> dataset_fsds_at128_2cls
+[track8] 0/180 pts=73579 boxes=21 far35=0
+[track8] 20/180 pts=73298 boxes=29 far35=0
+[track8] 40/180 pts=74141 boxes=32 far35=4
+[track8] 60/180 pts=73750 boxes=64 far35=4
+[track8] 80/180 pts=74086 boxes=54 far35=7
+[track8] 100/180 pts=73446 boxes=30 far35=0
+[track8] 120/180 pts=73430 boxes=18 far35=0
+[track8] 140/180 pts=74354 boxes=59 far35=9
+[track8] 160/180 pts=74249 boxes=28 far35=0
+[done] track8: 180 frames, 7494 boxes, 793 boxes >=35m -> dataset_fsds_at128_2cls_v2

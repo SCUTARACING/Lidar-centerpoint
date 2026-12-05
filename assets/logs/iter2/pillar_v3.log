@@ -1,0 +1,8 @@
+[device] cuda:1 = NVIDIA GeForce RTX 5060 Laptop GPU (sm_120)
+[data] train=2900 val=1220
+[model] pillar, params 8.63 M
+/home/furina-de-fountain/Document/GitHub/FSDS/pipeline/pillar_v3.py:55: UserWarning: index_reduce() is in beta and the API may change at any time. (Triggered internally at /pytorch/aten/src/ATen/native/cuda/Indexing.cu:1454.)
+  mx.index_reduce_(0, idx, values, "amax", include_self=True)
+[ep 01] loss=2.347 (93s)
+[ep 02] loss=0.970 (92s) | sim F1=0.996 | 20-35=0.999 35-50=0.989 50-75=0.993 || real F1=0.602
+[ep 03] loss=0.962 (91s)

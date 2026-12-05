@@ -1,0 +1,38 @@
+{
+ "ckpt": "runs/scn_color_fsg/best.pth",
+ "epoch": 24,
+ "num_classes": 2,
+ "classes": [
+  "Cone_Blue",
+  "Cone_Yellow"
+ ],
+ "deploy_score_threshold": 0.4,
+ "postprocess": "per-class distance NMS (0.45 m), cap 83 per frame",
+ "eval": {
+  "sim_unseen_tracks": {
+   "f1": 0.982,
+   "precision": 0.981,
+   "recall": 0.984,
+   "color_acc": 0.964
+  },
+  "real_labels": {
+   "f1": 0.897,
+   "precision": 0.86,
+   "recall": 0.936,
+   "color_acc": 0.976,
+   "color_by_band": {
+    "0-10": 0.975,
+    "10-20": 0.976,
+    "20-35": 0.966
+   }
+  },
+  "real_map_gt_class_agnostic": {
+   "f1": 0.8584,
+   "precision": 0.916,
+   "recall": 0.808,
+   "20-35": 0.426,
+   "effective_range_m": 20
+  }
+ },
+ "note": "2 类模型颜色能力 0.976，但检测/远距离低于单类 v2（0.892 / 0.800）；部署需按类别分别做 NMS 与上限"
+}

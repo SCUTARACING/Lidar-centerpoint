@@ -1,0 +1,62 @@
+/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: MIT License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  self._finalize_license_expression()
+running build_ext
+[1/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/AppleMetalImpl/AppleMetalImpl_hello.cc.o
+[2/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/core_cc_pybind_main/core_cc_pybind_main.cc.o
+[3/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/PyBindAppleMetalImpl/PyBindAppleMetalImpl_bind_AppleMetalImpl.cc.o
+[4/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/PyBindTensorViewBind/PyBindTensorViewBind_bind_TensorViewBind.cc.o
+[5/42] [GCC][c++/pch]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/include/csrc/arrayref/ArrayPtr.h.gch
+/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/include/csrc/arrayref/ArrayPtr.h:1:9: warning: #pragma once in main file
+    1 | #pragma once
+      |         ^~~~
+[6/42] [GCC][c++/pch]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/include/tensorview_bind/TensorViewBind.h.gch
+/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/include/tensorview_bind/TensorViewBind.h:1:9: warning: #pragma once in main file
+    1 | #pragma once
+      |         ^~~~
+[7/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/PyBindArrayPtr/PyBindArrayPtr_bind_ArrayPtr.cc.o
+[8/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___isub__.cc.o
+[9/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_access_size.cc.o
+[10/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___getitem__.cc.o
+[11/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_byte_length.cc.o
+[12/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___iadd__.cc.o
+[13/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_num_access.cc.o
+[14/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_change_access_size.cc.o
+[15/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___setitem__.cc.o
+[16/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_offset.cc.o
+[17/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_clear.cc.o
+[18/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_ArrayPtr.cc.o
+[19/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_copy.cc.o
+[20/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___sub__.cc.o
+[21/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_access_offset.cc.o
+[22/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind__compile_test.cc.o
+[23/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___add__.cc.o
+[24/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_data.cc.o
+[25/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_length.cc.o
+[26/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_shadow_copy.cc.o
+[27/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_change_access_byte_size.cc.o
+[28/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr___repr__.cc.o
+[29/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_hello.cc.o
+[30/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_get_meta_data.cc.o
+[31/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_check_smem_bank_conflicit.cc.o
+[32/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_nvrtc_params.cc.o
+[33/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_gemm_params.cc.o
+[34/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_gemm_algo_desp.cc.o
+[35/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_conv_params.cc.o
+[36/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_run_nvrtc_conv_kernel.cc.o
+[37/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_conv_algo_desp.cc.o
+[38/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_run_nvrtc_gemm_kernel.cc.o
+[39/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_enums.cc.o
+[40/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/csrc/arrayref/ArrayPtr/ArrayPtr_astype.cc.o
+[41/42] [GCC][c++]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/src/tensorview_bind/TensorViewBind/TensorViewBind_bind_tensorview.cc.o
+[42/42] [GCC][Link]/tmp/cumm_src/cumm-0.7.11/build/temp.linux-x86_64-cpython-312/cumm/build/core_cc/core_cc.cpython-312-x86_64-linux-gnu.so

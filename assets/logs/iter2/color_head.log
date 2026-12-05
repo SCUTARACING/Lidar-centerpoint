@@ -1,0 +1,35 @@
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:51: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  _TORCH_CUSTOM_FWD = amp.custom_fwd(cast_inputs=torch.float16)
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:101: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:167: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:247: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:336: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:373: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:393: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:416: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/torch/cuda/__init__.py:230: UserWarning: 
+NVIDIA GeForce RTX 5060 Laptop GPU with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA GeForce RTX 5060 Laptop GPU GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+[device] cuda:0 = NVIDIA RTX 2000 Ada Generation (sm_89)
+[det] runs/scn_v2/best.pth epoch=22 (frozen)
+[data] train=2900 val_sim=1090 val_real=130
+[baseline] real det F1=0.5768 P=0.4063 R=0.9941 color=0.489 (head untrained, 颜色应接近随机)
+[ep 01] loss=2.3076 (43s) | sim color=0.555 detF1=0.969 | real color=0.519 detF1=0.577
+[ep 02] loss=0.6008 (43s) | sim color=0.490 detF1=0.969 | real color=0.489 detF1=0.577
+[ep 03] loss=0.5273 (43s) | sim color=0.589 detF1=0.969 | real color=0.522 detF1=0.577
+[ep 04] loss=0.5106 (43s) | sim color=0.585 detF1=0.969 | real color=0.534 detF1=0.577
+[ep 05] loss=0.4978 (44s) | sim color=0.591 detF1=0.968 | real color=0.522 detF1=0.577
+[ep 06] loss=0.5009 (44s) | sim color=0.587 detF1=0.969 | real color=0.529 detF1=0.576
+[ep 07] loss=0.4985 (51s) | sim color=0.580 detF1=0.969 | real color=0.536 detF1=0.576
+[ep 08] loss=0.4904 (65s) | sim color=0.584 detF1=0.969 | real color=0.534 detF1=0.577
+[done] best real color acc=0.536 -> runs/color_head/best.pth

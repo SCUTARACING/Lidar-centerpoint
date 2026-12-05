@@ -1,0 +1,4 @@
+Using pip 26.3 from /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/pip (python 3.12)
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+ERROR: Could not find a version that satisfies the requirement cumm==0.7.11 (from versions: 0.1.0)
+ERROR: No matching distribution found for cumm==0.7.11

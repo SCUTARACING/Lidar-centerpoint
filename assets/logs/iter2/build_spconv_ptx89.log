@@ -1,0 +1,334 @@
+Using pip 26.3 from /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/pip (python 3.12)
+Processing /tmp/spconv_src
+  Preparing metadata (pyproject.toml): started
+  Running command Preparing metadata (pyproject.toml)
+  running dist_info
+  creating /tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info
+  writing /tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/dependency_links.txt
+  writing requirements to /tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/requires.txt
+  writing top-level names to /tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/SOURCES.txt'
+  adding license file 'LICENSE'
+  writing manifest file '/tmp/pip-modern-metadata-fjyvmnfr/spconv.egg-info/SOURCES.txt'
+  creating '/tmp/pip-modern-metadata-fjyvmnfr/spconv-2.3.8.dist-info'
+  Preparing metadata (pyproject.toml): finished with status 'done'
+  /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/setuptools/dist.py:759: BuildBackendWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: Apache Software License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+Building wheels for collected packages: spconv
+  Building wheel for spconv (pyproject.toml): started
+  Running command Building wheel for spconv (pyproject.toml)
+  running bdist_wheel
+  running build
+  running build_py
+  creating build/lib/spconv
+  copying spconv/algocore.py -> build/lib/spconv
+  copying spconv/debug_utils.py -> build/lib/spconv
+  copying spconv/test_utils.py -> build/lib/spconv
+  copying spconv/cppconstants.py -> build/lib/spconv
+  copying spconv/algo.py -> build/lib/spconv
+  copying spconv/__version__.py -> build/lib/spconv
+  copying spconv/constants.py -> build/lib/spconv
+  copying spconv/core.py -> build/lib/spconv
+  copying spconv/tools.py -> build/lib/spconv
+  copying spconv/__init__.py -> build/lib/spconv
+  copying spconv/build.py -> build/lib/spconv
+  creating build/lib/spconv/pytorch
+  copying spconv/pytorch/utils.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/modules.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/hash.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/cppcore.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/ops.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/pool.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/identity.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/constants.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/core.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/__init__.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/functional.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/spatial.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/tables.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/interpreter.py -> build/lib/spconv/pytorch
+  copying spconv/pytorch/conv.py -> build/lib/spconv/pytorch
+  creating build/lib/spconv/utils
+  copying spconv/utils/__init__.py -> build/lib/spconv/utils
+  creating build/lib/spconv/benchmark
+  copying spconv/benchmark/__main__.py -> build/lib/spconv/benchmark
+  copying spconv/benchmark/core.py -> build/lib/spconv/benchmark
+  copying spconv/benchmark/__init__.py -> build/lib/spconv/benchmark
+  copying spconv/benchmark/basic.py -> build/lib/spconv/benchmark
+  creating build/lib/spconv/gencode
+  copying spconv/gencode/__main__.py -> build/lib/spconv/gencode
+  copying spconv/gencode/__init__.py -> build/lib/spconv/gencode
+  creating build/lib/spconv/csrc
+  copying spconv/csrc/__init__.py -> build/lib/spconv/csrc
+  creating build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/fuse_mapping.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/utils.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/graph.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/fake_q.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/modules.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/backend_cfg.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/core.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/__init__.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/qmapping.py -> build/lib/spconv/pytorch/quantization
+  copying spconv/pytorch/quantization/interpreter.py -> build/lib/spconv/pytorch/quantization
+  creating build/lib/spconv/pytorch/quantization/intrinsic
+  copying spconv/pytorch/quantization/intrinsic/modules.py -> build/lib/spconv/pytorch/quantization/intrinsic
+  copying spconv/pytorch/quantization/intrinsic/__init__.py -> build/lib/spconv/pytorch/quantization/intrinsic
+  creating build/lib/spconv/pytorch/quantization/quantized
+  copying spconv/pytorch/quantization/quantized/__init__.py -> build/lib/spconv/pytorch/quantization/quantized
+  copying spconv/pytorch/quantization/quantized/reference.py -> build/lib/spconv/pytorch/quantization/quantized
+  copying spconv/pytorch/quantization/quantized/conv.py -> build/lib/spconv/pytorch/quantization/quantized
+  creating build/lib/spconv/pytorch/quantization/intrinsic/quantized
+  copying spconv/pytorch/quantization/intrinsic/quantized/conv_relu.py -> build/lib/spconv/pytorch/quantization/intrinsic/quantized
+  copying spconv/pytorch/quantization/intrinsic/quantized/__init__.py -> build/lib/spconv/pytorch/quantization/intrinsic/quantized
+  creating build/lib/spconv/pytorch/quantization/intrinsic/qat
+  copying spconv/pytorch/quantization/intrinsic/qat/modules.py -> build/lib/spconv/pytorch/quantization/intrinsic/qat
+  copying spconv/pytorch/quantization/intrinsic/qat/__init__.py -> build/lib/spconv/pytorch/quantization/intrinsic/qat
+  creating build/lib/spconv/csrc/utils
+  copying spconv/csrc/utils/pcc.py -> build/lib/spconv/csrc/utils
+  copying spconv/csrc/utils/boxops.py -> build/lib/spconv/csrc/utils
+  copying spconv/csrc/utils/launch.py -> build/lib/spconv/csrc/utils
+  copying spconv/csrc/utils/__init__.py -> build/lib/spconv/csrc/utils
+  creating build/lib/spconv/csrc/hash
+  copying spconv/csrc/hash/core.py -> build/lib/spconv/csrc/hash
+  copying spconv/csrc/hash/__init__.py -> build/lib/spconv/csrc/hash
+  creating build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/convops.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/cpu_core.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/maxpool.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/alloc.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/gather.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/indices.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/__init__.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/pointops.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/all.py -> build/lib/spconv/csrc/sparse
+  copying spconv/csrc/sparse/inference.py -> build/lib/spconv/csrc/sparse
+  running egg_info
+  writing spconv.egg-info/PKG-INFO
+  writing dependency_links to spconv.egg-info/dependency_links.txt
+  writing requirements to spconv.egg-info/requires.txt
+  writing top-level names to spconv.egg-info/top_level.txt
+  reading manifest file 'spconv.egg-info/SOURCES.txt'
+  adding license file 'LICENSE'
+  writing manifest file 'spconv.egg-info/SOURCES.txt'
+  installing to build/bdist.linux-x86_64/wheel
+  running install
+  running install_lib
+  creating build/bdist.linux-x86_64/wheel
+  creating build/bdist.linux-x86_64/wheel/spconv
+  copying build/lib/spconv/algocore.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/debug_utils.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/test_utils.py -> build/bdist.linux-x86_64/wheel/./spconv
+  creating build/bdist.linux-x86_64/wheel/spconv/pytorch
+  copying build/lib/spconv/pytorch/utils.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/hash.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/cppcore.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/ops.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/pool.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/fuse_mapping.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/utils.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/intrinsic
+  creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/intrinsic/quantized
+  copying build/lib/spconv/pytorch/quantization/intrinsic/quantized/conv_relu.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/quantized
+  copying build/lib/spconv/pytorch/quantization/intrinsic/quantized/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/quantized
+  copying build/lib/spconv/pytorch/quantization/intrinsic/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic
+  copying build/lib/spconv/pytorch/quantization/intrinsic/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic
+  creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/intrinsic/qat
+  copying build/lib/spconv/pytorch/quantization/intrinsic/qat/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/qat
+  copying build/lib/spconv/pytorch/quantization/intrinsic/qat/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/qat
+  copying build/lib/spconv/pytorch/quantization/graph.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/fake_q.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/quantized
+  copying build/lib/spconv/pytorch/quantization/quantized/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/quantized
+  copying build/lib/spconv/pytorch/quantization/quantized/reference.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/quantized
+  copying build/lib/spconv/pytorch/quantization/quantized/conv.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/quantized
+  copying build/lib/spconv/pytorch/quantization/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/backend_cfg.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/core.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/qmapping.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/quantization/interpreter.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+  copying build/lib/spconv/pytorch/identity.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/constants.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/core.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/functional.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/spatial.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/tables.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/interpreter.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/pytorch/conv.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+  copying build/lib/spconv/cppconstants.py -> build/bdist.linux-x86_64/wheel/./spconv
+  creating build/bdist.linux-x86_64/wheel/spconv/utils
+  copying build/lib/spconv/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/utils
+  creating build/bdist.linux-x86_64/wheel/spconv/benchmark
+  copying build/lib/spconv/benchmark/__main__.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+  copying build/lib/spconv/benchmark/core.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+  copying build/lib/spconv/benchmark/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+  copying build/lib/spconv/benchmark/basic.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+  copying build/lib/spconv/algo.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/__version__.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/constants.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/core.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/tools.py -> build/bdist.linux-x86_64/wheel/./spconv
+  copying build/lib/spconv/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv
+  creating build/bdist.linux-x86_64/wheel/spconv/gencode
+  copying build/lib/spconv/gencode/__main__.py -> build/bdist.linux-x86_64/wheel/./spconv/gencode
+  copying build/lib/spconv/gencode/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/gencode
+  copying build/lib/spconv/build.py -> build/bdist.linux-x86_64/wheel/./spconv
+  creating build/bdist.linux-x86_64/wheel/spconv/csrc
+  creating build/bdist.linux-x86_64/wheel/spconv/csrc/utils
+  copying build/lib/spconv/csrc/utils/pcc.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+  copying build/lib/spconv/csrc/utils/boxops.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+  copying build/lib/spconv/csrc/utils/launch.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+  copying build/lib/spconv/csrc/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+  creating build/bdist.linux-x86_64/wheel/spconv/csrc/hash
+  copying build/lib/spconv/csrc/hash/core.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/hash
+  copying build/lib/spconv/csrc/hash/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/hash
+  copying build/lib/spconv/csrc/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc
+  creating build/bdist.linux-x86_64/wheel/spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/convops.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/cpu_core.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/maxpool.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/alloc.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/gather.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/indices.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/pointops.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/all.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  copying build/lib/spconv/csrc/sparse/inference.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+  running install_egg_info
+  Copying spconv.egg-info to build/bdist.linux-x86_64/wheel/./spconv-2.3.8-py3.12.egg-info
+  running install_scripts
+  creating build/bdist.linux-x86_64/wheel/spconv-2.3.8.dist-info/WHEEL
+  creating '/tmp/pip-ephem-wheel-cache-suipm7in/wheels/cd/2e/c6/0acb49a38d78f549ebc7148846f2f830abac5c28da9ca4963c/tmp0kk5bc0b/.tmp-rta6zjx3/spconv-2.3.8-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+  adding 'spconv/__init__.py'
+  adding 'spconv/__version__.py'
+  adding 'spconv/algo.py'
+  adding 'spconv/algocore.py'
+  adding 'spconv/build.py'
+  adding 'spconv/constants.py'
+  adding 'spconv/core.py'
+  adding 'spconv/cppconstants.py'
+  adding 'spconv/debug_utils.py'
+  adding 'spconv/test_utils.py'
+  adding 'spconv/tools.py'
+  adding 'spconv/benchmark/__init__.py'
+  adding 'spconv/benchmark/__main__.py'
+  adding 'spconv/benchmark/basic.py'
+  adding 'spconv/benchmark/core.py'
+  adding 'spconv/csrc/__init__.py'
+  adding 'spconv/csrc/hash/__init__.py'
+  adding 'spconv/csrc/hash/core.py'
+  adding 'spconv/csrc/sparse/__init__.py'
+  adding 'spconv/csrc/sparse/all.py'
+  adding 'spconv/csrc/sparse/alloc.py'
+  adding 'spconv/csrc/sparse/convops.py'
+  adding 'spconv/csrc/sparse/cpu_core.py'
+  adding 'spconv/csrc/sparse/gather.py'
+  adding 'spconv/csrc/sparse/indices.py'
+  adding 'spconv/csrc/sparse/inference.py'
+  adding 'spconv/csrc/sparse/maxpool.py'
+  adding 'spconv/csrc/sparse/pointops.py'
+  adding 'spconv/csrc/utils/__init__.py'
+  adding 'spconv/csrc/utils/boxops.py'
+  adding 'spconv/csrc/utils/launch.py'
+  adding 'spconv/csrc/utils/pcc.py'
+  adding 'spconv/gencode/__init__.py'
+  adding 'spconv/gencode/__main__.py'
+  adding 'spconv/pytorch/__init__.py'
+  adding 'spconv/pytorch/constants.py'
+  adding 'spconv/pytorch/conv.py'
+  adding 'spconv/pytorch/core.py'
+  adding 'spconv/pytorch/cppcore.py'
+  adding 'spconv/pytorch/functional.py'
+  adding 'spconv/pytorch/hash.py'
+  adding 'spconv/pytorch/identity.py'
+  adding 'spconv/pytorch/interpreter.py'
+  adding 'spconv/pytorch/modules.py'
+  adding 'spconv/pytorch/ops.py'
+  adding 'spconv/pytorch/pool.py'
+  adding 'spconv/pytorch/spatial.py'
+  adding 'spconv/pytorch/tables.py'
+  adding 'spconv/pytorch/utils.py'
+  adding 'spconv/pytorch/quantization/__init__.py'
+  adding 'spconv/pytorch/quantization/backend_cfg.py'
+  adding 'spconv/pytorch/quantization/core.py'
+  adding 'spconv/pytorch/quantization/fake_q.py'
+  adding 'spconv/pytorch/quantization/fuse_mapping.py'
+  adding 'spconv/pytorch/quantization/graph.py'
+  adding 'spconv/pytorch/quantization/interpreter.py'
+  adding 'spconv/pytorch/quantization/modules.py'
+  adding 'spconv/pytorch/quantization/qmapping.py'
+  adding 'spconv/pytorch/quantization/utils.py'
+  adding 'spconv/pytorch/quantization/intrinsic/__init__.py'
+  adding 'spconv/pytorch/quantization/intrinsic/modules.py'
+  adding 'spconv/pytorch/quantization/intrinsic/qat/__init__.py'
+  adding 'spconv/pytorch/quantization/intrinsic/qat/modules.py'
+  adding 'spconv/pytorch/quantization/intrinsic/quantized/__init__.py'
+  adding 'spconv/pytorch/quantization/intrinsic/quantized/conv_relu.py'
+  adding 'spconv/pytorch/quantization/quantized/__init__.py'
+  adding 'spconv/pytorch/quantization/quantized/conv.py'
+  adding 'spconv/pytorch/quantization/quantized/reference.py'
+  adding 'spconv/utils/__init__.py'
+  adding 'spconv-2.3.8.dist-info/licenses/LICENSE'
+  adding 'spconv-2.3.8.dist-info/METADATA'
+  adding 'spconv-2.3.8.dist-info/WHEEL'
+  adding 'spconv-2.3.8.dist-info/top_level.txt'
+  adding 'spconv-2.3.8.dist-info/RECORD'
+  removing build/bdist.linux-x86_64/wheel
+  Building wheel for spconv (pyproject.toml): finished with status 'done'
+  /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/setuptools/dist.py:759: BuildBackendWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: Apache Software License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  Created wheel for spconv: filename=spconv-2.3.8-py3-none-any.whl size=180347 sha256=1b576336fcd812225517db7747bc1699a13a99bf9aa8872eae762c31b1eed439
+  Stored in directory: /tmp/pip-ephem-wheel-cache-suipm7in/wheels/cd/2e/c6/0acb49a38d78f549ebc7148846f2f830abac5c28da9ca4963c
+Successfully built spconv
+Installing collected packages: spconv
+  Attempting uninstall: spconv
+    Found existing installation: spconv 2.3.8
+    Uninstalling spconv-2.3.8:
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv-2.3.8.dist-info/
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/__init__.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/__pycache__/
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/__version__.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/algo.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/algocore.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/benchmark/
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/build.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/constants.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/core.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/cppconstants.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/csrc/
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/debug_utils.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/gencode/
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/pytorch/
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/test_utils.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/tools.py
+      Removing file or directory /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/spconv/utils/
+      Successfully uninstalled spconv-2.3.8
+Successfully installed spconv-2.3.8

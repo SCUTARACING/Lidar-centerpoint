@@ -1,0 +1,105 @@
+{
+ "real": {
+  "root": "dataset_kitti_1cls_v2",
+  "frames": 613,
+  "boxes": 15961,
+  "0-10": {
+   "boxes": 4801,
+   "share": 0.301,
+   "pts_median": 38.0,
+   "pts_mean": 92.4,
+   "visible_ge1": 0.997,
+   "visible_ge2": 0.994,
+   "visible_ge4": 0.985,
+   "zero": 0.003
+  },
+  "10-20": {
+   "boxes": 8930,
+   "share": 0.559,
+   "pts_median": 3.0,
+   "pts_mean": 3.5,
+   "visible_ge1": 0.889,
+   "visible_ge2": 0.737,
+   "visible_ge4": 0.43,
+   "zero": 0.111
+  },
+  "20-35": {
+   "boxes": 2222,
+   "share": 0.139,
+   "pts_median": 1.0,
+   "pts_mean": 1.2,
+   "visible_ge1": 0.749,
+   "visible_ge2": 0.305,
+   "visible_ge4": 0.026,
+   "zero": 0.251
+  },
+  "35-50": {
+   "boxes": 8,
+   "share": 0.001,
+   "pts_median": 0.5,
+   "pts_mean": 0.5,
+   "visible_ge1": 0.5,
+   "visible_ge2": 0.0,
+   "visible_ge4": 0.0,
+   "zero": 0.5
+  },
+  "50-75": {
+   "boxes": 0
+  }
+ },
+ "sim": {
+  "root": "dataset_fsds_at128",
+  "frames": 3490,
+  "boxes": 124279,
+  "0-10": {
+   "boxes": 20891,
+   "share": 0.168,
+   "pts_median": 129.0,
+   "pts_mean": 216.4,
+   "visible_ge1": 1.0,
+   "visible_ge2": 1.0,
+   "visible_ge4": 0.999,
+   "zero": 0.0
+  },
+  "10-20": {
+   "boxes": 31246,
+   "share": 0.251,
+   "pts_median": 19.0,
+   "pts_mean": 21.9,
+   "visible_ge1": 1.0,
+   "visible_ge2": 1.0,
+   "visible_ge4": 0.997,
+   "zero": 0.0
+  },
+  "20-35": {
+   "boxes": 44588,
+   "share": 0.359,
+   "pts_median": 6.0,
+   "pts_mean": 6.8,
+   "visible_ge1": 1.0,
+   "visible_ge2": 0.992,
+   "visible_ge4": 0.9,
+   "zero": 0.0
+  },
+  "35-50": {
+   "boxes": 19007,
+   "share": 0.153,
+   "pts_median": 3.0,
+   "pts_mean": 2.7,
+   "visible_ge1": 0.999,
+   "visible_ge2": 0.876,
+   "visible_ge4": 0.167,
+   "zero": 0.001
+  },
+  "50-75": {
+   "boxes": 8547,
+   "share": 0.069,
+   "pts_median": 1.0,
+   "pts_mean": 1.5,
+   "visible_ge1": 0.997,
+   "visible_ge2": 0.41,
+   "visible_ge4": 0.005,
+   "zero": 0.003
+  }
+ }
+}

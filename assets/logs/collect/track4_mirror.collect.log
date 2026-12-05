@@ -1,0 +1,21 @@
+[track4_mirror] 0/110 pts=74400 boxes=50 far35=6
+[track4_mirror] 20/110 pts=74403 boxes=94 far35=58
+[track4_mirror] 40/110 pts=73469 boxes=40 far35=0
+[track4_mirror] 60/110 pts=72793 boxes=29 far35=1
+[track4_mirror] 80/110 pts=73784 boxes=27 far35=1
+[track4_mirror] 100/110 pts=74113 boxes=63 far35=19
+[done] track4_mirror: 110 frames, 4204 boxes, 1004 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track4_mirror] 0/110 pts=73039 boxes=50 far35=6
+[track4_mirror] 20/110 pts=74096 boxes=75 far35=47
+[track4_mirror] 40/110 pts=73301 boxes=44 far35=0
+[track4_mirror] 60/110 pts=73684 boxes=27 far35=0
+[track4_mirror] 80/110 pts=72256 boxes=33 far35=5
+[track4_mirror] 100/110 pts=74878 boxes=58 far35=13
+[done] track4_mirror: 110 frames, 4185 boxes, 978 boxes >=35m -> dataset_fsds_at128_2cls
+[track4_mirror] 0/110 pts=74245 boxes=50 far35=6
+[track4_mirror] 20/110 pts=74161 boxes=92 far35=52
+[track4_mirror] 40/110 pts=76073 boxes=44 far35=0
+[track4_mirror] 60/110 pts=85154 boxes=29 far35=1
+[track4_mirror] 80/110 pts=76221 boxes=32 far35=4
+[track4_mirror] 100/110 pts=74779 boxes=64 far35=20
+[done] track4_mirror: 110 frames, 4189 boxes, 963 boxes >=35m -> dataset_fsds_at128_2cls_v2

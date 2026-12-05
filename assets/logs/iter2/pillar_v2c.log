@@ -1,0 +1,15 @@
+[device] cuda:1 = NVIDIA GeForce RTX 5060 Laptop GPU (sm_120)
+[data] train=2900 val=1220
+[init] loaded runs/pillar_v2b/best.pth (epoch 2)
+[model] pillar, params 0.90 M
+[ep 01] loss=0.387 (67s)
+[ep 02] loss=0.399 (66s) | sim F1=0.885 | 20-35=0.976 35-50=0.964 50-75=0.909 || real F1=0.582
+[ep 03] loss=0.371 (71s)
+[ep 04] loss=0.353 (89s) | sim F1=0.662 | 20-35=0.791 35-50=0.934 50-75=0.826 || real F1=0.567
+[ep 05] loss=0.325 (95s)
+[ep 06] loss=0.307 (82s) | sim F1=0.930 | 20-35=0.969 35-50=0.918 50-75=0.732 || real F1=0.674
+[ep 07] loss=0.290 (65s)
+[ep 08] loss=0.272 (65s) | sim F1=0.800 | 20-35=0.912 35-50=0.894 50-75=0.684 || real F1=0.637
+[ep 09] loss=0.268 (64s)
+[ep 10] loss=0.260 (71s) | sim F1=0.827 | 20-35=0.920 35-50=0.817 50-75=0.517 || real F1=0.696
+[done] best F1=0.802 @ ep 6

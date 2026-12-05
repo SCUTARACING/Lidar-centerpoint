@@ -1,0 +1,44 @@
+{
+ "ckpt": "runs/scn_v2/best_ep22.pth",
+ "epoch": 22,
+ "trained_with": "--real-root dataset_kitti_1cls_v2 --dr 0 (v2: >=1 pt visibility)",
+ "deploy_score_threshold": 0.4,
+ "why": "score \u5206\u5e03\u76f8\u5bf9\u57fa\u7ebf\u6574\u4f53\u4e0a\u79fb: \u56fa\u5b9a 0.1 \u65f6 real map F1 \u53ea\u6709 0.679, 0.40 \u65f6 0.892; \u5206\u534a\u9a8c\u8bc1 (\u4e00\u534a\u5e27\u8c03\u9608\u503c/\u53e6\u4e00\u534a\u8bc4\u4f30) \u4e24\u6298\u90fd\u9009\u51fa 0.4, held-out 0.895/0.890",
+ "real_map_gt": {
+  "precision": 0.8415,
+  "recall": 0.9497,
+  "f1": 0.8923,
+  "0-10": 0.937,
+  "10-20": 0.8966,
+  "20-35": 0.8004,
+  "effective_range_m": 35.0
+ },
+ "sim_unseen_tracks": {
+  "f1": 0.987,
+  "35-50": 0.9736,
+  "50-75": 0.9019,
+  "effective_range_m": 75.0
+ },
+ "optional_per_band_threshold": {
+  "0-10": 0.5,
+  "10-20": 0.4,
+  "20-35": 0.4,
+  "35-50": 0.05,
+  "50-75": 0.05,
+  "combined_real_f1": 0.8961
+ },
+ "eval_protocol": {
+  "real_gt": "complete cone map, visible >=1 pt, match<=0.40 m",
+  "sim_match": "0.50 m",
+  "frames": {
+   "real": 130,
+   "sim": 1090
+  }
+ },
+ "baseline_for_reference": {
+  "ckpt": "runs/scn_at128/best_ep4.pth",
+  "thr": 0.1,
+  "real_map_f1": 0.809,
+  "sim_f1": 0.98
+ }
+}

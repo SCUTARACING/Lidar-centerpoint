@@ -1,0 +1,40 @@
+[track3] 0/180 pts=74045 boxes=21 far35=0
+[track3] 20/180 pts=73633 boxes=17 far35=0
+[track3] 40/180 pts=74093 boxes=13 far35=0
+[track3] 60/180 pts=74404 boxes=81 far35=31
+[track3] 80/180 pts=73841 boxes=19 far35=0
+[track3] 100/180 pts=73302 boxes=27 far35=0
+[track3] 120/180 pts=73650 boxes=16 far35=0
+[track3] 140/180 pts=73791 boxes=61 far35=27
+[track3] 160/180 pts=88614 boxes=42 far35=10
+[done] track3: 180 frames, 5987 boxes, 1212 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track3] 0/180 pts=73200 boxes=21 far35=0
+[track3] 20/180 pts=74068 boxes=17 far35=0
+[track3] 40/180 pts=74400 boxes=13 far35=0
+[track3] 60/180 pts=79603 boxes=82 far35=31
+[track3] 80/180 pts=82529 boxes=19 far35=0
+[track3] 100/180 pts=73563 boxes=27 far35=0
+[track3] 120/180 pts=73347 boxes=16 far35=0
+[track3] 140/180 pts=74044 boxes=62 far35=28
+[track3] 160/180 pts=73861 boxes=42 far35=10
+[done] track3: 180 frames, 6008 boxes, 1230 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track3] 0/180 pts=73323 boxes=21 far35=0
+[track3] 20/180 pts=73326 boxes=15 far35=0
+[track3] 40/180 pts=72267 boxes=15 far35=0
+[track3] 60/180 pts=73769 boxes=83 far35=32
+[track3] 80/180 pts=72336 boxes=22 far35=0
+[track3] 100/180 pts=72088 boxes=30 far35=0
+[track3] 120/180 pts=72394 boxes=14 far35=0
+[track3] 140/180 pts=73746 boxes=54 far35=21
+[track3] 160/180 pts=73530 boxes=43 far35=11
+[done] track3: 180 frames, 5904 boxes, 1154 boxes >=35m -> dataset_fsds_at128_2cls
+[track3] 0/180 pts=72295 boxes=21 far35=0
+[track3] 20/180 pts=73029 boxes=18 far35=0
+[track3] 40/180 pts=73092 boxes=15 far35=0
+[track3] 60/180 pts=73835 boxes=80 far35=28
+[track3] 80/180 pts=74324 boxes=19 far35=0
+[track3] 100/180 pts=68126 boxes=27 far35=0
+[track3] 120/180 pts=73861 boxes=16 far35=0
+[track3] 140/180 pts=77152 boxes=50 far35=20
+[track3] 160/180 pts=74286 boxes=37 far35=8
+[done] track3: 180 frames, 5898 boxes, 1147 boxes >=35m -> dataset_fsds_at128_2cls_v2

@@ -1,0 +1,114 @@
+[track4] 0/180 pts=74400 boxes=49 far35=6
+[track4] 20/180 pts=73526 boxes=12 far35=0
+[track4] 40/180 pts=74403 boxes=71 far35=23
+[track4] 60/180 pts=75348 boxes=58 far35=11
+[track4] 80/180 pts=73058 boxes=8 far35=0
+[track4] 100/180 pts=73659 boxes=23 far35=0
+[103] lidar err RPC connection closed
+[104] setpose err [Errno 32] Broken pipe
+[105] setpose err [Errno 32] Broken pipe
+[106] setpose err [Errno 32] Broken pipe
+[107] setpose err [Errno 32] Broken pipe
+[108] setpose err [Errno 32] Broken pipe
+[109] setpose err [Errno 32] Broken pipe
+[110] setpose err [Errno 32] Broken pipe
+[111] setpose err [Errno 32] Broken pipe
+[112] setpose err [Errno 32] Broken pipe
+[113] setpose err [Errno 32] Broken pipe
+[114] setpose err [Errno 32] Broken pipe
+[115] setpose err [Errno 32] Broken pipe
+[116] setpose err [Errno 32] Broken pipe
+[117] setpose err [Errno 32] Broken pipe
+[118] setpose err [Errno 32] Broken pipe
+[119] setpose err [Errno 32] Broken pipe
+[120] setpose err [Errno 32] Broken pipe
+[121] setpose err [Errno 32] Broken pipe
+[122] setpose err [Errno 32] Broken pipe
+[123] setpose err [Errno 32] Broken pipe
+[124] setpose err [Errno 32] Broken pipe
+[125] setpose err [Errno 32] Broken pipe
+[126] setpose err [Errno 32] Broken pipe
+[127] setpose err [Errno 32] Broken pipe
+[128] setpose err [Errno 32] Broken pipe
+[129] setpose err [Errno 32] Broken pipe
+[130] setpose err [Errno 32] Broken pipe
+[131] setpose err [Errno 32] Broken pipe
+[132] setpose err [Errno 32] Broken pipe
+[133] setpose err [Errno 32] Broken pipe
+[134] setpose err [Errno 32] Broken pipe
+[135] setpose err [Errno 32] Broken pipe
+[136] setpose err [Errno 32] Broken pipe
+[137] setpose err [Errno 32] Broken pipe
+[138] setpose err [Errno 32] Broken pipe
+[139] setpose err [Errno 32] Broken pipe
+[140] setpose err [Errno 32] Broken pipe
+[141] setpose err [Errno 32] Broken pipe
+[142] setpose err [Errno 32] Broken pipe
+[143] setpose err [Errno 32] Broken pipe
+[144] setpose err [Errno 32] Broken pipe
+[145] setpose err [Errno 32] Broken pipe
+[146] setpose err [Errno 32] Broken pipe
+[147] setpose err [Errno 32] Broken pipe
+[148] setpose err [Errno 32] Broken pipe
+[149] setpose err [Errno 32] Broken pipe
+[150] setpose err [Errno 32] Broken pipe
+[151] setpose err [Errno 32] Broken pipe
+[152] setpose err [Errno 32] Broken pipe
+[153] setpose err [Errno 32] Broken pipe
+[154] setpose err [Errno 32] Broken pipe
+[155] setpose err [Errno 32] Broken pipe
+[156] setpose err [Errno 32] Broken pipe
+[157] setpose err [Errno 32] Broken pipe
+[158] setpose err [Errno 32] Broken pipe
+[159] setpose err [Errno 32] Broken pipe
+[160] setpose err [Errno 32] Broken pipe
+[161] setpose err [Errno 32] Broken pipe
+[162] setpose err [Errno 32] Broken pipe
+[163] setpose err [Errno 32] Broken pipe
+[164] setpose err [Errno 32] Broken pipe
+[165] setpose err [Errno 32] Broken pipe
+[166] setpose err [Errno 32] Broken pipe
+[167] setpose err [Errno 32] Broken pipe
+[168] setpose err [Errno 32] Broken pipe
+[169] setpose err [Errno 32] Broken pipe
+[170] setpose err [Errno 32] Broken pipe
+[171] setpose err [Errno 32] Broken pipe
+[172] setpose err [Errno 32] Broken pipe
+[173] setpose err [Errno 32] Broken pipe
+[174] setpose err [Errno 32] Broken pipe
+[175] setpose err [Errno 32] Broken pipe
+[176] setpose err [Errno 32] Broken pipe
+[177] setpose err [Errno 32] Broken pipe
+[178] setpose err [Errno 32] Broken pipe
+[179] setpose err [Errno 32] Broken pipe
+[done] track4: 103 frames, 4087 boxes, 1111 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track4] 0/180 pts=73386 boxes=49 far35=6
+[track4] 20/180 pts=71912 boxes=12 far35=0
+[track4] 40/180 pts=69557 boxes=70 far35=22
+[track4] 60/180 pts=72947 boxes=58 far35=11
+[track4] 80/180 pts=73686 boxes=8 far35=0
+[track4] 100/180 pts=73453 boxes=23 far35=0
+[track4] 120/180 pts=71852 boxes=26 far35=0
+[track4] 140/180 pts=73705 boxes=62 far35=35
+[track4] 160/180 pts=72677 boxes=81 far35=37
+[done] track4: 180 frames, 6863 boxes, 1609 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track4] 0/180 pts=73051 boxes=49 far35=6
+[track4] 20/180 pts=72571 boxes=12 far35=0
+[track4] 40/180 pts=74309 boxes=71 far35=23
+[track4] 60/180 pts=73103 boxes=61 far35=13
+[track4] 80/180 pts=74338 boxes=8 far35=0
+[track4] 100/180 pts=71845 boxes=23 far35=0
+[track4] 120/180 pts=72367 boxes=22 far35=0
+[track4] 140/180 pts=72167 boxes=42 far35=20
+[track4] 160/180 pts=78805 boxes=77 far35=33
+[done] track4: 180 frames, 6813 boxes, 1583 boxes >=35m -> dataset_fsds_at128_2cls
+[track4] 0/180 pts=74238 boxes=49 far35=6
+[track4] 20/180 pts=72321 boxes=11 far35=0
+[track4] 40/180 pts=74046 boxes=71 far35=24
+[track4] 60/180 pts=97049 boxes=57 far35=10
+[track4] 80/180 pts=73185 boxes=8 far35=0
+[track4] 100/180 pts=74250 boxes=23 far35=0
+[track4] 120/180 pts=73282 boxes=26 far35=0
+[track4] 140/180 pts=72480 boxes=65 far35=37
+[track4] 160/180 pts=74309 boxes=77 far35=34
+[done] track4: 180 frames, 6841 boxes, 1589 boxes >=35m -> dataset_fsds_at128_2cls_v2

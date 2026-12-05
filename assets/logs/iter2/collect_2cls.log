@@ -1,0 +1,53 @@
+=== track1 poses=180 spacing=0 10:21:17
+[map done] track1 [done] track1: 180 frames, 5776 boxes, 908 boxes >=35m -> dataset_fsds_at128_2cls
+=== track2 poses=180 spacing=0 10:22:22
+[map done] track2 [done] track2: 180 frames, 6320 boxes, 1464 boxes >=35m -> dataset_fsds_at128_2cls
+=== track3 poses=180 spacing=0 10:23:28
+[map done] track3 [done] track3: 180 frames, 5904 boxes, 1154 boxes >=35m -> dataset_fsds_at128_2cls
+=== track4 poses=180 spacing=0 10:24:33
+[map done] track4 [done] track4: 180 frames, 6813 boxes, 1583 boxes >=35m -> dataset_fsds_at128_2cls
+=== track5 poses=180 spacing=0 10:25:38
+[map done] track5 [done] track5: 180 frames, 6073 boxes, 1390 boxes >=35m -> dataset_fsds_at128_2cls
+=== track6 poses=180 spacing=0 10:26:44
+[map done] track6 [done] track6: 180 frames, 6842 boxes, 1943 boxes >=35m -> dataset_fsds_at128_2cls
+=== track7 poses=180 spacing=0 10:27:49
+[map done] track7 [done] track7: 180 frames, 5854 boxes, 1132 boxes >=35m -> dataset_fsds_at128_2cls
+=== track8 poses=180 spacing=0 10:28:54
+[map done] track8 [done] track8: 180 frames, 7503 boxes, 802 boxes >=35m -> dataset_fsds_at128_2cls
+=== track9 poses=180 spacing=0 10:30:00
+[map done] track9 [done] track9: 180 frames, 6632 boxes, 1818 boxes >=35m -> dataset_fsds_at128_2cls
+=== track1_mirror poses=110 spacing=0 10:31:05
+[map done] track1_mirror [done] track1_mirror: 110 frames, 3513 boxes, 548 boxes >=35m -> dataset_fsds_at128_2cls
+=== track2_mirror poses=110 spacing=0 10:31:49
+[map done] track2_mirror [done] track2_mirror: 110 frames, 3834 boxes, 867 boxes >=35m -> dataset_fsds_at128_2cls
+=== track3_mirror poses=110 spacing=0 10:32:32
+[map done] track3_mirror [done] track3_mirror: 110 frames, 3600 boxes, 721 boxes >=35m -> dataset_fsds_at128_2cls
+=== track4_mirror poses=110 spacing=0 10:33:16
+[map done] track4_mirror [done] track4_mirror: 110 frames, 4185 boxes, 978 boxes >=35m -> dataset_fsds_at128_2cls
+=== track5_mirror poses=110 spacing=0 10:34:00
+[map done] track5_mirror [done] track5_mirror: 110 frames, 3697 boxes, 846 boxes >=35m -> dataset_fsds_at128_2cls
+=== track6_mirror poses=110 spacing=0 10:34:43
+[map done] track6_mirror [done] track6_mirror: 110 frames, 4224 boxes, 1226 boxes >=35m -> dataset_fsds_at128_2cls
+=== track7_mirror poses=110 spacing=0 10:35:27
+[map done] track7_mirror [done] track7_mirror: 110 frames, 3578 boxes, 720 boxes >=35m -> dataset_fsds_at128_2cls
+=== track8_mirror poses=110 spacing=0 10:36:11
+[map done] track8_mirror [done] track8_mirror: 110 frames, 4574 boxes, 489 boxes >=35m -> dataset_fsds_at128_2cls
+=== track9_mirror poses=110 spacing=0 10:36:54
+[map done] track9_mirror [done] track9_mirror: 110 frames, 4043 boxes, 1121 boxes >=35m -> dataset_fsds_at128_2cls
+=== track1_chicane poses=110 spacing=0 10:37:38
+[map done] track1_chicane [done] track1_chicane: 110 frames, 3517 boxes, 555 boxes >=35m -> dataset_fsds_at128_2cls
+=== track2_chicane poses=110 spacing=0 10:38:21
+[map done] track2_chicane [done] track2_chicane: 110 frames, 3846 boxes, 881 boxes >=35m -> dataset_fsds_at128_2cls
+=== track4_chicane poses=110 spacing=0 10:39:05
+[map done] track4_chicane [done] track4_chicane: 110 frames, 4146 boxes, 928 boxes >=35m -> dataset_fsds_at128_2cls
+=== track5_chicane poses=110 spacing=0 10:39:49
+[map done] track5_chicane [done] track5_chicane: 110 frames, 3675 boxes, 840 boxes >=35m -> dataset_fsds_at128_2cls
+=== track9_chicane poses=110 spacing=0 10:40:32
+[map done] track9_chicane [done] track9_chicane: 110 frames, 4033 boxes, 1117 boxes >=35m -> dataset_fsds_at128_2cls
+=== track3_wide poses=110 spacing=0 10:41:16
+[map done] track3_wide [done] track3_wide: 110 frames, 3528 boxes, 678 boxes >=35m -> dataset_fsds_at128_2cls
+=== track6_wide poses=110 spacing=0 10:41:59
+[map done] track6_wide [done] track6_wide: 110 frames, 4189 boxes, 1259 boxes >=35m -> dataset_fsds_at128_2cls
+=== track7_wide poses=110 spacing=0 10:42:43
+[map done] track7_wide [done] track7_wide: 110 frames, 3579 boxes, 743 boxes >=35m -> dataset_fsds_at128_2cls
+[all done] 10:43:27

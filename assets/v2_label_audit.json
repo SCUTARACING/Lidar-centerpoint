@@ -1,0 +1,37 @@
+{
+ "frames": 630,
+ "v1": 11817,
+ "v2": 15961,
+ "extra": 4144,
+ "extra_share": 0.2596,
+ "extra_points": {
+  "median": 1.0,
+  "mean": 0.86,
+  "le1_frac": 0.795,
+  "le2_frac": 1.0,
+  "ge4_frac": 0.0
+ },
+ "extra_range_m": {
+  "median": 19.61,
+  "ge20_frac": 0.456,
+  "ge35_frac": 0.002
+ },
+ "extra_bands": {
+  "0-10": 23,
+  "10-20": 2230,
+  "20-35": 1883,
+  "35-50": 8,
+  "50-75": 0,
+  ">75": 0
+ },
+ "extra_dist_to_nearest_v1_box_m": {
+  "median": 3.56,
+  "min": 1.16
+ },
+ "v1_points": {
+  "median": 6.0,
+  "min": 0,
+  "le2_frac": 0.19
+ },
+ "note": "extra = v2 \u6709\u65b0\u6846\u800c v1 \u6ca1\u6709; points \u7528\u90e8\u7f72\u9525\u6876\u5c3a\u5bf8 (0.23x0.23, z 0.02-0.40) \u7edf\u8ba1"
+}

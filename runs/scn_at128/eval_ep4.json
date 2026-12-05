@@ -1,0 +1,59 @@
+{
+ "sim": {
+  "0-10": {
+   "precision": 0.9896,
+   "recall": 0.9977,
+   "f1": 0.9937
+  },
+  "10-20": {
+   "precision": 0.9894,
+   "recall": 0.9988,
+   "f1": 0.9941
+  },
+  "20-35": {
+   "precision": 0.9824,
+   "recall": 0.9871,
+   "f1": 0.9847
+  },
+  "35-50": {
+   "precision": 0.9827,
+   "recall": 0.9512,
+   "f1": 0.9667
+  },
+  "50-75": {
+   "precision": 0.8906,
+   "recall": 0.8913,
+   "f1": 0.891
+  },
+  "all": {
+   "precision": 0.979,
+   "recall": 0.981,
+   "f1": 0.98
+  },
+  "effective_range_m": 75.0
+ },
+ "real": {
+  "0-10": {
+   "precision": 0.9427,
+   "recall": 0.9716,
+   "f1": 0.9569
+  },
+  "10-20": {
+   "precision": 0.6962,
+   "recall": 0.9244,
+   "f1": 0.7942
+  },
+  "20-35": {
+   "precision": 0.101,
+   "recall": 0.9775,
+   "f1": 0.1832
+  },
+  "all": {
+   "precision": 0.716,
+   "recall": 0.946,
+   "f1": 0.7406
+  },
+  "effective_range_m": 20.0
+ },
+ "note": "epoch 4 checkpoint (best_ep4.pth), score>=0.1, center dist<=0.5 m; counts from training log"
+}

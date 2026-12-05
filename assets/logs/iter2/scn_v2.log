@@ -1,0 +1,50 @@
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:51: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  _TORCH_CUSTOM_FWD = amp.custom_fwd(cast_inputs=torch.float16)
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:101: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:167: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:247: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:336: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:373: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:393: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:416: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/torch/cuda/__init__.py:230: UserWarning: 
+NVIDIA GeForce RTX 5060 Laptop GPU with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA GeForce RTX 5060 Laptop GPU GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+[device] cuda:0 = NVIDIA RTX 2000 Ada Generation (sm_89)
+[data] train=2900 val=1220 real_root=dataset_kitti_1cls_v2 dr=0.0 real_weight=1.5
+[sampler] real=500 sim=2400 expected real share=0.176
+[ep 01] loss=3.115 (154s)
+[ep 02] loss=1.373 (168s) | sim F1=0.940 P=0.891 R=0.993 | 20-35=0.946 35-50=0.911 50-75=0.773 || real F1=0.562
+[ep 03] loss=1.467 (132s)
+[ep 04] loss=1.318 (130s) | sim F1=0.973 P=0.955 R=0.992 | 20-35=0.980 35-50=0.971 50-75=0.876 || real F1=0.679
+[ep 05] loss=1.155 (130s)
+[ep 06] loss=0.991 (128s) | sim F1=0.874 P=0.780 R=0.995 | 20-35=0.903 35-50=0.896 50-75=0.726 || real F1=0.566
+[ep 07] loss=0.919 (128s)
+[ep 08] loss=0.853 (127s) | sim F1=0.940 P=0.891 R=0.995 | 20-35=0.957 35-50=0.916 50-75=0.740 || real F1=0.626
+[ep 09] loss=0.837 (126s)
+[ep 10] loss=0.797 (124s) | sim F1=0.855 P=0.750 R=0.995 | 20-35=0.887 35-50=0.825 50-75=0.611 || real F1=0.574
+[ep 11] loss=0.785 (124s)
+[ep 12] loss=0.784 (126s) | sim F1=0.950 P=0.908 R=0.995 | 20-35=0.960 35-50=0.939 50-75=0.824 || real F1=0.684
+[ep 13] loss=0.778 (125s)
+[ep 14] loss=0.745 (125s) | sim F1=0.891 P=0.807 R=0.995 | 20-35=0.914 35-50=0.920 50-75=0.775 || real F1=0.634
+[ep 15] loss=0.758 (125s)
+[ep 16] loss=0.719 (124s) | sim F1=0.932 P=0.877 R=0.995 | 20-35=0.944 35-50=0.938 50-75=0.809 || real F1=0.623
+[ep 17] loss=0.728 (123s)
+[ep 18] loss=0.727 (123s) | sim F1=0.968 P=0.942 R=0.995 | 20-35=0.972 35-50=0.968 50-75=0.867 || real F1=0.699
+[ep 19] loss=0.697 (124s)
+[ep 20] loss=0.704 (124s) | sim F1=0.961 P=0.928 R=0.995 | 20-35=0.962 35-50=0.958 50-75=0.863 || real F1=0.667
+[ep 21] loss=0.697 (123s)
+[ep 22] loss=0.684 (124s) | sim F1=0.969 P=0.944 R=0.995 | 20-35=0.972 35-50=0.968 50-75=0.879 || real F1=0.726
+[ep 23] loss=0.673 (124s)
+[ep 24] loss=0.670 (124s) | sim F1=0.965 P=0.937 R=0.995 | 20-35=0.968 35-50=0.964 50-75=0.876 || real F1=0.707
+[done] best F1=0.847 @ ep 22

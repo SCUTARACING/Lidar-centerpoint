@@ -1,0 +1,72 @@
+{
+ "0-10": {
+  "tp": 902,
+  "fp": 371,
+  "fn": 11,
+  "unlabeled_hit": 0,
+  "labeled_gt": 920,
+  "precision": 0.7086,
+  "recall": 0.988,
+  "f1": 0.8253
+ },
+ "10-20": {
+  "tp": 1804,
+  "fp": 895,
+  "fn": 24,
+  "unlabeled_hit": 0,
+  "labeled_gt": 1976,
+  "precision": 0.6684,
+  "recall": 0.9869,
+  "f1": 0.797
+ },
+ "20-35": {
+  "tp": 487,
+  "fp": 651,
+  "fn": 14,
+  "unlabeled_hit": 0,
+  "labeled_gt": 710,
+  "precision": 0.4279,
+  "recall": 0.9721,
+  "f1": 0.5943
+ },
+ "35-50": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "unlabeled_hit": 0,
+  "labeled_gt": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0
+ },
+ "50-75": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "unlabeled_hit": 0,
+  "labeled_gt": 0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0
+ },
+ ">75": {
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "unlabeled_hit": 0,
+  "labeled_gt": 0,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0
+ },
+ "all": {
+  "tp": 3193,
+  "fp": 1917,
+  "fn": 49,
+  "precision": 0.6249,
+  "recall": 0.9849,
+  "f1": 0.7646
+ },
+ "effective_range_m": 20.0,
+ "note": "GT = visible map cones (>=1 pt, range<=75m); match dist <= 0.4 m"
+}

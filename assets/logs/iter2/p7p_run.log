@@ -1,0 +1,5 @@
+Running as unit: p7p-foxglove.service; invocation ID: d520d15e1008426ab1ab3cefe692f1d1
+Opening Foxglove Studio (auto layout + ws://127.0.0.1:8765) ...
+P7P stack started as systemd unit 'p7p-foxglove' on GPU (RTX 5060).
+  logs : tail -f /tmp/p7p_foxglove_logs/run.log
+  stop : systemctl --user stop p7p-foxglove

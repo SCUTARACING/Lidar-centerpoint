@@ -1,0 +1,32 @@
+{
+ "args": {
+  "epochs": 8,
+  "batch": 8,
+  "lr": 0.003,
+  "res": 0.2,
+  "real_weight": 4.8,
+  "sim_root": "dataset_fsds_at128_tall",
+  "real_root": "dataset_kitti"
+ },
+ "history": [],
+ "eval_history": [
+  {
+   "epoch": 8,
+   "sim": {
+    "all": {
+     "f1": 0.0
+    },
+    "color_acc": 0.941,
+    "color_n": 39438
+   },
+   "real": {
+    "all": {
+     "f1": 0.0
+    },
+    "color_acc": 0.649,
+    "color_n": 2551
+   }
+  }
+ ],
+ "note": "\u989c\u8272\u5934\uff08GT \u4f4d\u7f6e\uff09\u4eff\u771f 0.941 / \u771f\u5b9e 0.649\uff1b\u7aef\u5230\u7aef\u89c1 eval_end2end.json"
+}

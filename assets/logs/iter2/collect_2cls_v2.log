@@ -1,0 +1,53 @@
+=== track1 poses=180 spacing=0 10:46:25
+[map done] track1 [done] track1: 180 frames, 5728 boxes, 893 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track2 poses=180 spacing=0 10:47:30
+[map done] track2 [done] track2: 180 frames, 6310 boxes, 1458 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track3 poses=180 spacing=0 10:48:36
+[map done] track3 [done] track3: 180 frames, 5898 boxes, 1147 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track4 poses=180 spacing=0 10:49:41
+[map done] track4 [done] track4: 180 frames, 6841 boxes, 1589 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track5 poses=180 spacing=0 10:50:47
+[map done] track5 [done] track5: 180 frames, 6032 boxes, 1360 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track6 poses=180 spacing=0 10:51:52
+[map done] track6 [done] track6: 180 frames, 6866 boxes, 1996 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track7 poses=180 spacing=0 10:52:58
+[map done] track7 [done] track7: 180 frames, 5819 boxes, 1118 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track8 poses=180 spacing=0 10:54:03
+[map done] track8 [done] track8: 180 frames, 7494 boxes, 793 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track9 poses=180 spacing=0 10:55:08
+[map done] track9 [done] track9: 180 frames, 6606 boxes, 1805 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track1_mirror poses=110 spacing=0 10:56:14
+[map done] track1_mirror [done] track1_mirror: 110 frames, 3550 boxes, 566 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track2_mirror poses=110 spacing=0 10:56:57
+[map done] track2_mirror [done] track2_mirror: 110 frames, 3846 boxes, 890 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track3_mirror poses=110 spacing=0 10:57:41
+[map done] track3_mirror [done] track3_mirror: 110 frames, 3652 boxes, 756 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track4_mirror poses=110 spacing=0 10:58:24
+[map done] track4_mirror [done] track4_mirror: 110 frames, 4189 boxes, 963 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track5_mirror poses=110 spacing=0 10:59:08
+[map done] track5_mirror [done] track5_mirror: 110 frames, 3709 boxes, 864 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track6_mirror poses=110 spacing=0 10:59:51
+[map done] track6_mirror [done] track6_mirror: 110 frames, 4274 boxes, 1281 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track7_mirror poses=110 spacing=0 11:00:35
+[map done] track7_mirror [done] track7_mirror: 110 frames, 3617 boxes, 732 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track8_mirror poses=110 spacing=0 11:01:18
+[map done] track8_mirror [done] track8_mirror: 110 frames, 4580 boxes, 499 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track9_mirror poses=110 spacing=0 11:02:02
+[map done] track9_mirror [done] track9_mirror: 110 frames, 4038 boxes, 1106 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track1_chicane poses=110 spacing=0 11:02:45
+[map done] track1_chicane [done] track1_chicane: 110 frames, 3513 boxes, 557 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track2_chicane poses=110 spacing=0 11:03:29
+[map done] track2_chicane [done] track2_chicane: 110 frames, 3829 boxes, 867 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track4_chicane poses=110 spacing=0 11:04:13
+[map done] track4_chicane [done] track4_chicane: 110 frames, 4160 boxes, 980 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track5_chicane poses=110 spacing=0 11:04:56
+[map done] track5_chicane [done] track5_chicane: 110 frames, 3687 boxes, 829 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track9_chicane poses=110 spacing=0 11:05:40
+[map done] track9_chicane [done] track9_chicane: 110 frames, 4035 boxes, 1115 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track3_wide poses=110 spacing=0 11:06:23
+[map done] track3_wide [done] track3_wide: 110 frames, 3523 boxes, 681 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track6_wide poses=110 spacing=0 11:07:07
+[map done] track6_wide [done] track6_wide: 110 frames, 4156 boxes, 1243 boxes >=35m -> dataset_fsds_at128_2cls_v2
+=== track7_wide poses=110 spacing=0 11:07:51
+[map done] track7_wide [done] track7_wide: 110 frames, 3485 boxes, 668 boxes >=35m -> dataset_fsds_at128_2cls_v2
+[all done] 11:08:34

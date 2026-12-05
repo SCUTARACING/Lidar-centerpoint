@@ -1,0 +1,283 @@
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+!!
+
+        ********************************************************************************
+        Please consider removing the following classifiers in favor of a SPDX license expression:
+
+        License :: OSI Approved :: Apache Software License
+
+        See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+        ********************************************************************************
+
+!!
+  self._finalize_license_expression()
+running bdist_wheel
+running build
+running build_py
+copying spconv/__version__.py -> build/lib.linux-x86_64-cpython-310/spconv
+running egg_info
+writing spconv.egg-info/PKG-INFO
+writing dependency_links to spconv.egg-info/dependency_links.txt
+writing requirements to spconv.egg-info/requires.txt
+writing top-level names to spconv.egg-info/top_level.txt
+reading manifest file 'spconv.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'spconv.egg-info/SOURCES.txt'
+running build_ext
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+!!
+
+        ********************************************************************************
+        Please avoid running ``setup.py`` directly.
+        Instead, use pypa/build, pypa/installer or other
+        standards-based tools.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+        ********************************************************************************
+
+!!
+  self.initialize_options()
+[1/2] g++ -MMD -MT /tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/src/core_cc_pybind_main/core_cc_pybind_main.cc.o -MF /tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/src/core_cc_pybind_main/core_cc_pybind_main.cc.o.d -I "/tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/include" -I "/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/pybind11/include" -I "/home/furina-de-fountain/anaconda3/envs/cp/include/python3.10" -I "/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/cumm/include" -I "/usr/local/cuda/include" -O3 -DTV_STATIC_VARIABLE_IMPLEMENTATION -std=c++17 -fPIC -DTV_ENABLE_HARDWARE_ACC -c /tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/src/core_cc_pybind_main/core_cc_pybind_main.cc -o /tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/src/core_cc_pybind_main/core_cc_pybind_main.cc.o
+[2/2] g++ @/tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/core_cc.cpython-310-x86_64-linux-gnu.so.rsp -lcudart -lnvrtc -ldl -L "/usr/local/cuda/lib64" -L "/usr/local/cuda/lib64" -Wl,--no-as-needed -lnvrtc-builtins -shared -o /tmp/spconv_src/build/temp.linux-x86_64-cpython-310/spconv/build/core_cc/core_cc.cpython-310-x86_64-linux-gnu.so
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/algocore.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/debug_utils.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/test_utils.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc.cpython-310-x86_64-linux-gnu.so -> build/bdist.linux-x86_64/wheel/./spconv
+creating build/bdist.linux-x86_64/wheel/spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/utils.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/hash.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/cppcore.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/ops.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/pool.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/fuse_mapping.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/utils.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/intrinsic
+creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/intrinsic/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/intrinsic/quantized/conv_relu.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/intrinsic/quantized/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/intrinsic/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/intrinsic/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic
+creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/intrinsic/qat
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/intrinsic/qat/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/qat
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/intrinsic/qat/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/intrinsic/qat
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/graph.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/fake_q.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+creating build/bdist.linux-x86_64/wheel/spconv/pytorch/quantization/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/quantized/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/quantized/reference.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/quantized/conv.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization/quantized
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/modules.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/backend_cfg.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/core.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/qmapping.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/quantization/interpreter.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch/quantization
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/identity.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/constants.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/core.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/functional.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/spatial.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/tables.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/interpreter.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/pytorch/conv.py -> build/bdist.linux-x86_64/wheel/./spconv/pytorch
+copying build/lib.linux-x86_64-cpython-310/spconv/cppconstants.py -> build/bdist.linux-x86_64/wheel/./spconv
+creating build/bdist.linux-x86_64/wheel/spconv/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/utils
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/cumm
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/cumm/gemm
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/gemm/main.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm/gemm
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/gemm/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm/gemm
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/tensorview_bind.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/cumm/conv
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/conv/main.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm/conv
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/conv/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm/conv
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/cumm/common.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/cumm
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/csrc
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/utils/pcc.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/utils/boxops.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/utils/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/utils
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/csrc/hash
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/hash/core.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/hash
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/hash/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/hash
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/csrc/sparse
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/csrc/sparse/convops
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/convops/gemmops.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/convops
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/convops/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/convops
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/convops/spops.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/convops
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/convops/convops.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/convops
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/alloc.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse
+creating build/bdist.linux-x86_64/wheel/spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops_cpu3d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops1d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops4d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops3d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops_cpu4d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops_cpu1d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops_cpu2d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/all/ops2d.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse/all
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/__init__.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/core_cc/csrc/sparse/inference.pyi -> build/bdist.linux-x86_64/wheel/./spconv/core_cc/csrc/sparse
+creating build/bdist.linux-x86_64/wheel/spconv/benchmark
+copying build/lib.linux-x86_64-cpython-310/spconv/benchmark/__main__.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+copying build/lib.linux-x86_64-cpython-310/spconv/benchmark/core.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+copying build/lib.linux-x86_64-cpython-310/spconv/benchmark/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+copying build/lib.linux-x86_64-cpython-310/spconv/benchmark/basic.py -> build/bdist.linux-x86_64/wheel/./spconv/benchmark
+copying build/lib.linux-x86_64-cpython-310/spconv/algo.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/__version__.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/constants.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/core.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/tools.py -> build/bdist.linux-x86_64/wheel/./spconv
+copying build/lib.linux-x86_64-cpython-310/spconv/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv
+creating build/bdist.linux-x86_64/wheel/spconv/gencode
+copying build/lib.linux-x86_64-cpython-310/spconv/gencode/__main__.py -> build/bdist.linux-x86_64/wheel/./spconv/gencode
+copying build/lib.linux-x86_64-cpython-310/spconv/gencode/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/gencode
+copying build/lib.linux-x86_64-cpython-310/spconv/build.py -> build/bdist.linux-x86_64/wheel/./spconv
+creating build/bdist.linux-x86_64/wheel/spconv/csrc
+creating build/bdist.linux-x86_64/wheel/spconv/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/utils/pcc.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/utils/boxops.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/utils/launch.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/utils/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/utils
+creating build/bdist.linux-x86_64/wheel/spconv/csrc/hash
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/hash/core.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/hash
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/hash/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/hash
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc
+creating build/bdist.linux-x86_64/wheel/spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/convops.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/cpu_core.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/maxpool.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/alloc.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/gather.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/indices.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/__init__.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/pointops.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/all.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+copying build/lib.linux-x86_64-cpython-310/spconv/csrc/sparse/inference.py -> build/bdist.linux-x86_64/wheel/./spconv/csrc/sparse
+running install_egg_info
+Copying spconv.egg-info to build/bdist.linux-x86_64/wheel/./spconv-2.3.8-py3.10.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/spconv-2.3.8.dist-info/WHEEL
+creating 'dist/spconv-2.3.8-cp310-cp310-linux_x86_64.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'spconv/__init__.py'
+adding 'spconv/__version__.py'
+adding 'spconv/algo.py'
+adding 'spconv/algocore.py'
+adding 'spconv/build.py'
+adding 'spconv/constants.py'
+adding 'spconv/core.py'
+adding 'spconv/core_cc.cpython-310-x86_64-linux-gnu.so'
+adding 'spconv/cppconstants.py'
+adding 'spconv/debug_utils.py'
+adding 'spconv/test_utils.py'
+adding 'spconv/tools.py'
+adding 'spconv/benchmark/__init__.py'
+adding 'spconv/benchmark/__main__.py'
+adding 'spconv/benchmark/basic.py'
+adding 'spconv/benchmark/core.py'
+adding 'spconv/core_cc/__init__.pyi'
+adding 'spconv/core_cc/csrc/__init__.pyi'
+adding 'spconv/core_cc/csrc/hash/__init__.pyi'
+adding 'spconv/core_cc/csrc/hash/core.pyi'
+adding 'spconv/core_cc/csrc/sparse/__init__.pyi'
+adding 'spconv/core_cc/csrc/sparse/alloc.pyi'
+adding 'spconv/core_cc/csrc/sparse/inference.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/__init__.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops1d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops2d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops3d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops4d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops_cpu1d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops_cpu2d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops_cpu3d.pyi'
+adding 'spconv/core_cc/csrc/sparse/all/ops_cpu4d.pyi'
+adding 'spconv/core_cc/csrc/sparse/convops/__init__.pyi'
+adding 'spconv/core_cc/csrc/sparse/convops/convops.pyi'
+adding 'spconv/core_cc/csrc/sparse/convops/gemmops.pyi'
+adding 'spconv/core_cc/csrc/sparse/convops/spops.pyi'
+adding 'spconv/core_cc/csrc/utils/__init__.pyi'
+adding 'spconv/core_cc/csrc/utils/boxops.pyi'
+adding 'spconv/core_cc/csrc/utils/pcc.pyi'
+adding 'spconv/core_cc/cumm/__init__.pyi'
+adding 'spconv/core_cc/cumm/common.pyi'
+adding 'spconv/core_cc/cumm/tensorview_bind.pyi'
+adding 'spconv/core_cc/cumm/conv/__init__.pyi'
+adding 'spconv/core_cc/cumm/conv/main.pyi'
+adding 'spconv/core_cc/cumm/gemm/__init__.pyi'
+adding 'spconv/core_cc/cumm/gemm/main.pyi'
+adding 'spconv/csrc/__init__.py'
+adding 'spconv/csrc/hash/__init__.py'
+adding 'spconv/csrc/hash/core.py'
+adding 'spconv/csrc/sparse/__init__.py'
+adding 'spconv/csrc/sparse/all.py'
+adding 'spconv/csrc/sparse/alloc.py'
+adding 'spconv/csrc/sparse/convops.py'
+adding 'spconv/csrc/sparse/cpu_core.py'
+adding 'spconv/csrc/sparse/gather.py'
+adding 'spconv/csrc/sparse/indices.py'
+adding 'spconv/csrc/sparse/inference.py'
+adding 'spconv/csrc/sparse/maxpool.py'
+adding 'spconv/csrc/sparse/pointops.py'
+adding 'spconv/csrc/utils/__init__.py'
+adding 'spconv/csrc/utils/boxops.py'
+adding 'spconv/csrc/utils/launch.py'
+adding 'spconv/csrc/utils/pcc.py'
+adding 'spconv/gencode/__init__.py'
+adding 'spconv/gencode/__main__.py'
+adding 'spconv/pytorch/__init__.py'
+adding 'spconv/pytorch/constants.py'
+adding 'spconv/pytorch/conv.py'
+adding 'spconv/pytorch/core.py'
+adding 'spconv/pytorch/cppcore.py'
+adding 'spconv/pytorch/functional.py'
+adding 'spconv/pytorch/hash.py'
+adding 'spconv/pytorch/identity.py'
+adding 'spconv/pytorch/interpreter.py'
+adding 'spconv/pytorch/modules.py'
+adding 'spconv/pytorch/ops.py'
+adding 'spconv/pytorch/pool.py'
+adding 'spconv/pytorch/spatial.py'
+adding 'spconv/pytorch/tables.py'
+adding 'spconv/pytorch/utils.py'
+adding 'spconv/pytorch/quantization/__init__.py'
+adding 'spconv/pytorch/quantization/backend_cfg.py'
+adding 'spconv/pytorch/quantization/core.py'
+adding 'spconv/pytorch/quantization/fake_q.py'
+adding 'spconv/pytorch/quantization/fuse_mapping.py'
+adding 'spconv/pytorch/quantization/graph.py'
+adding 'spconv/pytorch/quantization/interpreter.py'
+adding 'spconv/pytorch/quantization/modules.py'
+adding 'spconv/pytorch/quantization/qmapping.py'
+adding 'spconv/pytorch/quantization/utils.py'
+adding 'spconv/pytorch/quantization/intrinsic/__init__.py'
+adding 'spconv/pytorch/quantization/intrinsic/modules.py'
+adding 'spconv/pytorch/quantization/intrinsic/qat/__init__.py'
+adding 'spconv/pytorch/quantization/intrinsic/qat/modules.py'
+adding 'spconv/pytorch/quantization/intrinsic/quantized/__init__.py'
+adding 'spconv/pytorch/quantization/intrinsic/quantized/conv_relu.py'
+adding 'spconv/pytorch/quantization/quantized/__init__.py'
+adding 'spconv/pytorch/quantization/quantized/conv.py'
+adding 'spconv/pytorch/quantization/quantized/reference.py'
+adding 'spconv/utils/__init__.py'
+adding 'spconv-2.3.8.dist-info/licenses/LICENSE'
+adding 'spconv-2.3.8.dist-info/METADATA'
+adding 'spconv-2.3.8.dist-info/WHEEL'
+adding 'spconv-2.3.8.dist-info/top_level.txt'
+adding 'spconv-2.3.8.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel

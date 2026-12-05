@@ -1,0 +1,177 @@
+== 1) venv: /home/furina-de-fountain/venvs/cp50
+== 2) torch 2.7.1+cu128 (wheel 自带 CUDA 运行时)
+Looking in indexes: https://download.pytorch.org/whl/cu128
+Collecting torch==2.7.1
+  Downloading torch-2.7.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (29 kB)
+Collecting filelock (from torch==2.7.1)
+  Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.7.1)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools (from torch==2.7.1)
+  Downloading setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch==2.7.1)
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx (from torch==2.7.1)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch==2.7.1)
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch==2.7.1)
+  Using cached fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting nvidia-cuda-nvrtc-cu12==12.8.61 (from torch==2.7.1)
+  Downloading nvidia_cuda_nvrtc_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (88.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 88.0/88.0 MB 2.5 MB/s  0:01:11
+Collecting nvidia-cuda-runtime-cu12==12.8.57 (from torch==2.7.1)
+  Downloading nvidia_cuda_runtime_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (954 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 954.8/954.8 kB 1.2 MB/s  0:00:01
+Collecting nvidia-cuda-cupti-cu12==12.8.57 (from torch==2.7.1)
+  Downloading nvidia_cuda_cupti_cu12-12.8.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (10.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 6.2 MB/s  0:00:01
+Collecting nvidia-cudnn-cu12==9.7.1.26 (from torch==2.7.1)
+  Downloading nvidia_cudnn_cu12-9.7.1.26-py3-none-manylinux_2_27_x86_64.whl (726.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 726.9/726.9 MB 3.7 MB/s  0:02:34
+Collecting nvidia-cublas-cu12==12.8.3.14 (from torch==2.7.1)
+  Downloading nvidia_cublas_cu12-12.8.3.14-py3-none-manylinux_2_27_x86_64.whl (609.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 609.6/609.6 MB 8.5 MB/s  0:01:26
+Collecting nvidia-cufft-cu12==11.3.3.41 (from torch==2.7.1)
+  Downloading nvidia_cufft_cu12-11.3.3.41-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (193.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 193.1/193.1 MB 7.5 MB/s  0:00:25
+Collecting nvidia-curand-cu12==10.3.9.55 (from torch==2.7.1)
+  Downloading nvidia_curand_cu12-10.3.9.55-py3-none-manylinux_2_27_x86_64.whl (63.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.6/63.6 MB 5.3 MB/s  0:00:11
+Collecting nvidia-cusolver-cu12==11.7.2.55 (from torch==2.7.1)
+  Downloading nvidia_cusolver_cu12-11.7.2.55-py3-none-manylinux_2_27_x86_64.whl (260.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 260.4/260.4 MB 5.8 MB/s  0:00:48
+Collecting nvidia-cusparse-cu12==12.5.7.53 (from torch==2.7.1)
+  Downloading nvidia_cusparse_cu12-12.5.7.53-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (292.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 292.1/292.1 MB 7.9 MB/s  0:00:37
+Collecting nvidia-cusparselt-cu12==0.6.3 (from torch==2.7.1)
+  Downloading nvidia_cusparselt_cu12-0.6.3-py3-none-manylinux2014_x86_64.whl (156.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 156.8/156.8 MB 13.4 MB/s  0:00:11
+Collecting nvidia-nccl-cu12==2.26.2 (from torch==2.7.1)
+  Downloading nvidia_nccl_cu12-2.26.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (201.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 201.3/201.3 MB 6.3 MB/s  0:00:31
+Collecting nvidia-nvtx-cu12==12.8.55 (from torch==2.7.1)
+  Downloading nvidia_nvtx_cu12-12.8.55-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (89 kB)
+Collecting nvidia-nvjitlink-cu12==12.8.61 (from torch==2.7.1)
+  Downloading nvidia_nvjitlink_cu12-12.8.61-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (39.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.2/39.2 MB 8.4 MB/s  0:00:04
+Collecting nvidia-cufile-cu12==1.13.0.11 (from torch==2.7.1)
+  Downloading nvidia_cufile_cu12-1.13.0.11-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 2.7 MB/s  0:00:00
+Collecting triton==3.3.1 (from torch==2.7.1)
+  Downloading triton-3.3.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (1.5 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.7.1)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.7.1)
+  Using cached markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading torch-2.7.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl (1039.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 GB 8.4 MB/s  0:02:50
+Downloading triton-3.3.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (155.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 155.7/155.7 MB 8.7 MB/s  0:00:18
+Downloading setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 355.1 kB/s  0:00:04
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 1.5 MB/s  0:00:01
+Installing collected packages: nvidia-cusparselt-cu12, mpmath, typing-extensions, sympy, setuptools, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufile-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, networkx, MarkupSafe, fsspec, filelock, triton, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cudnn-cu12, jinja2, nvidia-cusolver-cu12, torch
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ros2agnocast-discovery-agent 2.4.1 requires pyyaml, which is not installed.
+launch-ros 0.26.12 requires pyyaml, which is not installed.
+generate-parameter-library-py 0.7.7 requires pyyaml, which is not installed.
+generate-parameter-library-py 0.7.7 requires typeguard, which is not installed.
+ament-clang-format 0.17.5 requires pyyaml, which is not installed.
+Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 nvidia-cublas-cu12-12.8.3.14 nvidia-cuda-cupti-cu12-12.8.57 nvidia-cuda-nvrtc-cu12-12.8.61 nvidia-cuda-runtime-cu12-12.8.57 nvidia-cudnn-cu12-9.7.1.26 nvidia-cufft-cu12-11.3.3.41 nvidia-cufile-cu12-1.13.0.11 nvidia-curand-cu12-10.3.9.55 nvidia-cusolver-cu12-11.7.2.55 nvidia-cusparse-cu12-12.5.7.53 nvidia-cusparselt-cu12-0.6.3 nvidia-nccl-cu12-2.26.2 nvidia-nvjitlink-cu12-12.8.61 nvidia-nvtx-cu12-12.8.55 setuptools-78.1.0 sympy-1.14.0 torch-2.7.1+cu128 triton-3.3.1 typing-extensions-4.16.0
+== 3) 基础依赖
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+generate-parameter-library-py 0.7.7 requires typeguard, which is not installed.
+== 4) 从源码编译 spconv (只针对 sm_12.0)
+Using pip 26.3 from /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/pip (python 3.12)
+Collecting spconv==2.3.8
+  Obtaining dependency information for spconv==2.3.8 from https://files.pythonhosted.org/packages/9b/ee/408c11b4d7bcae8b1180e46823610d1c2d62ec5d6b46e92f44bbd96964b2/spconv-2.3.8-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata
+  Downloading spconv-2.3.8-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (12 kB)
+Collecting pccm>=0.4.16 (from spconv==2.3.8)
+  Obtaining dependency information for pccm>=0.4.16 from https://files.pythonhosted.org/packages/8a/53/39e6cd6b19e1be302c22bc6db8683968fd52f1df5ed6e38921a16d013406/pccm-0.4.16-py3-none-any.whl.metadata
+  Downloading pccm-0.4.16-py3-none-any.whl.metadata (1.1 kB)
+Collecting ccimport>=0.4.4 (from spconv==2.3.8)
+  Obtaining dependency information for ccimport>=0.4.4 from https://files.pythonhosted.org/packages/a3/fa/c069b7befe2f02825186ea1cd1dceb9c5356a80928271aa539b909daeaf4/ccimport-0.4.4-py3-none-any.whl.metadata
+  Downloading ccimport-0.4.4-py3-none-any.whl.metadata (1.4 kB)
+Collecting pybind11>=2.6.0 (from spconv==2.3.8)
+  Obtaining dependency information for pybind11>=2.6.0 from https://files.pythonhosted.org/packages/33/fd/8762f7ee3e4e4be6d1d846cffb4916dd9bb02b2f800d3603718a0efe494c/pybind11-3.1.0-py3-none-any.whl.metadata
+  Using cached pybind11-3.1.0-py3-none-any.whl.metadata (10 kB)
+Collecting fire (from spconv==2.3.8)
+  Obtaining dependency information for fire from https://files.pythonhosted.org/packages/e5/4c/93d0f85318da65923e4b91c1c2ff03d8a458cbefebe3bc612a6693c7906d/fire-0.7.1-py3-none-any.whl.metadata
+  Downloading fire-0.7.1-py3-none-any.whl.metadata (5.8 kB)
+Requirement already satisfied: numpy in /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages (from spconv==2.3.8) (2.5.5)
+Collecting cumm<0.8.0,>=0.7.11 (from spconv==2.3.8)
+  Obtaining dependency information for cumm<0.8.0,>=0.7.11 from https://files.pythonhosted.org/packages/70/3c/8f48684b001c296d75586a961923e6b629728b0fd16ca8a003d22211766c/cumm-0.7.11-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata
+  Downloading cumm-0.7.11-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.2 kB)
+Requirement already satisfied: sympy in /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages (from cumm<0.8.0,>=0.7.11->spconv==2.3.8) (1.14.0)
+Collecting ninja (from ccimport>=0.4.4->spconv==2.3.8)
+  Obtaining dependency information for ninja from https://files.pythonhosted.org/packages/6e/53/ebfed7b689c338dd8ebeec9c0730c8d56821292f14e2536e5f3ef1a05744/ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata
+  Using cached ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.4 kB)
+Collecting requests (from ccimport>=0.4.4->spconv==2.3.8)
+  Obtaining dependency information for requests from https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl.metadata
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting lark>=1.0.0 (from pccm>=0.4.16->spconv==2.3.8)
+  Obtaining dependency information for lark>=1.0.0 from https://files.pythonhosted.org/packages/82/3d/14ce75ef66813643812f3093ab17e46d3a206942ce7376d31ec2d36229e7/lark-1.3.1-py3-none-any.whl.metadata
+  Using cached lark-1.3.1-py3-none-any.whl.metadata (1.8 kB)
+Collecting portalocker>=2.3.2 (from pccm>=0.4.16->spconv==2.3.8)
+  Obtaining dependency information for portalocker>=2.3.2 from https://files.pythonhosted.org/packages/e8/43/bca094221a0f9f592fe1e982d090a92075aa302ecaa92c94cc6268a39b2c/portalocker-4.4.2-py3-none-any.whl.metadata
+  Downloading portalocker-4.4.2-py3-none-any.whl.metadata (10 kB)
+Collecting termcolor (from fire->spconv==2.3.8)
+  Obtaining dependency information for termcolor from https://files.pythonhosted.org/packages/33/d1/8bb87d21e9aeb323cc03034f5eaf2c8f69841e40e4853c2627edf8111ed3/termcolor-3.3.0-py3-none-any.whl.metadata
+  Using cached termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting charset_normalizer<4,>=2 (from requests->ccimport>=0.4.4->spconv==2.3.8)
+  Obtaining dependency information for charset_normalizer<4,>=2 from https://files.pythonhosted.org/packages/67/92/6db11254f4009dd980e17473a0ee4a4b54945df4d8346af4bef8999ab85a/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests->ccimport>=0.4.4->spconv==2.3.8)
+  Obtaining dependency information for idna<4,>=2.5 from https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl.metadata
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->ccimport>=0.4.4->spconv==2.3.8)
+  Obtaining dependency information for urllib3<3,>=1.26 from https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl.metadata
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->ccimport>=0.4.4->spconv==2.3.8)
+  Obtaining dependency information for certifi>=2023.5.7 from https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl.metadata
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages (from sympy->cumm<0.8.0,>=0.7.11->spconv==2.3.8) (1.3.0)
+Downloading spconv-2.3.8-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 818.8 kB/s  0:00:03
+Downloading cumm-0.7.11-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 1.1 MB/s  0:00:02
+Downloading ccimport-0.4.4-py3-none-any.whl (27 kB)
+Downloading pccm-0.4.16-py3-none-any.whl (73 kB)
+Using cached lark-1.3.1-py3-none-any.whl (113 kB)
+Downloading portalocker-4.4.2-py3-none-any.whl (129 kB)
+Using cached pybind11-3.1.0-py3-none-any.whl (319 kB)
+Downloading fire-0.7.1-py3-none-any.whl (115 kB)
+Using cached ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (183 kB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Installing collected packages: urllib3, termcolor, pybind11, portalocker, ninja, lark, idna, charset_normalizer, certifi, requests, fire, ccimport, pccm, cumm, spconv
+  changing mode of /home/furina-de-fountain/venvs/cp50/bin/pybind11-config to 775
+  changing mode of /home/furina-de-fountain/venvs/cp50/bin/idna to 775
+  changing mode of /home/furina-de-fountain/venvs/cp50/bin/normalizer to 775
+
+Successfully installed ccimport-0.4.4 certifi-2026.11.20 charset_normalizer-3.5.3 cumm-0.7.11 fire-0.7.1 idna-3.20 lark-1.3.1 ninja-1.13.2 pccm-0.4.16 portalocker-4.4.2 pybind11-3.1.0 requests-2.34.2 spconv-2.3.8 termcolor-3.3.0 urllib3-2.8.0
+== 5) 验证 (需要 GPU 可用)
+/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/torch/cuda/__init__.py:789: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/torch/cuda/__init__.py:991: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  r = torch._C._cuda_getDeviceCount() if nvml_count < 0 else nvml_count
+torch 2.7.1+cu128 cuda 12.8 devices 0
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/torch/cuda/__init__.py", line 372, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero.

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/spconv_src/setup.py", line 206, in <module>
+    convops, SpconvOps(), BoxOps(), HashTable(), CompileInfo(), 
+                                                 ^^^^^^^^^^^^^
+  File "/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/pccm/core/__init__.py", line 983, in wrapper
+    func(self, *args, **kwargs)
+  File "/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/cumm/common.py", line 431, in __init__
+    _, self.cuda_archs, self.has_ptx = _get_cuda_arch_flags()
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/furina-de-fountain/venvs/cp50/lib/python3.12/site-packages/cumm/common.py", line 208, in _get_cuda_arch_flags
+    raise ValueError(
+ValueError: Unknown CUDA arch (12.0) or GPU not supported

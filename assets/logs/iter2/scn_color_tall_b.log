@@ -1,0 +1,39 @@
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:51: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  _TORCH_CUSTOM_FWD = amp.custom_fwd(cast_inputs=torch.float16)
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:101: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:167: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:247: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:336: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:373: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:393: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/spconv/pytorch/functional.py:416: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/furina-de-fountain/anaconda3/envs/cp/lib/python3.10/site-packages/torch/cuda/__init__.py:230: UserWarning: 
+NVIDIA GeForce RTX 5060 Laptop GPU with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA GeForce RTX 5060 Laptop GPU GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+[device] cuda:0 = NVIDIA RTX 2000 Ada Generation (sm_89)
+[data] train=2900 val=1220 real_root=dataset_kitti dr=0.0 real_weight=1.5
+[sampler] real=500 sim=2400 expected real share=0.159
+[init] loaded runs/scn_color_tall/ep12.pth (epoch 12)
+[ep 01] loss=0.737 (182s)
+[ep 02] loss=0.727 (149s) | sim F1=0.820 P=0.698 R=0.995 | 20-35=0.829 35-50=0.765 50-75=0.742 || real F1=0.487 | color sim=0.959 real=0.927 (n=2525)
+[ep 03] loss=0.747 (149s)
+[ep 04] loss=0.754 (148s) | sim F1=0.800 P=0.669 R=0.995 | 20-35=0.802 35-50=0.751 50-75=0.694 || real F1=0.476 | color sim=0.960 real=0.941 (n=2532)
+[ep 05] loss=0.732 (149s)
+[ep 06] loss=0.730 (148s) | sim F1=0.764 P=0.619 R=0.996 | 20-35=0.771 35-50=0.717 50-75=0.626 || real F1=0.438 | color sim=0.953 real=0.939 (n=2533)
+[ep 07] loss=0.718 (148s)
+[ep 08] loss=0.719 (147s) | sim F1=0.836 P=0.720 R=0.996 | 20-35=0.847 35-50=0.787 50-75=0.747 || real F1=0.488 | color sim=0.963 real=0.950 (n=2533)
+[ep 09] loss=0.703 (148s)
+[ep 10] loss=0.687 (146s) | sim F1=0.885 P=0.796 R=0.996 | 20-35=0.901 35-50=0.807 50-75=0.748 || real F1=0.503 | color sim=0.967 real=0.969 (n=2533)
+[ep 11] loss=0.671 (146s)
+[ep 12] loss=0.669 (141s) | sim F1=0.886 P=0.798 R=0.996 | 20-35=0.905 35-50=0.802 50-75=0.740 || real F1=0.502 | color sim=0.966 real=0.966 (n=2533)
+[done] best F1=0.694 @ ep 12

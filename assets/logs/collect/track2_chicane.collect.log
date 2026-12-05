@@ -1,0 +1,21 @@
+[track2_chicane] 0/110 pts=72549 boxes=36 far35=9
+[track2_chicane] 20/110 pts=73108 boxes=23 far35=0
+[track2_chicane] 40/110 pts=72877 boxes=26 far35=0
+[track2_chicane] 60/110 pts=74124 boxes=8 far35=0
+[track2_chicane] 80/110 pts=73204 boxes=49 far35=9
+[track2_chicane] 100/110 pts=73459 boxes=9 far35=0
+[done] track2_chicane: 110 frames, 3900 boxes, 935 boxes >=35m -> /home/furina-de-fountain/Document/GitHub/FSDS/dataset_fsds_at128
+[track2_chicane] 0/110 pts=72379 boxes=35 far35=8
+[track2_chicane] 20/110 pts=73704 boxes=23 far35=0
+[track2_chicane] 40/110 pts=73209 boxes=28 far35=0
+[track2_chicane] 60/110 pts=74855 boxes=9 far35=0
+[track2_chicane] 80/110 pts=75463 boxes=49 far35=9
+[track2_chicane] 100/110 pts=93718 boxes=9 far35=0
+[done] track2_chicane: 110 frames, 3846 boxes, 881 boxes >=35m -> dataset_fsds_at128_2cls
+[track2_chicane] 0/110 pts=74327 boxes=33 far35=7
+[track2_chicane] 20/110 pts=73494 boxes=23 far35=0
+[track2_chicane] 40/110 pts=74365 boxes=25 far35=0
+[track2_chicane] 60/110 pts=73382 boxes=8 far35=0
+[track2_chicane] 80/110 pts=73803 boxes=50 far35=10
+[track2_chicane] 100/110 pts=74334 boxes=9 far35=0
+[done] track2_chicane: 110 frames, 3829 boxes, 867 boxes >=35m -> dataset_fsds_at128_2cls_v2

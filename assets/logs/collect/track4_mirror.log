@@ -1,0 +1,1818 @@
+Looking for binary: ../../../FSOnline/Config/BinaryConfig.ini
+- Existing per-process limit (soft=1048576, hard=1048576) is enough for us (need only 1048576)
+Increasing per-process limit of core file size to infinity.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogPakFile: Display: Found Pak file ../../../FSOnline/Content/Paks/FSOnline-LinuxNoEditor.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../FSOnline/Content/Paks/FSOnline-LinuxNoEditor.pak.
+LogPakFile: PakFile PrimaryIndexSize=89690
+LogPakFile: PakFile PathHashIndexSize=57388
+LogPakFile: PakFile FullDirectoryIndexSize=83221
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../FSOnline/Content/Paks/FSOnline-LinuxNoEditor.pak' (chunk index -1, root '../../../') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../ File:../../../FSOnline/Content/Paks/FSOnline-LinuxNoEditor.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000005
+LogPlatformFile: Using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 17 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.033949
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +8:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin AirSim
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WebMMedia
+LogInit: Using libcurl 7.65.3-DEV
+LogInit:  - built for x86_64-unknown-linux-gnu
+LogInit:  - supports SSL with OpenSSL/1.1.1c
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_TLSAUTH_SRP
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: GenericOSVersionLabel (GenericOSSubVersionLabel), CPU: Intel(R) Core(TM) Ultra 7 255HX, GPU: GenericGPUBrand
+LogInit: Compiled (64-bit): Nov 30 2021 07:42:46
+LogInit: Compiled with Clang: 11.0.1 (https://github.com/llvm/llvm-project 43ff75f2c3feef64f9d73328230d34dac8832a91)
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line:  -settings /home/furina-de-fountain/Document/GitHub/FSDS/install/settings_at128.json -CustomMapPath=/home/furina-de-fountain/Document/GitHub/FSDS/maps/racetrack_dataset/track4_mirror.csv -windowed -ResX=1280 -ResY=720 -vulkan
+LogInit: Base Directory: /home/furina-de-fountain/Document/GitHub/FSDS/install/FSOnline/Binaries/Linux/
+LogInit: Allocator: binned2
+LogInit: Installed Engine Build: 0
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 2097152 objects, including 1 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogStreaming: Display: Async Loading initialized: Event Driven Loader: true, Async Loading Thread: false, Async Post Load: true
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[r.setres:1280x720]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+[2026.12.02-02.58.27:057][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2026.12.02-02.58.27:057][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+[2026.12.02-02.58.27:057][  0]LogInit: Initializing SDL.
+[2026.12.02-02.58.27:091][  0]LogInit: Initialized SDL 2.0.12 revision: 13609 (hg-13609:34cc7d3b69d3) (compiled against 2.0.12)
+[2026.12.02-02.58.27:091][  0]LogInit: Using SDL video driver 'x11'
+[2026.12.02-02.58.27:091][  0]LogInit: Display metrics:
+[2026.12.02-02.58.27:091][  0]LogInit:   PrimaryDisplayWidth: 2560
+[2026.12.02-02.58.27:091][  0]LogInit:   PrimaryDisplayHeight: 1440
+[2026.12.02-02.58.27:091][  0]LogInit:   PrimaryDisplayWorkAreaRect:
+[2026.12.02-02.58.27:091][  0]LogInit:     Left=0, Top=188, Right=2560, Bottom=1600
+[2026.12.02-02.58.27:091][  0]LogInit:   VirtualDisplayRect:
+[2026.12.02-02.58.27:091][  0]LogInit:     Left=0, Top=0, Right=5760, Bottom=1600
+[2026.12.02-02.58.27:091][  0]LogInit:   TitleSafePaddingSize: X=0.000 Y=0.000 Z=0.000 W=0.000
+[2026.12.02-02.58.27:091][  0]LogInit:   ActionSafePaddingSize: X=0.000 Y=0.000 Z=0.000 W=0.000
+[2026.12.02-02.58.27:091][  0]LogInit:   Number of monitors: 3
+[2026.12.02-02.58.27:091][  0]LogInit:     Monitor 0
+[2026.12.02-02.58.27:091][  0]LogInit:       Name: XG27ACG 27"
+[2026.12.02-02.58.27:091][  0]LogInit:       ID: display0
+[2026.12.02-02.58.27:091][  0]LogInit:       NativeWidth: 2560
+[2026.12.02-02.58.27:091][  0]LogInit:       NativeHeight: 1440
+[2026.12.02-02.58.27:091][  0]LogInit:       bIsPrimary: true
+[2026.12.02-02.58.27:091][  0]LogInit:     Monitor 1
+[2026.12.02-02.58.27:091][  0]LogInit:       Name: MNG007DA5-3 16"
+[2026.12.02-02.58.27:091][  0]LogInit:       ID: display1
+[2026.12.02-02.58.27:091][  0]LogInit:       NativeWidth: 2560
+[2026.12.02-02.58.27:091][  0]LogInit:       NativeHeight: 1600
+[2026.12.02-02.58.27:091][  0]LogInit:       bIsPrimary: false
+[2026.12.02-02.58.27:091][  0]LogInit:     Monitor 2
+[2026.12.02-02.58.27:091][  0]LogInit:       Name: DP-1-1
+[2026.12.02-02.58.27:091][  0]LogInit:       ID: display2
+[2026.12.02-02.58.27:091][  0]LogInit:       NativeWidth: 640
+[2026.12.02-02.58.27:091][  0]LogInit:       NativeHeight: 480
+[2026.12.02-02.58.27:091][  0]LogInit:       bIsPrimary: false
+[2026.12.02-02.58.27:091][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.12.02-02.58.27:091][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.12.02-02.58.27:092][  0]LogLinux: Selected Device Profile: [LinuxNoEditor]
+[2026.12.02-02.58.27:092][  0]LogInit: Applying CVar settings loaded from the selected device profile: [LinuxNoEditor]
+[2026.12.02-02.58.27:092][  0]LogHAL: Display: Platform has ~ 4 GB [16079413248 / 4294967296 / 15], which maps to Smallest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2026.12.02-02.58.27:092][  0]LogInit: Going up to parent DeviceProfile [Linux]
+[2026.12.02-02.58.27:092][  0]LogInit: Going up to parent DeviceProfile []
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Scalability.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.ShaderDevelopmentMode:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[r.Shaders.AllowCompilingThroughWorkers:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2026.12.02-02.58.27:092][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [../../../FSOnline/Saved/Config/LinuxNoEditor/Engine.ini]
+[2026.12.02-02.58.27:092][  0]LogConfig: Setting CVar [[g.TimeoutForBlockOnRenderFence:60000]]
+[2026.12.02-02.58.27:092][  0]LogInit: Unix hardware info:
+[2026.12.02-02.58.27:092][  0]LogInit:  - we are the first instance of this executable
+[2026.12.02-02.58.27:092][  0]LogInit:  - this process' id (pid) is 206525, parent process' id (ppid) is 206518
+[2026.12.02-02.58.27:092][  0]LogInit:  - we are not running under debugger
+[2026.12.02-02.58.27:092][  0]LogInit:  - machine network name is 'furinadefountain-TX-Gaming-FX608LM-FX608LM'
+[2026.12.02-02.58.27:092][  0]LogInit:  - user name is 'furinadefountain' (furinadefountain)
+[2026.12.02-02.58.27:092][  0]LogInit:  - we're logged in locally
+[2026.12.02-02.58.27:092][  0]LogInit:  - we're running with rendering
+[2026.12.02-02.58.27:092][  0]LogInit:  - CPU: GenuineIntel 'Intel(R) Core(TM) Ultra 7 255HX' (signature: 0xC0662)
+[2026.12.02-02.58.27:092][  0]LogInit:  - Number of physical cores available for the process: 20
+[2026.12.02-02.58.27:092][  0]LogInit:  - Number of logical cores available for the process: 20
+[2026.12.02-02.58.27:092][  0]LogInit:  - Cache line size: 64
+[2026.12.02-02.58.27:092][  0]LogInit:  - Memory allocator used: binned2
+[2026.12.02-02.58.27:092][  0]LogInit:  - This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+[2026.12.02-02.58.27:092][  0]LogInit:  - This is an internal build.
+[2026.12.02-02.58.27:092][  0]LogCore: Benchmarking clocks:
+[2026.12.02-02.58.27:092][  0]LogCore:  - CLOCK_MONOTONIC (id=1) can sustain 86526481 (86526K, 87M) calls per second without zero deltas.
+[2026.12.02-02.58.27:092][  0]LogCore:  - CLOCK_MONOTONIC_RAW (id=4) can sustain 94726119 (94726K, 95M) calls per second without zero deltas.
+[2026.12.02-02.58.27:092][  0]LogCore:  - CLOCK_MONOTONIC_COARSE (id=6) can sustain 356263302 (356263K, 356M) calls per second with 99.999717% zero deltas.
+[2026.12.02-02.58.27:092][  0]LogCore: Selected clock_id 4 (CLOCK_MONOTONIC_RAW) since it is the fastest support clock without zero deltas.
+[2026.12.02-02.58.27:092][  0]LogInit: Unix-specific commandline switches:
+[2026.12.02-02.58.27:092][  0]LogInit:  -ansimalloc - use malloc()/free() from libc (useful for tools like valgrind and electric fence)
+[2026.12.02-02.58.27:092][  0]LogInit:  -jemalloc - use jemalloc for all memory allocation
+[2026.12.02-02.58.27:092][  0]LogInit:  -binnedmalloc - use binned malloc  for all memory allocation
+[2026.12.02-02.58.27:092][  0]LogInit:  -filemapcachesize=NUMBER - set the size for case-sensitive file mapping cache
+[2026.12.02-02.58.27:092][  0]LogInit:  -useksm - uses kernel same-page mapping (KSM) for mapped memory (OFF)
+[2026.12.02-02.58.27:092][  0]LogInit:  -ksmmergeall - marks all mmap'd memory pages suitable for KSM (OFF)
+[2026.12.02-02.58.27:092][  0]LogInit:  -preloadmodulesymbols - Loads the main module symbols file into memory (OFF)
+[2026.12.02-02.58.27:092][  0]LogInit:  -sigdfl=SIGNAL - Allows a specific signal to be set to its default handler rather then ignoring the signal
+[2026.12.02-02.58.27:092][  0]LogInit:  -httpproxy=ADDRESS:PORT - redirects HTTP requests to a proxy (only supported if compiled with libcurl)
+[2026.12.02-02.58.27:092][  0]LogInit:  -reuseconn - allow libcurl to reuse HTTP connections (only matters if compiled with libcurl)
+[2026.12.02-02.58.27:092][  0]LogInit:  -virtmemkb=NUMBER - sets process virtual memory (address space) limit (overrides VirtualMemoryLimitInKB value from .ini)
+[2026.12.02-02.58.27:092][  0]LogInit:  - Physical RAM available (not considering process quota): 15 GB (15334 MB, 15702552 KB, 16079413248 bytes)
+[2026.12.02-02.58.27:092][  0]LogInit:  - VirtualMemoryAllocator pools will grow at scale 1.4
+[2026.12.02-02.58.27:092][  0]LogInit:  - MemoryRangeDecommit() will be a no-op (re-run with -vmapoolevict to change)
+[2026.12.02-02.58.27:097][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2026.12.02-02.58.27:097][  0]LogInit: Using OS detected language (zh-CN).
+[2026.12.02-02.58.27:097][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.12.02-02.58.27:097][  0]LogTextLocalizationManager: No localization for 'zh-CN' exists, so 'en' will be used for the language.
+[2026.12.02-02.58.27:097][  0]LogTextLocalizationManager: No localization for 'zh-CN' exists, so 'en' will be used for the locale.
+[2026.12.02-02.58.27:117][  0]LogHAL: Warning: Splash screen image not found.
+[2026.12.02-02.58.27:119][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2026.12.02-02.58.27:119][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.12.02-02.58.27:120][  0]LogInit: Using SDL_WINDOW_VULKAN
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: - Found 9 instance layers
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_INTEL_nullhw
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_MESA_device_select
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_MESA_overlay
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_NV_optimus
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_NV_present
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_VALVE_steam_fossilize_32
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_VALVE_steam_fossilize_64
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_VALVE_steam_overlay_32
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LAYER_VALVE_steam_overlay_64
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: - Found 24 instance extensions
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_acquire_drm_display
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_acquire_xlib_display
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_debug_report
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_debug_utils
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_direct_mode_display
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_display_surface_counter
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_headless_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_surface_maintenance1
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_EXT_swapchain_colorspace
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_device_group_creation
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_display
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_external_fence_capabilities
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_external_memory_capabilities
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_external_semaphore_capabilities
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_get_display_properties2
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_get_physical_device_properties2
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_get_surface_capabilities2
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_portability_enumeration
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_surface_protected_capabilities
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_wayland_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_xcb_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_xlib_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_LUNARG_direct_driver_loading
+Error [GENERAL |  | OpenXR-Loader] : RuntimeManifestFile::FindManifestFiles - failed to determine active runtime file path for this environment
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - unknown error
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - failed to load a runtime
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed to find default runtime with RuntimeInterface::LoadRuntime()
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed querying extension properties
+[2026.12.02-02.58.27:158][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: Not using instance layers
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: Using instance extensions
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_xlib_surface
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_external_memory_capabilities
+[2026.12.02-02.58.27:158][  0]LogVulkanRHI: Display: * VK_KHR_get_physical_device_properties2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: Found 4 device(s)
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: Device 0: NVIDIA GeForce RTX 5060 Laptop GPU
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: - API 1.4.312(0x404138) Driver 0x912c8100 VendorId 0x10de
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: - DeviceID 0x2d59 Type Discrete GPU
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: - Max Descriptor Sets Bound 32 Timestamps 1
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: - Device Properties driverName: NVIDIA
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: - Device Properties driverInfo: 580.178.04
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device layer VK_LAYER_MESA_device_select
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_AMD_buffer_marker
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_4444_formats
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_dynamic_state
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_layout
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_blend_operation_advanced
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_border_color_swizzle
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_buffer_device_address
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_calibrated_timestamps
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_color_write_enable
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conditional_rendering
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conservative_rasterization
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_custom_border_color
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_bias_control
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clamp_control
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clamp_zero_one
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_control
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_enable
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_range_unrestricted
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_buffer
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_indexing
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_address_binding_report
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_fault
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_generated_commands
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_discard_rectangles
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_display_control
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_dynamic_rendering_unused_attachments
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state3
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_dma_buf
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_host
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_fragment_shader_interlock
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_global_priority
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_global_priority_query
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_graphics_pipeline_library
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_image_copy
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_query_reset
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_2d_view_of_3d
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_drm_format_modifier
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_robustness
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_sliced_view_of_3d
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_view_min_lod
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_index_type_uint8
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_inline_uniform_block
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_legacy_vertex_attributes
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_line_rasterization
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_load_store_op_none
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_map_memory_placed
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_budget
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_priority
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mesh_shader
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_multi_draw
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mutable_descriptor_type
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_nested_command_buffer
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_non_seamless_cube_map
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_opacity_micromap
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pageable_device_local_memory
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pci_bus_info
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_physical_device_drm
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_cache_control
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_feedback
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_library_group_handles
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_robustness
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_post_depth_coverage
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_present_mode_fifo_latest_ready
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitive_topology_list_restart
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitives_generated_query
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_private_data
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_provoking_vertex
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_queue_family_foreign
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_robustness2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sample_locations
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sampler_filter_minmax
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_scalar_block_layout
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_separate_stencil_usage
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_atomic_float
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_demote_to_helper_invocation
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_image_atomic_int64
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_module_identifier
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_object
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_replicated_composites
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_ballot
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_vote
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_viewport_index_layer
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_subgroup_size_control
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_swapchain_maintenance1
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_texel_buffer_alignment
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_tooling_info
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_transform_feedback
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_attribute_divisor
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_attribute_robustness
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_input_dynamic_state
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_2plane_444_formats
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_image_arrays
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_hlsl_functionality1
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_user_type
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_16bit_storage
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_8bit_storage
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_acceleration_structure
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_bind_memory2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_buffer_device_address
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_calibrated_timestamps
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_compute_shader_derivatives
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_cooperative_matrix
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_copy_commands2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_create_renderpass2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dedicated_allocation
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_deferred_host_operations
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_clamp_zero_one
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_stencil_resolve
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_descriptor_update_template
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_device_group
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_draw_indirect_count
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_driver_properties
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering_local_read
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence_fd
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory_fd
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore_fd
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_format_feature_flags2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_fragment_shader_barycentric
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_fragment_shading_rate
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_get_memory_requirements2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_global_priority
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_image_format_list
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_imageless_framebuffer
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_incremental_present
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_index_type_uint8
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_line_rasterization
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_load_store_op_none
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance1
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance2
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance3
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance4
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance5
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance6
+[2026.12.02-02.58.27:195][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance7
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance8
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_map_memory2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_multiview
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_binary
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_executable_properties
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_library
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_id
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_wait
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_push_descriptor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_query
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_maintenance1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_pipeline
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_position_fetch
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_relaxed_block_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_mirror_clamp_to_edge
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_ycbcr_conversion
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_separate_depth_stencil_layouts
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_atomic_int64
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_bfloat16
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_clock
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_draw_parameters
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_expect_assume
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float16_int8
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_integer_dot_product
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_maximal_reconvergence
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_non_semantic_info
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_quad_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_relaxed_extended_instruction
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_extended_types
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_rotate
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_uniform_control_flow
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_terminate_invocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shared_presentable_image
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_spirv_1_4
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_storage_buffer_storage_class
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain_mutable_format
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_synchronization2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_timeline_semaphore
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_uniform_buffer_standard_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_variable_pointers
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vertex_attribute_divisor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_av1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_h264
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_h265
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_queue
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_vp9
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_av1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_h264
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_h265
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_quantization_map
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_queue
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_maintenance1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_maintenance2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_queue
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vulkan_memory_model
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_workgroup_memory_explicit_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_zero_initialize_workgroup_memory
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_clip_space_w_scaling
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cluster_acceleration_structure
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_compute_shader_derivatives
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cooperative_matrix
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cooperative_matrix2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cooperative_vector
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_copy_memory_indirect
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_corner_sampled_image
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_coverage_reduction_mode
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cuda_kernel_launch
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_dedicated_allocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_dedicated_allocation_image_aliasing
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_descriptor_pool_overallocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_diagnostic_checkpoints
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_diagnostics_config
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_generated_commands
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_generated_commands_compute
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_disk_cache_utils
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_extended_sparse_address_space
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fill_rectangle
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fragment_coverage_to_color
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fragment_shader_barycentric
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fragment_shading_rate_enums
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_framebuffer_mixed_samples
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_geometry_shader_passthrough
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_inherited_viewport_scissor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_internal_nvpresent
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_linear_color_attachment
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_low_latency
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_low_latency2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_memory_decompression
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_mesh_shader
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_optical_flow
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_partitioned_acceleration_structure
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_present_metering
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_raw_access_chains
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing_invocation_reorder
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing_linear_swept_spheres
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing_motion_blur
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_representative_fragment_test
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_sample_mask_override_coverage
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_scissor_exclusive
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_atomic_float16_vector
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_image_footprint
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_sm_builtins
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_subgroup_partitioned
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shading_rate_image
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_viewport_array2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_viewport_swizzle
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NVX_binary_import
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NVX_image_view_handle
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NVX_multiview_per_view_attributes
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: Device 1: NVIDIA RTX 2000 Ada Generation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: - API 1.4.312(0x404138) Driver 0x912c8100 VendorId 0x10de
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: - DeviceID 0x28b0 Type Discrete GPU
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: - Max Descriptor Sets Bound 32 Timestamps 1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: - Device Properties driverName: NVIDIA
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: - Device Properties driverInfo: 580.178.04
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device layer VK_LAYER_MESA_device_select
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_AMD_buffer_marker
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_4444_formats
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_dynamic_state
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_blend_operation_advanced
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_border_color_swizzle
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_buffer_device_address
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_calibrated_timestamps
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_color_write_enable
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conditional_rendering
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conservative_rasterization
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_custom_border_color
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_bias_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clamp_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clamp_zero_one
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_enable
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_range_unrestricted
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_buffer
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_indexing
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_address_binding_report
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_fault
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_generated_commands
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_discard_rectangles
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_display_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_dynamic_rendering_unused_attachments
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state3
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_dma_buf
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_host
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_fragment_shader_interlock
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_global_priority
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_global_priority_query
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_graphics_pipeline_library
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_image_copy
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_query_reset
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_2d_view_of_3d
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_drm_format_modifier
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_robustness
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_sliced_view_of_3d
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_view_min_lod
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_index_type_uint8
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_inline_uniform_block
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_legacy_vertex_attributes
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_line_rasterization
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_load_store_op_none
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_map_memory_placed
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_budget
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_priority
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mesh_shader
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_multi_draw
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mutable_descriptor_type
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_nested_command_buffer
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_non_seamless_cube_map
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_opacity_micromap
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pageable_device_local_memory
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pci_bus_info
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_physical_device_drm
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_cache_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_feedback
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_library_group_handles
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_robustness
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_post_depth_coverage
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_present_mode_fifo_latest_ready
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitive_topology_list_restart
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitives_generated_query
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_private_data
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_provoking_vertex
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_queue_family_foreign
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_robustness2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sample_locations
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sampler_filter_minmax
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_scalar_block_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_separate_stencil_usage
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_atomic_float
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_demote_to_helper_invocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_image_atomic_int64
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_module_identifier
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_object
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_replicated_composites
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_ballot
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_vote
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_viewport_index_layer
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_subgroup_size_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_swapchain_maintenance1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_texel_buffer_alignment
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_tooling_info
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_transform_feedback
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_attribute_divisor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_attribute_robustness
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_input_dynamic_state
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_2plane_444_formats
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_image_arrays
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_hlsl_functionality1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_user_type
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_16bit_storage
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_8bit_storage
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_acceleration_structure
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_bind_memory2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_buffer_device_address
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_calibrated_timestamps
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_compute_shader_derivatives
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_cooperative_matrix
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_copy_commands2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_create_renderpass2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dedicated_allocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_deferred_host_operations
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_clamp_zero_one
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_stencil_resolve
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_descriptor_update_template
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_device_group
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_draw_indirect_count
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_driver_properties
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering_local_read
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence_fd
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory_fd
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore_fd
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_format_feature_flags2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_fragment_shader_barycentric
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_fragment_shading_rate
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_get_memory_requirements2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_global_priority
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_image_format_list
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_imageless_framebuffer
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_incremental_present
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_index_type_uint8
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_line_rasterization
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_load_store_op_none
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance3
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance4
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance5
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance6
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance7
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance8
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_map_memory2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_multiview
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_binary
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_executable_properties
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_library
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_id
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_wait
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_push_descriptor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_query
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_maintenance1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_pipeline
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_position_fetch
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_relaxed_block_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_mirror_clamp_to_edge
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_ycbcr_conversion
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_separate_depth_stencil_layouts
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_atomic_int64
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_bfloat16
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_clock
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_draw_parameters
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_expect_assume
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float16_int8
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_integer_dot_product
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_maximal_reconvergence
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_non_semantic_info
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_quad_control
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_relaxed_extended_instruction
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_extended_types
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_rotate
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_uniform_control_flow
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_terminate_invocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shared_presentable_image
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_spirv_1_4
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_storage_buffer_storage_class
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain_mutable_format
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_synchronization2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_timeline_semaphore
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_uniform_buffer_standard_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_variable_pointers
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vertex_attribute_divisor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_av1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_h264
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_h265
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_queue
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_decode_vp9
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_av1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_h264
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_h265
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_quantization_map
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_encode_queue
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_maintenance1
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_maintenance2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_video_queue
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vulkan_memory_model
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_workgroup_memory_explicit_layout
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_zero_initialize_workgroup_memory
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_clip_space_w_scaling
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cluster_acceleration_structure
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_compute_shader_derivatives
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cooperative_matrix
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cooperative_matrix2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cooperative_vector
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_copy_memory_indirect
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_corner_sampled_image
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_coverage_reduction_mode
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_cuda_kernel_launch
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_dedicated_allocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_dedicated_allocation_image_aliasing
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_descriptor_pool_overallocation
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_diagnostic_checkpoints
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_diagnostics_config
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_generated_commands
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_device_generated_commands_compute
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_disk_cache_utils
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_extended_sparse_address_space
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fill_rectangle
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fragment_coverage_to_color
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fragment_shader_barycentric
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_fragment_shading_rate_enums
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_framebuffer_mixed_samples
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_geometry_shader_passthrough
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_inherited_viewport_scissor
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_internal_nvpresent
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_linear_color_attachment
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_low_latency
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_low_latency2
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_memory_decompression
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_mesh_shader
+[2026.12.02-02.58.27:196][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_optical_flow
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_partitioned_acceleration_structure
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_present_barrier
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_present_metering
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_raw_access_chains
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing_invocation_reorder
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_ray_tracing_motion_blur
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_representative_fragment_test
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_sample_mask_override_coverage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_scissor_exclusive
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_atomic_float16_vector
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_image_footprint
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_sm_builtins
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shader_subgroup_partitioned
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_shading_rate_image
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_viewport_array2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_viewport_swizzle
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NVX_binary_import
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NVX_image_view_handle
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NVX_multiview_per_view_attributes
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: Device 2: Intel(R) Graphics (ARL)
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - API 1.4.318(0x40413e) Driver 0x6402008 VendorId 0x8086
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - DeviceID 0x7d67 Type Integrated GPU
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - Max Descriptor Sets Bound 8 Timestamps 1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - Device Properties driverName: Intel open-source Mesa driver
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - Device Properties driverInfo: Mesa 25.2.8-0ubuntu0.24.04.2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device layer VK_LAYER_MESA_device_select
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_AMD_buffer_marker
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_4444_formats
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_dynamic_state
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_border_color_swizzle
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_buffer_device_address
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_calibrated_timestamps
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_color_write_enable
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conditional_rendering
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conservative_rasterization
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_custom_border_color
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_bias_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clamp_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clamp_zero_one
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_enable
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_buffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_indexing
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_memory_report
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_display_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_dynamic_rendering_unused_attachments
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state3
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_acquire_unmodified
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_dma_buf
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_host
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_fragment_shader_interlock
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_global_priority
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_global_priority_query
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_graphics_pipeline_library
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_hdr_metadata
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_image_copy
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_query_reset
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_2d_view_of_3d
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_drm_format_modifier
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_robustness
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_sliced_view_of_3d
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_view_min_lod
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_index_type_uint8
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_inline_uniform_block
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_legacy_dithering
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_legacy_vertex_attributes
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_line_rasterization
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_load_store_op_none
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_map_memory_placed
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_budget
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mesh_shader
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_multi_draw
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mutable_descriptor_type
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_nested_command_buffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_non_seamless_cube_map
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pci_bus_info
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_physical_device_drm
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_cache_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_feedback
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_library_group_handles
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_protected_access
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_robustness
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_post_depth_coverage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitive_topology_list_restart
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitives_generated_query
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_private_data
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_provoking_vertex
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_queue_family_foreign
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_robustness2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sample_locations
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sampler_filter_minmax
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_scalar_block_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_separate_stencil_usage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_atomic_float
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_atomic_float2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_demote_to_helper_invocation
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_image_atomic_int64
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_module_identifier
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_replicated_composites
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_stencil_export
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_ballot
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_vote
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_viewport_index_layer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_subgroup_size_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_swapchain_maintenance1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_texel_buffer_alignment
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_tooling_info
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_transform_feedback
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_attribute_divisor
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_input_dynamic_state
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_2plane_444_formats
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_image_arrays
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_decorate_string
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_hlsl_functionality1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_user_type
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_INTEL_shader_integer_functions2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_16bit_storage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_8bit_storage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_acceleration_structure
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_bind_memory2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_buffer_device_address
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_calibrated_timestamps
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_compute_shader_derivatives
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_copy_commands2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_create_renderpass2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dedicated_allocation
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_deferred_host_operations
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_clamp_zero_one
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_stencil_resolve
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_descriptor_update_template
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_device_group
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_draw_indirect_count
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_driver_properties
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering_local_read
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence_fd
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory_fd
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore_fd
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_format_feature_flags2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_fragment_shading_rate
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_get_memory_requirements2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_global_priority
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_image_format_list
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_imageless_framebuffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_incremental_present
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_index_type_uint8
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_line_rasterization
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_load_store_op_none
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance3
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance4
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance5
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance6
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance7
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance9
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_map_memory2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_multiview
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_executable_properties
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_library
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_id
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_id2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_wait
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_present_wait2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_push_descriptor
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_query
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_maintenance1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_pipeline
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_position_fetch
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_relaxed_block_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_robustness2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_mirror_clamp_to_edge
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_ycbcr_conversion
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_separate_depth_stencil_layouts
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_atomic_int64
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_clock
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_draw_parameters
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_expect_assume
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float16_int8
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_integer_dot_product
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_maximal_reconvergence
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_non_semantic_info
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_quad_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_relaxed_extended_instruction
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_extended_types
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_rotate
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_uniform_control_flow
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_terminate_invocation
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_spirv_1_4
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_storage_buffer_storage_class
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain_mutable_format
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_synchronization2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_timeline_semaphore
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_uniform_buffer_standard_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_variable_pointers
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vertex_attribute_divisor
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vulkan_memory_model
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_workgroup_memory_explicit_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_zero_initialize_workgroup_memory
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_MESA_image_alignment_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_NV_compute_shader_derivatives
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_VALVE_mutable_descriptor_type
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: Device 3: llvmpipe (LLVM 20.1.2, 256 bits)
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - API 1.4.318(0x40413e) Driver 0x6402008 VendorId 0x10005
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - DeviceID 0x0 Type CPU
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - Max Descriptor Sets Bound 8 Timestamps 1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - Device Properties driverName: llvmpipe
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: - Device Properties driverInfo: Mesa 25.2.8-0ubuntu0.24.04.2 (LLVM 20.1.2)
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device layer VK_LAYER_MESA_device_select
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_AMDX_shader_enqueue
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_ANDROID_external_memory_android_hardware_buffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_ARM_rasterization_order_attachment_access
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_4444_formats
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_dynamic_state
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_attachment_feedback_loop_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_border_color_swizzle
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_calibrated_timestamps
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_color_write_enable
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_conditional_rendering
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_custom_border_color
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_bias_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_clip_enable
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_depth_range_unrestricted
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_buffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_descriptor_indexing
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_device_generated_commands
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_dynamic_rendering_unused_attachments
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_extended_dynamic_state3
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_dma_buf
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_external_memory_host
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_fragment_shader_interlock
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_graphics_pipeline_library
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_hdr_metadata
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_image_copy
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_host_query_reset
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_2d_view_of_3d
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_robustness
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_image_sliced_view_of_3d
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_index_type_uint8
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_inline_uniform_block
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_legacy_vertex_attributes
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_line_rasterization
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_load_store_op_none
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_budget
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_memory_priority
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mesh_shader
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_multi_draw
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_multisampled_render_to_single_sampled
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_mutable_descriptor_type
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_nested_command_buffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_non_seamless_cube_map
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pageable_device_local_memory
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_cache_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_creation_feedback
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_library_group_handles
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_protected_access
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_pipeline_robustness
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_post_depth_coverage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitive_topology_list_restart
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_primitives_generated_query
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_private_data
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_provoking_vertex
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_queue_family_foreign
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_rasterization_order_attachment_access
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_robustness2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_sampler_filter_minmax
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_scalar_block_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_separate_stencil_usage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_atomic_float
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_atomic_float2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_demote_to_helper_invocation
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_image_atomic_int64
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_object
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_replicated_composites
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_stencil_export
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_ballot
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_subgroup_vote
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_shader_viewport_index_layer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_subgroup_size_control
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_swapchain_maintenance1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_texel_buffer_alignment
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_tooling_info
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_transform_feedback
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_attribute_divisor
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_vertex_input_dynamic_state
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_2plane_444_formats
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_ycbcr_image_arrays
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_EXT_zero_initialize_device_memory
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_decorate_string
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_GOOGLE_hlsl_functionality1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_16bit_storage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_8bit_storage
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_acceleration_structure
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_bind_memory2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_buffer_device_address
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_compute_shader_derivatives
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_copy_commands2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_create_renderpass2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dedicated_allocation
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_deferred_host_operations
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_depth_stencil_resolve
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_descriptor_update_template
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_device_group
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_draw_indirect_count
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_driver_properties
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_dynamic_rendering_local_read
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_fence
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_memory_fd
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_external_semaphore
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_format_feature_flags2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_get_memory_requirements2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_global_priority
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_image_format_list
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_imageless_framebuffer
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_incremental_present
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_index_type_uint8
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_line_rasterization
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_load_store_op_none
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance3
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance4
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance5
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance6
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance7
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_maintenance8
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_map_memory2
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_multiview
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_pipeline_library
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_push_descriptor
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_query
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_maintenance1
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_pipeline
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_ray_tracing_position_fetch
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_relaxed_block_layout
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_mirror_clamp_to_edge
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_sampler_ycbcr_conversion
+[2026.12.02-02.58.27:197][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_separate_depth_stencil_layouts
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_atomic_int64
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_clock
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_draw_parameters
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_expect_assume
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float16_int8
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_float_controls2
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_integer_dot_product
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_maximal_reconvergence
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_non_semantic_info
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_quad_control
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_relaxed_extended_instruction
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_extended_types
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_subgroup_rotate
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_shader_terminate_invocation
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_spirv_1_4
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_storage_buffer_storage_class
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_swapchain_mutable_format
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_synchronization2
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_timeline_semaphore
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_uniform_buffer_standard_layout
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_variable_pointers
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vertex_attribute_divisor
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_vulkan_memory_model
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_workgroup_memory_explicit_layout
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: -    Found device extension VK_KHR_zero_initialize_workgroup_memory
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Using Device 0: Geometry 1 Tessellation 1 BufferAtomic64 1
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Found 6 Queue Families
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Initializing Queue Family 0: 16 queues Gfx Compute Xfer Sparse
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Initializing Queue Family 1: 2 queues Xfer Sparse
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Skipping unnecessary Queue Family 2: 8 queues Compute Xfer Sparse
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Skipping unnecessary Queue Family 3: 1 queues Xfer Sparse
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Skipping unnecessary Queue Family 4: 1 queues Xfer Sparse
+[2026.12.02-02.58.27:198][  0]LogVulkanRHI: Display: Skipping unnecessary Queue Family 5: 1 queues Xfer Sparse
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: Using device layers
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: Using device extensions
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_driver_properties
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_get_memory_requirements2
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_dedicated_allocation
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_swapchain
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_maintenance1
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_maintenance2
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_EXT_memory_budget
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_EXT_scalar_block_layout
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_EXT_memory_priority
+[2026.12.02-02.58.27:630][  0]LogVulkanRHI: Display: * VK_KHR_shader_atomic_int64
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: * VK_KHR_image_format_list
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 2 Device Memory Heaps; Max memory allocations -1
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  0: Flags 0x1 Size 8546942976 (8151.00 MB) GPU
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  1: Flags 0x0 Size 12059559936 (11500.89 MB) 
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 5 Device Memory Types (Not unified)
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  1: Flags 0x00001 Heap  0  Local                                         
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  4: Flags 0x00007 Heap  0  Local HostVisible HostCoherent                
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  0: Flags 0x00000 Heap  1                                                
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  2: Flags 0x00006 Heap  1        HostVisible HostCoherent                
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display:  3: Flags 0x0000e Heap  1        HostVisible HostCoherent HostCached     
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: Host Allocation Percentage   0.00% -          0.00MB / 6798.375MB
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: Memory Budget
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 	         | Usage                     | Budget          | Size            |
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 	---------|---------------------------------------------------------------|
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 	 HEAP 00 |   0.00% /         0.188mb |      6798.375mb |      8151.000mb |
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 	 HEAP 01 |   0.18% /        20.266mb |     11500.893mb |     11500.893mb |
+[2026.12.02-02.58.27:631][  0]LogVulkanRHI: Display: 	---------|---------------------------------------------------------------|
+[2026.12.02-02.58.27:645][  0]LogVulkanRHI: Display: FVulkanPipelineStateCacheManager: Binary pipeline cache '../../../FSOnline/Saved/VulkanPSO.cache.10de.2d59' not found.
+[2026.12.02-02.58.27:646][  0]LogVulkanRHI: Display: Nvidia User Driver Version = 580.178
+Error [GENERAL |  | OpenXR-Loader] : RuntimeManifestFile::FindManifestFiles - failed to determine active runtime file path for this environment
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - unknown error
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - failed to load a runtime
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed to find default runtime with RuntimeInterface::LoadRuntime()
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed querying extension properties
+[2026.12.02-02.58.27:652][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-02.58.27:652][  0]LogRHI: Texture pool is 5705 MB (70% of 8151 MB)
+[2026.12.02-02.58.27:652][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2026.12.02-02.58.27:660][  0]LogShaderLibrary: Display: Using ../../../FSOnline/Content/ShaderArchive-Global-SF_VULKAN_SM5.ushaderbytecode for material shader code. Total 1868 unique shaders.
+[2026.12.02-02.58.27:660][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Global
+[2026.12.02-02.58.27:660][  0]LogShaderLibrary: Display: Logical shader library 'Global' has been created, components 1
+[2026.12.02-02.58.27:660][  0]LogTemp: Warning: Clearing the OS Cache
+[2026.12.02-02.58.27:660][  0]LogODSC: ODSC Thread active.
+[2026.12.02-02.58.27:661][  0]LogShaders: InitializeShaderTypes() begin
+[2026.12.02-02.58.27:661][  0]LogShaders: InitializeShaderTypes() end
+[2026.12.02-02.58.27:668][  0]LogPakFile: New pak file ../../../FSOnline/Content/Paks/FSOnline-LinuxNoEditor.pak added to pak precacher.
+[2026.12.02-02.58.27:682][  0]LogSlate: Using FreeType 2.10.0
+[2026.12.02-02.58.27:682][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+Error [GENERAL |  | OpenXR-Loader] : RuntimeManifestFile::FindManifestFiles - failed to determine active runtime file path for this environment
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - unknown error
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - failed to load a runtime
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed to find default runtime with RuntimeInterface::LoadRuntime()
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed querying extension properties
+[2026.12.02-02.58.27:682][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-02.58.27:706][  0]LogShaderLibrary: Display: Using ../../../FSOnline/Content/ShaderArchive-FSOnline-SF_VULKAN_SM5.ushaderbytecode for material shader code. Total 3051 unique shaders.
+[2026.12.02-02.58.27:706][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library FSOnline
+[2026.12.02-02.58.27:706][  0]LogShaderLibrary: Display: Logical shader library 'FSOnline' has been created, components 1
+[2026.12.02-02.58.27:706][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2026.12.02-02.58.27:707][  0]LogShaderLibrary: Display: Using ../../../FSOnline/Content/ShaderArchive-FSOnline-SF_VULKAN_SM5.ushaderbytecode for material shader code. Total 3051 unique shaders.
+[2026.12.02-02.58.27:707][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library FSOnline
+[2026.12.02-02.58.27:707][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2026.12.02-02.58.27:707][  0]LogRHI: Display: Failed to open default shader pipeline cache for FSOnline using shader platform 20.
+[2026.12.02-02.58.27:707][  0]LogRHI: Display: Failed to open default shader pipeline cache for FSOnline using shader platform 20.
+[2026.12.02-02.58.27:707][  0]LogInit: Using OS detected language (zh-CN).
+[2026.12.02-02.58.27:707][  0]LogInit: Using OS detected locale (zh-CN).
+[2026.12.02-02.58.27:707][  0]LogTextLocalizationManager: No localization for 'zh-CN' exists, so 'en' will be used for the language.
+[2026.12.02-02.58.27:707][  0]LogTextLocalizationManager: No localization for 'zh-CN' exists, so 'en' will be used for the locale.
+[2026.12.02-02.58.27:707][  0]LogAssetRegistry: FAssetRegistry took 0.0002 seconds to start up
+[2026.12.02-02.58.27:734][  0]LogTextLocalizationManager: Compacting localization data took   2.04ms
+[2026.12.02-02.58.27:734][  0]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2026.12.02-02.58.27:734][  0]LogPackageLocalizationCache: Processed 23 localized package path(s) for 1 prioritized culture(s) in 0.000023 seconds
+[2026.12.02-02.58.27:739][  0]LogSerialization: Display: AllowBulkDataInIoStore: 'true'
+[2026.12.02-02.58.27:739][  0]LogLinux: Selected Device Profile: [LinuxNoEditor]
+[2026.12.02-02.58.27:739][  0]LogInit: Active device profile: [0x720dea168740][0x720def584930 49] LinuxNoEditor
+[2026.12.02-02.58.27:739][  0]LogInit: Profiles: [0x720dea1682c0][0x720ea8450010 49] Linux, [0x720dea168740][0x720def584930 49] LinuxNoEditor, 
+[2026.12.02-02.58.27:745][  0]LogNetVersion: FSOnline 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 2932841355)
+[2026.12.02-02.58.27:814][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.02-02.58.27:814][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2026.12.02-02.58.27:826][  0]LogMoviePlayer: Initializing movie player
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: Requested PixelFormat 18 not supported by this swapchain! Falling back to supported swapchain format...
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: Queue Family 0: Supports Present
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: Queue Family 0: Supports Present
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: Found 4 Surface present modes:
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: - VK_PRESENT_MODE_FIFO_KHR (2)
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: - VK_PRESENT_MODE_FIFO_RELAXED_KHR (3)
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: - VK_PRESENT_MODE_IMMEDIATE_KHR (0)
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: - VkPresentModeKHR 1000361000
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Display: Selected VkPresentModeKHR mode 2
+[2026.12.02-02.58.27:840][  0]LogVulkanRHI: Creating new VK swapchain with present mode 2, format 44, color space 0, num images 3
+[2026.12.02-02.58.27:946][  0]LogTemp: StartupModule: AirSim plugin
+[2026.12.02-02.58.27:946][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: BFEFEAB4F48443E1BC459877A446D250 | Instance: CA541A599C8648A9BE929FB1ED274F11 (furinadefountain-TX-Gaming-FX608LM-FX608LM-206525).
+[2026.12.02-02.58.27:946][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2026.12.02-02.58.27:948][  0]LogUObjectArray: 15603 objects as part of root set at end of initial load.
+[2026.12.02-02.58.27:948][  0]LogUObjectArray: 2 objects are not in the root set, but can never be destroyed because they are in the DisregardForGC set.
+[2026.12.02-02.58.27:948][  0]LogUObjectAllocator: 3257784 out of 0 bytes used by permanent object pool.
+[2026.12.02-02.58.27:948][  0]LogUObjectArray: CloseDisregardForGC: 15603/15603 objects in disregard for GC pool
+[2026.12.02-02.58.27:954][  0]LogEngine: Initializing Engine...
+Error [GENERAL |  | OpenXR-Loader] : RuntimeManifestFile::FindManifestFiles - failed to determine active runtime file path for this environment
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - unknown error
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : RuntimeInterface::LoadRuntimes - failed to load a runtime
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed to find default runtime with RuntimeInterface::LoadRuntime()
+Error [GENERAL | xrEnumerateInstanceExtensionProperties | OpenXR-Loader] : Failed querying extension properties
+[2026.12.02-02.58.27:954][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2026.12.02-02.58.27:954][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2026.12.02-02.58.28:040][  0]LogInit: Initializing FReadOnlyCVARCache
+[2026.12.02-02.58.28:040][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2026.12.02-02.58.28:040][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: Audio Device Manager Initialized
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.02-02.58.28:041][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.02-02.58.28:041][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2026.12.02-02.58.28:049][  0]LogAudioMixerSDL: Display: Initialized SDL using pulseaudio platform API backend.
+[2026.12.02-02.58.28:159][  0]LogAudioMixerSDL: Opening default audio device (device index -1)
+[2026.12.02-02.58.28:164][  0]LogAudioMixer: Display: Using Audio Device Default Audio Device
+[2026.12.02-02.58.28:164][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.02-02.58.28:164][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.02-02.58.28:164][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.02-02.58.28:166][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2026.12.02-02.58.28:166][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=6, Samples=6144
+[2026.12.02-02.58.28:166][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2026.12.02-02.58.28:166][  0]LogInit: FAudioDevice initialized.
+[2026.12.02-02.58.28:167][  0]LogNetVersion: Set ProjectVersion to 2.2.0. Version Checksum will be recalculated on next use.
+[2026.12.02-02.58.28:167][  0]LogInit: Texture streaming: Enabled
+[2026.12.02-02.58.28:169][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2026.12.02-02.58.28:169][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-02.58.28:169][  0]LogInit: Display: Game Engine Initialized.
+[2026.12.02-02.58.28:169][  0]LogInit: Display: Starting Game.
+[2026.12.02-02.58.28:169][  0]LogNet: Browse: /AirSim/MainMenuLevel?Name=Player
+[2026.12.02-02.58.28:169][  0]LogLoad: LoadMap: /AirSim/MainMenuLevel?Name=Player
+[2026.12.02-02.58.28:169][  0]LogWorld: BeginTearingDown for /Temp/Untitled_0
+[2026.12.02-02.58.28:171][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-02.58.28:171][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-02.58.28:173][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.02-02.58.28:176][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.12.02-02.58.28:184][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'MainMenuLevel'.
+[2026.12.02-02.58.28:184][  0]LogAIModule: Creating AISystem for world MainMenuLevel
+[2026.12.02-02.58.28:184][  0]LogLoad: Game class is 'GameMode'
+[2026.12.02-02.58.28:185][  0]LogWorld: Bringing World /AirSim/MainMenuLevel.MainMenuLevel up for play (max tick rate 0) at 2026.12.02-10.58.28
+[2026.12.02-02.58.28:185][  0]LogWorld: Bringing up level for play took: 0.000079
+[2026.12.02-02.58.28:186][  0]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.02-02.58.28:186][  0]LogGameMode: Display: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.02-02.58.28:186][  0]LogGameState: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.02-02.58.28:186][  0]LogGameMode: Display: Match State Changed from WaitingToStart to InProgress
+[2026.12.02-02.58.28:187][  0]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(799)]!
+[2026.12.02-02.58.28:187][  0]LogGameState: Match State Changed from WaitingToStart to InProgress
+[2026.12.02-02.58.28:187][  0]LogLoad: Took 0.017628 seconds to LoadMap(/AirSim/MainMenuLevel)
+[2026.12.02-02.58.28:188][  0]LogSlate: Took 0.001094 seconds to synchronously load lazily loaded font '../../../Engine/Content/EngineFonts/Faces/RobotoBold.ufont' (160K)
+[2026.12.02-02.58.28:189][  0]LogSlate: Took 0.001117 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2026.12.02-02.58.28:197][  0]LogRHI: Display: ShaderPipelineCache: Paused Batching. 1
+[2026.12.02-02.58.28:197][  0]LogPakFile: AllPaks IndexSizes: DirectoryHashSize=278252, PathHashSize=16, EntriesSize=90112, TotalSize=368380
+[2026.12.02-02.58.28:197][  0]LogRHI: Display: ShaderPipelineCache: Resumed Batching. 0
+[2026.12.02-02.58.28:197][  0]LogRenderer: Reallocating scene render targets to support 1280x720 Format 10 NumSamples 1 (Frame:1).
+[2026.12.02-02.58.28:197][  0]LogRHI: Display: ShaderPipelineCache: Batching Resumed.
+[2026.12.02-02.58.28:197][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2026.12.02-02.58.28:197][  0]LogLoad: (Engine Initialization) Total time: 1.24 seconds
+[2026.12.02-02.58.28:226][  0]LogInit: Adding external input plugin.
+[2026.12.02-02.58.28:226][  0]LogInit: Adding external input plugin.
+[2026.12.02-02.58.28:226][  0]LogGameMode: Display: Match State Changed from InProgress to LeavingMap
+[2026.12.02-02.58.28:226][  0]LogGameState: Match State Changed from InProgress to LeavingMap
+[2026.12.02-02.58.28:226][  0]LogNet: Browse: /Game/customMap
+[2026.12.02-02.58.28:226][  0]LogLoad: LoadMap: /Game/customMap
+[2026.12.02-02.58.28:226][  0]LogWorld: BeginTearingDown for /AirSim/MainMenuLevel
+[2026.12.02-02.58.28:227][  0]LogWorld: UWorld::CleanupWorld for MainMenuLevel, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-02.58.28:227][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-02.58.28:264][  0]LogAudio: Display: Waited 36.698009 ms for audio thread.
+[2026.12.02-02.58.28:270][  0]LogAudio: Display: Waited 42.777470 ms for audio thread.
+[2026.12.02-02.58.28:271][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.02-02.58.28:272][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.12.02-02.58.28:320][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'customMap'.
+[2026.12.02-02.58.28:320][  0]LogAIModule: Creating AISystem for world customMap
+[2026.12.02-02.58.28:320][  0]LogLoad: Game class is 'AirSimGameMode'
+[2026.12.02-02.58.28:323][  0]LogWorld: Bringing World /Game/customMap.customMap up for play (max tick rate 0) at 2026.12.02-10.58.28
+[2026.12.02-02.58.28:324][  0]LogWorld: Bringing up level for play took: 0.002332
+[2026.12.02-02.58.28:327][  0]LogTemp: Warning: Loading file /home/furina-de-fountain/Document/GitHub/FSDS/maps/racetrack_dataset/track4_mirror.csv
+[2026.12.02-02.58.28:327][  0]LogBlueprintUserMessages: [custom_cones] LoadFUnixPlatformMisc::RequestExitWithStatus
+ FUnixPlatformMisc::RequestExit
+ ing file: /home/furina-de-fountain/Document/GitHub/FSDS/maps/racetrack_dataset/track4_mirror.csv
+[2026.12.02-02.58.28:331][  0]LogBlueprintUserMessages: [custom_cones] 0.0
+[2026.12.02-02.58.28:331][  0]LogTemp: Warning: x1: 318.899994, x2: 310.540009, y1: -302.489990, y2: 275.850006
+[2026.12.02-02.58.28:331][  0]LogTemp: Warning: Angle: -179.171844
+[2026.12.02-02.58.28:332][  0]LogActor: Warning: BP_CameraDirector_C /Game/customMap.customMap:PersistentLevel.CameraDirector has natively added scene component(s), but none of them were set as the actor's RootComponent - picking one arbitrarily
+[2026.12.02-02.58.28:739][  0]LogPakFile: Precache HighWater 16MB
+
+[2026.12.02-02.58.28:739][  0]LogPakFile: Precache HighWater 32MB
+
+[2026.12.02-02.58.28:739][  0]LogPawn: Error: EnableInput can only be specified on a Pawn for its Controller
+[2026.12.02-02.58.28:807][  0]LogScript: Warning: Script Msg: Attempted to access index 0 from array 'CallFunc_GetAllActorsOfClass_OutActors' of length 0 in '/AirSim/Weather/WeatherFX/WeatherActor.WeatherActor_C:ExecuteUbergraph_WeatherActor'!
+[2026.12.02-02.58.28:810][  0]r.CustomDepth = "3"
+[2026.12.02-02.58.28:810][  0]LogViewport: Display: Viewport HideCursorDuringCapture Changed, False -> True
+[2026.12.02-02.58.28:810][  0]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CaptureDuringMouseDown
+[2026.12.02-02.58.28:812][  0]LogLoad: Took 0.585604 seconds to LoadMap(/Game/customMap)
+[2026.12.02-02.58.28:812][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2026.12.02-02.58.28:921][  0]LogVulkanRHI: Creating new VK swapchain with present mode 0, format 44, color space 0, num images 3
+[2026.12.02-02.59.06:290][651]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.02-02.59.06:290][651]LogInit: Display: PreExit Game.
+[2026.12.02-02.59.06:294][651]LogWorld: BeginTearingDown for /Game/customMap
+[2026.12.02-02.59.06:295][651]LogWorld: UWorld::CleanupWorld for customMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.02-02.59.06:296][651]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.02-02.59.06:296][651]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerSDL)...
+[2026.12.02-02.59.06:296][651]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.02-02.59.06:296][651]LogAudio: Display: Audio Device unregistered from world 'customMap'.
+[2026.12.02-02.59.06:369][651]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.02-02.59.06:369][651]LogSlate: Request Window 'Formula Student Driverless Simulator Formula Student Driverless Simulator (debug) ' being destroyed
+[2026.12.02-02.59.06:376][651]LogSlate: Window 'Formula Student Driverless Simulator Formula Student Driverless Simulator (debug) ' being destroyed
+[2026.12.02-02.59.06:460][651]LogExit: Preparing to exit.
+[2026.12.02-02.59.06:460][651]LogMoviePlayer: Shutting down movie player
+[2026.12.02-02.59.06:462][651]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.02-02.59.06:467][651]LogDemo: Cleaned up 0 splitscreen connections with owner deletion
+[2026.12.02-02.59.06:468][651]LogExit: Game engine shut down
+[2026.12.02-02.59.06:495][651]LogExit: Object subsystem successfully closed.
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module AutomationController (290)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module AutomationWorker (288)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module Voice (286)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module AIModule (284)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module GameplayDebugger (283)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module NavigationSystem (281)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module WebMMediaFactory (278)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module WebMMedia (276)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module OpenXRInput (274)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module WmfMediaFactory (272)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module ImgMediaFactory (270)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module AvfMediaFactory (268)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module CharacterAI (266)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module PlanarCut (264)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module SessionServices (262)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module LevelSequence (260)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module MovieSceneTracks (258)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module MovieScene (256)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module StreamingPauseRendering (254)
+[2026.12.02-02.59.06:506][651]LogModuleManager: Shutting down and abandoning module ImageWriteQueue (252)
+[2026.12.02-02.59.06:507][651]LogModuleManager: Shutting down and abandoning module ProfilerService (250)
+[2026.12.02-02.59.06:634][651]LogModuleManager: Shutting down and abandoning module TaskGraph (248)
+[2026.12.02-02.59.06:634][651]LogModuleManager: Shutting down and abandoning module Synthesis (246)
+[2026.12.02-02.59.06:634][651]LogModuleManager: Shutting down and abandoning module TakeMovieScene (244)
+[2026.12.02-02.59.06:634][651]LogModuleManager: Shutting down and abandoning module LiveLinkMovieScene (242)
+[2026.12.02-02.59.06:634][651]LogModuleManager: Shutting down and abandoning module LiveLinkComponents (240)
+[2026.12.02-02.59.06:634][651]LogModuleManager: Shutting down and abandoning module LiveLink (238)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module MobilePatchingUtils (236)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GooglePAD (234)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module CustomMeshComponent (232)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module CableComponent (230)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AudioCapture (228)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AssetTags (226)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ArchVisCharacter (224)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AppleImageUtils (222)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AndroidPermission (220)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ActorLayerUtilities (218)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module MediaCompositing (216)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ImgMedia (214)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module MotoSynth (212)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ChaosNiagara (210)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ProceduralMeshComponent (208)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GeometryCollectionTracks (206)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module EditableMesh (204)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module MeshConversion (202)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module DynamicMesh (200)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GeometryAlgorithms (198)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GeometricObjects (196)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module BackChannel (194)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AutomationUtils (192)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GeometryCacheTracks (190)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GeometryCache (188)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module UObjectPlugin (186)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module OodleNetworkHandlerComponent (184)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module TemplateSequence (182)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module Blocks (180)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AudioSynesthesia (178)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AudioSynesthesiaCore (176)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module SoundFields (174)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module RuntimePhysXCooking (172)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module LocationServicesBPLibrary (170)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ActorSequence (168)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module UdpMessaging (166)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module TcpMessaging (164)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ImgMediaEngine (162)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module NiagaraAnimNotifies (160)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module Niagara (158)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module NiagaraCore (156)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module FacialAnimation (154)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module SignificanceManager (152)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AnimationSharing (150)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module GameplayCameras (148)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module LightPropagationVolumeRuntime (146)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module Paper2D (144)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module AirSim (140)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module WebMMoviePlayer (138)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module NetworkReplayStreaming (136)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module PacketHandler (134)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module ClothingSystemRuntimeNv (132)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module MediaAssets (130)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module Overlay (128)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module FunctionalTesting (126)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module MessageLog (124)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module UMG (122)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module SlateReflector (120)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module Slate (118)
+[2026.12.02-02.59.06:950][651]LogModuleManager: Shutting down and abandoning module SlateCore (116)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module MRMesh (114)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module Messaging (112)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module HeadMountedDisplay (110)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module AudioMixerSDL (108)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module AudioMixerCore (107)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module SignalProcessing (106)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module Networking (102)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module Core (100)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module FieldSystemEngine (98)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module Media (96)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module MediaInfo (95)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module ImageWrapper (90)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module VulkanRHI (88)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module InputCore (86)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module Settings (84)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module PhysXCooking (82)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module Chaos (80)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module OpenXRHandTracking (78)
+[2026.12.02-02.59.06:951][651]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module OpenXRAR (76)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module AugmentedReality (75)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module OpenXRHMD (72)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module OpenXREyeTracker (70)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module LinuxDeviceProfileSelector (68)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module ExampleDeviceProfileSelector (66)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module ChunkDownloader (64)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module LauncherChunkInstaller (62)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module OnlineSubsystem (58)
+[2026.12.02-02.59.06:951][651]LogModuleManager: Shutting down and abandoning module HTTP (53)
+[2026.12.02-02.59.06:951][651]LogHttp: Display: cleaning up 0 outstanding Http requests.
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module SSL (52)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module NiagaraVertexFactories (48)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module NiagaraShader (46)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module ChaosCloth (44)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module VariantManagerContent (42)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module DatasmithContent (40)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module AISupportModule (38)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module PlatformCryptoOpenSSL (36)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module PlatformCryptoTypes (34)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module PlatformCrypto (32)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module PythonScriptPluginPreload (30)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module OodleDataCompressionFormat (28)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module RenderCore (26)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module Landscape (24)
+[2026.12.02-02.59.06:971][651]LogModuleManager: Shutting down and abandoning module SlateRHIRenderer (22)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module AnimGraphRuntime (20)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module Renderer (18)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module Engine (16)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module CoreUObject (14)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module NetworkFile (12)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module CookedIterativeFile (10)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module StreamingFile (8)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module SandboxFile (6)
+[2026.12.02-02.59.06:972][651]LogModuleManager: Shutting down and abandoning module PakFile (4)
+[2026.12.02-02.59.06:973][651]LogModuleManager: Shutting down and abandoning module RSA (3)
+[2026.12.02-02.59.06:973][651]LogContentStreaming: Display: There are 1 unreleased StreamingManagers
+[2026.12.02-02.59.07:325][651]LogExit: Exiting.
+[2026.12.02-02.59.07:325][651]LogInit: Tearing down SDL.
+[2026.12.02-02.59.07:326][651]LogCore: FUnixPlatformMisc::RequestExit(bForce=false, ReturnCode=143)
+Exiting abnormally (error code: 143)

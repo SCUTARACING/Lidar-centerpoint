@@ -1,0 +1,26 @@
+[device] cuda:1 = NVIDIA GeForce RTX 5060 Laptop GPU (sm_120)
+[data] train=2900 val=1220
+[model] pillar, params 1.93 M
+/home/furina-de-fountain/Document/GitHub/FSDS/pipeline/pillar_v2.py:85: UserWarning: index_reduce() is in beta and the API may change at any time. (Triggered internally at /pytorch/aten/src/ATen/native/cuda/Indexing.cu:1454.)
+  mx.index_reduce_(0, idx, f, "amax", include_self=True)
+[ep 01] loss=2.145 (128s)
+[ep 02] loss=1.280 (126s) | sim F1=0.545 | 20-35=0.888 35-50=0.880 50-75=0.758 || real F1=0.416
+[ep 03] loss=1.272 (122s)
+[ep 04] loss=1.268 (122s) | sim F1=0.540 | 20-35=0.762 35-50=0.807 50-75=0.622 || real F1=0.406
+[ep 05] loss=1.193 (121s)
+[ep 06] loss=1.142 (120s) | sim F1=0.551 | 20-35=0.862 35-50=0.876 50-75=0.722 || real F1=0.418
+[ep 07] loss=1.071 (118s)
+[ep 08] loss=1.003 (118s) | sim F1=0.556 | 20-35=0.764 35-50=0.771 50-75=0.640 || real F1=0.416
+[ep 09] loss=0.989 (116s)
+[ep 10] loss=0.954 (115s) | sim F1=0.556 | 20-35=0.884 35-50=0.891 50-75=0.754 || real F1=0.428
+[ep 11] loss=0.943 (115s)
+[ep 12] loss=0.913 (115s) | sim F1=0.600 | 20-35=0.913 35-50=0.909 50-75=0.760 || real F1=0.425
+[ep 13] loss=0.892 (115s)
+[ep 14] loss=0.867 (116s) | sim F1=0.554 | 20-35=0.739 35-50=0.781 50-75=0.641 || real F1=0.426
+[ep 15] loss=0.855 (114s)
+[ep 16] loss=0.846 (113s) | sim F1=0.609 | 20-35=0.896 35-50=0.901 50-75=0.765 || real F1=0.435
+[ep 17] loss=0.823 (113s)
+[ep 18] loss=0.801 (113s) | sim F1=0.625 | 20-35=0.912 35-50=0.918 50-75=0.779 || real F1=0.440
+[ep 19] loss=0.782 (113s)
+[ep 20] loss=0.782 (113s) | sim F1=0.619 | 20-35=0.912 35-50=0.917 50-75=0.778 || real F1=0.442
+[done] best F1=0.532 @ ep 18

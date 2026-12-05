@@ -1,0 +1,60 @@
+{
+ "ckpt": "runs/scn_color_tall_b/best.pth",
+ "thr": 0.4,
+ "frames": [
+  {
+   "src": "sim",
+   "frame": "track8_0031",
+   "gt": 104,
+   "tp": 83,
+   "fp": 0,
+   "fn": 21,
+   "colour": 0.988
+  },
+  {
+   "src": "sim",
+   "frame": "track9_0123",
+   "gt": 88,
+   "tp": 82,
+   "fp": 1,
+   "fn": 6,
+   "colour": 0.805
+  },
+  {
+   "src": "sim",
+   "frame": "track9_chicane_0074",
+   "gt": 86,
+   "tp": 82,
+   "fp": 0,
+   "fn": 4,
+   "colour": 0.732
+  },
+  {
+   "src": "real",
+   "frame": "000028_sweep05",
+   "gt": 42,
+   "tp": 41,
+   "fp": 4,
+   "fn": 1,
+   "colour": 0.927
+  },
+  {
+   "src": "real",
+   "frame": "000061_sweep08",
+   "gt": 41,
+   "tp": 41,
+   "fp": 4,
+   "fn": 0,
+   "colour": 0.976
+  },
+  {
+   "src": "real",
+   "frame": "000028_sweep07",
+   "gt": 40,
+   "tp": 39,
+   "fp": 3,
+   "fn": 1,
+   "colour": 0.949
+  }
+ ]
+}

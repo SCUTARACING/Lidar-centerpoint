@@ -1,0 +1,2097 @@
+{
+ "env": {
+  "python": "~/anaconda3/envs/cp/bin/python",
+  "torch": "2.4.1+cu121",
+  "spconv": "spconv-cu121 2.3.8",
+  "gpu": "RTX 2000 Ada 16 GB (sm_89)",
+  "note": "全部 GPU 训练都用这套环境；5060 (sm_120) 的回退环境见 docs/gpu_fallback.md"
+ },
+ "runs": [
+  {
+   "run": "centerpoint_pillar",
+   "path": "runs/centerpoint_pillar",
+   "scheme": "上一版 pillar 模型（0.2 m 体素，仅真实数据）",
+   "data": "dataset_kitti_1cls",
+   "status": "历史对照（§6.3）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 6.4,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": 0.7956661587946504,
+   "args": {},
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "color_head",
+   "path": "runs/color_head",
+   "scheme": "冻结检测器 + 颜色头（RPN 特征），8 轮",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "❌ 学不出颜色（特征无颜色信息，§15.3）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.3,
+     "epoch": null
+    },
+    {
+     "file": "ep1.pth",
+     "mb": 0.3,
+     "epoch": 1
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 0.3,
+     "epoch": 2
+    },
+    {
+     "file": "ep3.pth",
+     "mb": 0.3,
+     "epoch": 3
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 0.3,
+     "epoch": 4
+    },
+    {
+     "file": "ep5.pth",
+     "mb": 0.3,
+     "epoch": 5
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 0.3,
+     "epoch": 6
+    },
+    {
+     "file": "ep7.pth",
+     "mb": 0.3,
+     "epoch": 7
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 0.3,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 8,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": "label_gt",
+    "color": {
+     "thr": 0.5,
+     "real_f1": 0.8623,
+     "color_acc": 0.5282,
+     "color_n": 2361,
+     "b20_35": 0.3759,
+     "eff": null
+    },
+    "thr": 0.5,
+    "real_f1": 0.8623,
+    "real_p": 0.8072,
+    "real_r": 0.9255,
+    "b20_35": 0.3759
+   }
+  },
+  {
+   "run": "color_head_int",
+   "path": "runs/color_head_int",
+   "scheme": "冻结检测器 + 强度 BEV 颜色头（4 通道，0.4 m 栅格），8 轮",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "颜色 0.62（真实）/0.73（仿真），受限栅格；详见 §15.3",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.0,
+     "epoch": null
+    },
+    {
+     "file": "ep1.pth",
+     "mb": 0.0,
+     "epoch": 1
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 0.0,
+     "epoch": 2
+    },
+    {
+     "file": "ep3.pth",
+     "mb": 0.0,
+     "epoch": 3
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 0.0,
+     "epoch": 4
+    },
+    {
+     "file": "ep5.pth",
+     "mb": 0.0,
+     "epoch": 5
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 0.0,
+     "epoch": 6
+    },
+    {
+     "file": "ep7.pth",
+     "mb": 0.0,
+     "epoch": 7
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 0.0,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 8,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": "label_gt",
+    "color": {
+     "thr": 0.5,
+     "real_f1": 0.8628,
+     "color_acc": 0.6256,
+     "color_n": 2361,
+     "b20_35": 0.3803,
+     "eff": null
+    },
+    "thr": 0.5,
+    "real_f1": 0.8628,
+    "real_p": 0.808,
+    "real_r": 0.9255,
+    "b20_35": 0.3803
+   }
+  },
+  {
+   "run": "pillar_at128",
+   "path": "runs/pillar_at128",
+   "scheme": "pillar 主干 + 单类（v1 标签，第一版 0.22 M）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls",
+   "status": "50 系验证用（§19.2）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.9,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 0.9,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 0.9,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 0.9,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 0.9,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 0.9,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 0.9,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 0.9,
+     "epoch": 20
+    },
+    {
+     "file": "ep22.pth",
+     "mb": 0.9,
+     "epoch": 22
+    },
+    {
+     "file": "ep24.pth",
+     "mb": 0.9,
+     "epoch": 24
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 0.9,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 0.9,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 0.9,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 24,
+   "best_epoch": 18,
+   "best_f1_train": 0.70695,
+   "args": {
+    "epochs": 24,
+    "batch": 8,
+    "lr": 0.003,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti_1cls",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.15,
+    "real_f1": 0.5777,
+    "real_p": 0.5038,
+    "real_r": 0.6771,
+    "b20_35": 0.694,
+    "eff": 0.0,
+    "sim_f1_at_thr": 0.9637,
+    "sim_35_50": 0.9505,
+    "sim_50_75": 0.8887,
+    "sim_best": 0.9723,
+    "split_half": [
+     0.5761,
+     0.5793
+    ]
+   }
+  },
+  {
+   "run": "pillar_color_head",
+   "path": "runs/pillar_color_head",
+   "scheme": "A1：0.2 m 强度 BEV 颜色头（7 通道，分带强度比），8 轮",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "颜色 0.94（仿真）/0.65（真实，GT 位置）；端到端见 §19.6",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.0,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 8,
+    "batch": 8,
+    "lr": 0.003,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null,
+    "color": {
+     "thr": 0.1,
+     "real_f1": 0.0,
+     "color_acc": 0.649,
+     "color_n": 2551,
+     "b20_35": null,
+     "eff": null,
+     "at_train_eval": true
+    }
+   }
+  },
+  {
+   "run": "pillar_color_tall",
+   "path": "runs/pillar_color_tall",
+   "scheme": "pillar 主干 + 2 类头（条纹 0.19–0.30），50 系可训",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "50 系可行但真实掉点（检测 0.55 / 颜色 0.55，见 §19.5）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 3.6,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 3.6,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 3.6,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 3.6,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 3.6,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 3.6,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 3.6,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 3.6,
+     "epoch": 20
+    },
+    {
+     "file": "ep22.pth",
+     "mb": 3.6,
+     "epoch": 22
+    },
+    {
+     "file": "ep24.pth",
+     "mb": 3.6,
+     "epoch": 24
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 3.6,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 3.6,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 3.6,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 24,
+   "best_epoch": 18,
+   "best_f1_train": 0.58255,
+   "args": {
+    "epochs": 24,
+    "batch": 8,
+    "lr": 0.002,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "num_classes": 2
+   },
+   "metrics": {
+    "source": "label_gt",
+    "color": {
+     "thr": 0.5,
+     "real_f1": 0.5463,
+     "color_acc": 0.5489,
+     "color_n": 2108,
+     "b20_35": 0.1582,
+     "eff": null
+    },
+    "thr": 0.5,
+    "real_f1": 0.5463,
+    "real_p": 0.4081,
+    "real_r": 0.8263,
+    "b20_35": 0.1582
+   }
+  },
+  {
+   "run": "pillar_v2",
+   "path": "runs/pillar_v2",
+   "scheme": "pillar 主干 + 单类（0.90 M + v2 标签，未跑完）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "被 2 类训练打断（ep12）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 3.6,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 3.6,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 3.6,
+     "epoch": 12
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 3.6,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 3.6,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 3.6,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 3.6,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v2b",
+   "path": "runs/pillar_v2b",
+   "scheme": "pillar 单类 0.90 M + v2 标签（从 ep12 续训）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "50 系检测器（续训中）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 3.6,
+     "epoch": null
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 3.6,
+     "epoch": 2
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v2c",
+   "path": "runs/pillar_v2c",
+   "scheme": "pillar 单类 0.90 M + v2 标签（续训到总 ep18）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "A1 检测器：真实地图 F1 0.770 @0.35 / 20–35 m 0.586（§19.8）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 3.6,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 3.6,
+     "epoch": 10
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 3.6,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 3.6,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 3.6,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 3.6,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 10,
+   "best_epoch": 6,
+   "best_f1_train": 0.8020499999999999,
+   "args": {
+    "epochs": 10,
+    "batch": 8,
+    "lr": 0.0008,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti_1cls_v2",
+    "init": "runs/pillar_v2b/best.pth",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.35,
+    "real_f1": 0.7703,
+    "real_p": 0.761,
+    "real_r": 0.7798,
+    "b20_35": 0.5864,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.845,
+    "sim_35_50": 0.5865,
+    "sim_50_75": 0.3992,
+    "sim_best": 0.9297,
+    "split_half": [
+     0.7713,
+     0.7645
+    ]
+   }
+  },
+  {
+   "run": "pillar_v2c_color",
+   "path": "runs/pillar_v2c_color",
+   "scheme": "v2c 检测器 + 颜色头接在主干特征上（已弃用）",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "颜色 0.32/0.34（主干特征无颜色，§21.4）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 4.2,
+     "epoch": null
+    },
+    {
+     "file": "ep1.pth",
+     "mb": 4.2,
+     "epoch": 1
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 4.2,
+     "epoch": 2
+    },
+    {
+     "file": "ep3.pth",
+     "mb": 4.2,
+     "epoch": 3
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 4.2,
+     "epoch": 4
+    },
+    {
+     "file": "ep5.pth",
+     "mb": 4.2,
+     "epoch": 5
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 4.2,
+     "epoch": 6
+    },
+    {
+     "file": "ep7.pth",
+     "mb": 4.2,
+     "epoch": 7
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 4.2,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 8,
+   "best_epoch": 6,
+   "best_f1_train": 0.75285,
+   "args": {
+    "epochs": 8,
+    "batch": 8,
+    "lr": 0.001,
+    "workers": 2,
+    "eval_every": 1,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "init": "runs/pillar_v2c/best.pth",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v2c_color2",
+   "path": "runs/pillar_v2c_color2",
+   "scheme": "v2c 检测器（冻结）+ 独立强度颜色头（7 通道 0.2 m BEV）",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "仿真颜色 0.965 / 真实 0.576；检测不变（真实 F1 0.852）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 3.7,
+     "epoch": null
+    },
+    {
+     "file": "ep1.pth",
+     "mb": 3.7,
+     "epoch": 1
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 3.7,
+     "epoch": 2
+    },
+    {
+     "file": "ep3.pth",
+     "mb": 3.7,
+     "epoch": 3
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 3.7,
+     "epoch": 4
+    },
+    {
+     "file": "ep5.pth",
+     "mb": 3.7,
+     "epoch": 5
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 3.7,
+     "epoch": 6
+    },
+    {
+     "file": "ep7.pth",
+     "mb": 3.7,
+     "epoch": 7
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 3.7,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 8,
+   "best_epoch": 3,
+   "best_f1_train": 0.76275,
+   "args": {
+    "epochs": 8,
+    "batch": 8,
+    "lr": 0.001,
+    "workers": 2,
+    "eval_every": 1,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "init": "runs/pillar_v2c/best.pth",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v2d",
+   "path": "runs/pillar_v2d",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 7.7,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 7.7,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 7.7,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 7.7,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 7.7,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 7.7,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 7.7,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 7.7,
+     "epoch": 20
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 7.7,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 7.7,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 7.7,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 20,
+   "best_epoch": 18,
+   "best_f1_train": 0.5325,
+   "args": {
+    "epochs": 20,
+    "batch": 6,
+    "lr": 0.002,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti_1cls_v2",
+    "init": "",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v2e",
+   "path": "runs/pillar_v2e",
+   "scheme": "pillar v2：0.2 m 柱 + mean/max 双池化 + 1.93 M（20 轮）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "仿真 0.980/真实 0.627（§20.4，未采用）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 7.7,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 7.7,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 7.7,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 7.7,
+     "epoch": 14
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 7.7,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 7.7,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 7.7,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 7.7,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 14,
+   "best_epoch": 14,
+   "best_f1_train": 0.79645,
+   "args": {
+    "epochs": 14,
+    "batch": 6,
+    "lr": 0.0015,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti_1cls_v2",
+    "init": "/tmp/pv2_fix/best.pth",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.25,
+    "real_f1": 0.6273,
+    "real_p": 0.5504,
+    "real_r": 0.7292,
+    "b20_35": 0.6268,
+    "eff": 0.0,
+    "sim_f1_at_thr": 0.9665,
+    "sim_35_50": 0.9342,
+    "sim_50_75": 0.7465,
+    "sim_best": 0.9796,
+    "split_half": [
+     0.6088,
+     0.64
+    ]
+   }
+  },
+  {
+   "run": "pillar_v2f",
+   "path": "runs/pillar_v2f",
+   "scheme": "pillar v2 + 真实权重 3.0 + 域随机化 0.5（12 轮）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "真实 0.658，仍低于 v1（§20.4）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 7.7,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 7.7,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 7.7,
+     "epoch": 12
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 7.7,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 7.7,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 7.7,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 7.7,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 12,
+   "best_epoch": 8,
+   "best_f1_train": 0.7961499999999999,
+   "args": {
+    "epochs": 12,
+    "batch": 6,
+    "lr": 0.002,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.5,
+    "real_root": "dataset_kitti_1cls_v2",
+    "init": "",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.25,
+    "real_f1": 0.6582,
+    "real_p": 0.5672,
+    "real_r": 0.7841,
+    "b20_35": 0.5412,
+    "eff": 10.0,
+    "sim_f1_at_thr": 0.7893,
+    "sim_35_50": 0.6034,
+    "sim_50_75": 0.4137,
+    "sim_best": 0.968,
+    "split_half": [
+     0.6483,
+     0.6682
+    ]
+   }
+  },
+  {
+   "run": "pillar_v3",
+   "path": "runs/pillar_v3",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.7,
+     "epoch": null
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 34.7,
+     "epoch": 2
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v3b",
+   "path": "runs/pillar_v3b",
+   "scheme": "pillar v3：高度/BEV 双分支 + 门控融合 + ResNet/SE/FPN（20 轮）",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "真实地图 F1 0.857（SCN 的 96%），§21.5",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.7,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 34.7,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 34.7,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 34.7,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 34.7,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 34.7,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 34.7,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 34.7,
+     "epoch": 20
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 34.7,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 34.7,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 34.7,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 20,
+   "best_epoch": 10,
+   "best_f1_train": 0.8694,
+   "args": {
+    "epochs": 20,
+    "batch": 6,
+    "lr": 0.002,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "init": "",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.2,
+    "real_f1": 0.8567,
+    "real_p": 0.8471,
+    "real_r": 0.8664,
+    "b20_35": 0.6324,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.9596,
+    "sim_35_50": 0.9164,
+    "sim_50_75": 0.8718,
+    "sim_best": 0.9665,
+    "split_half": [
+     0.8521,
+     0.8589
+    ]
+   }
+  },
+  {
+   "run": "pillar_v3b_color",
+   "path": "runs/pillar_v3b_color",
+   "scheme": "pillar v3 检测器（冻结）+ 独立强度颜色头（7 通道 0.2 m）",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "仿真颜色 0.946 / 真实 0.626；检测不变",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.5,
+     "epoch": null
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 34.5,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 34.5,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 34.5,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 34.5,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 8,
+   "best_epoch": 4,
+   "best_f1_train": 0.86775,
+   "args": {
+    "epochs": 8,
+    "batch": 6,
+    "lr": 0.001,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "init": "runs/pillar_v3b/best.pth",
+    "num_classes": 1
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "scn_at128",
+   "path": "runs/scn_at128",
+   "scheme": "单类 SCN 基线（v1 标签，无 DR）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls",
+   "status": "历史基线（§6）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    }
+   ],
+   "epochs_trained": 16,
+   "best_epoch": 4,
+   "best_f1_train": 0.8604,
+   "args": {},
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.1,
+    "real_f1": 0.8095,
+    "real_p": 0.7371,
+    "real_r": 0.8976,
+    "b20_35": 0.7158,
+    "eff": 35.0,
+    "sim_f1_at_thr": 0.9805,
+    "sim_35_50": 0.9683,
+    "sim_50_75": 0.8982,
+    "sim_best": 0.9805,
+    "split_half": [
+     0.8094,
+     0.8095
+    ],
+    "bands": {
+     "sim_f1": 0.9802,
+     "sim_50_75": 0.8915,
+     "real_f1_v2": 0.7382
+    }
+   }
+  },
+  {
+   "run": "scn_at128_realft",
+   "path": "runs/scn_at128_realft",
+   "scheme": "基线 ep4 上做 real-only 微调",
+   "data": "dataset_kitti_1cls",
+   "status": "失败案例（§6.4）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": 5,
+   "best_epoch": 4,
+   "best_f1_train": 0.788,
+   "args": {},
+   "metrics": {
+    "source": "bands",
+    "bands": {
+     "sim_f1": 0.9016,
+     "sim_50_75": 0.8029,
+     "real_f1_v2": 0.6746
+    },
+    "real_f1": 0.6746,
+    "sim_50_75": 0.8029
+   }
+  },
+  {
+   "run": "scn_color",
+   "path": "runs/scn_color",
+   "scheme": "2 类（整体增益材质，§12 版），6 轮探针",
+   "data": "dataset_fsds_at128_2cls_v2 + dataset_kitti",
+   "status": "探针，已被 §13 取代",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "best_ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    }
+   ],
+   "epochs_trained": 6,
+   "best_epoch": 6,
+   "best_f1_train": 0.5884,
+   "args": {
+    "epochs": 6,
+    "batch": 8,
+    "lr": 0.003,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "only_real": false,
+    "init": "",
+    "num_classes": 2
+   },
+   "metrics": {
+    "source": null,
+    "color": {
+     "thr": 0.1,
+     "real_f1": 0.4538,
+     "color_acc": 0.7409,
+     "color_n": 2528,
+     "b20_35": null,
+     "eff": null,
+     "at_train_eval": true
+    }
+   }
+  },
+  {
+   "run": "scn_color_fsg",
+   "path": "runs/scn_color_fsg",
+   "scheme": "2 类 + FSG 分区材质（条纹 0.12–0.22）",
+   "data": "dataset_fsds_at128_fsg + dataset_kitti",
+   "status": "对照（§13.4）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "best_ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "best_ep16.pth",
+     "mb": 19.4,
+     "epoch": 16
+    },
+    {
+     "file": "best_ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep20.pth",
+     "mb": 19.4,
+     "epoch": 20
+    },
+    {
+     "file": "best_ep22.pth",
+     "mb": 19.4,
+     "epoch": 22
+    },
+    {
+     "file": "best_ep24.pth",
+     "mb": 19.4,
+     "epoch": 24
+    },
+    {
+     "file": "best_ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 19.4,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 19.4,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 19.4,
+     "epoch": 20
+    },
+    {
+     "file": "ep22.pth",
+     "mb": 19.4,
+     "epoch": 22
+    },
+    {
+     "file": "ep24.pth",
+     "mb": 19.4,
+     "epoch": 24
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 24,
+   "best_epoch": 24,
+   "best_f1_train": 0.6681,
+   "args": {
+    "epochs": 24,
+    "batch": 8,
+    "lr": 0.003,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "only_real": false,
+    "init": "",
+    "num_classes": 2
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.35,
+    "real_f1": 0.8581,
+    "real_p": 0.8775,
+    "real_r": 0.8396,
+    "b20_35": 0.5076,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.88,
+    "sim_35_50": 0.8938,
+    "sim_50_75": 0.8096,
+    "sim_best": 0.9125,
+    "split_half": [
+     0.862,
+     0.8489
+    ],
+    "color": {
+     "thr": 0.4,
+     "real_f1": 0.8966,
+     "color_acc": 0.9757,
+     "color_n": 2389,
+     "b20_35": 0.4591,
+     "eff": null
+    }
+   }
+  },
+  {
+   "run": "scn_color_tall",
+   "path": "runs/scn_color_tall",
+   "scheme": "2 类 + 条纹按真实赛道 0.19–0.30（前 12 轮）",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "中间产物",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "best_ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "scn_color_tall_b",
+   "path": "runs/scn_color_tall_b",
+   "scheme": "2 类 + 条纹 0.19–0.30（从 ep12 续训 12 轮，共 24 轮）",
+   "data": "dataset_fsds_at128_tall + dataset_kitti",
+   "status": "对照（§15.4）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "best_ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 12,
+   "best_epoch": 12,
+   "best_f1_train": 0.6941999999999999,
+   "args": {
+    "epochs": 12,
+    "batch": 8,
+    "lr": 0.001,
+    "workers": 2,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti",
+    "only_real": false,
+    "init": "runs/scn_color_tall/ep12.pth",
+    "num_classes": 2
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.4,
+    "real_f1": 0.8532,
+    "real_p": 0.8869,
+    "real_r": 0.822,
+    "b20_35": 0.5323,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.9267,
+    "sim_35_50": 0.9233,
+    "sim_50_75": 0.8397,
+    "sim_best": 0.9314,
+    "split_half": [
+     0.8587,
+     0.8477
+    ],
+    "color": {
+     "thr": 0.5,
+     "real_f1": 0.876,
+     "color_acc": 0.984,
+     "color_n": 2187,
+     "b20_35": 0.4089,
+     "eff": null
+    }
+   }
+  },
+  {
+   "run": "scn_mix",
+   "path": "runs/scn_mix",
+   "scheme": "混合微调（real:sim≈1:1, lr 1e-4，从基线 ep4 出发）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls",
+   "status": "对照（§11.5）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep1.pth",
+     "mb": 19.4,
+     "epoch": 1
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep3.pth",
+     "mb": 19.4,
+     "epoch": 3
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep1.pth",
+     "mb": 19.4,
+     "epoch": 1
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep3.pth",
+     "mb": 19.4,
+     "epoch": 3
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    }
+   ],
+   "epochs_trained": 4,
+   "best_epoch": 4,
+   "best_f1_train": 0.8115,
+   "args": {
+    "epochs": 4,
+    "batch": 8,
+    "lr": 0.0001,
+    "workers": 4,
+    "eval_every": 1,
+    "dr": 0.0,
+    "real_root": "dataset_kitti_1cls",
+    "only_real": false,
+    "init": "runs/scn_at128/best_ep4.pth"
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.3,
+    "real_f1": 0.878,
+    "real_p": 0.8815,
+    "real_r": 0.8745,
+    "b20_35": 0.5842,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.9881,
+    "sim_35_50": 0.9749,
+    "sim_50_75": 0.9263,
+    "sim_best": 0.9881,
+    "split_half": [
+     0.8799,
+     0.876
+    ],
+    "map_eval": {
+     "f1": 0.7646,
+     "20-35": 0.5943,
+     "eff": 20.0
+    },
+    "bands": {
+     "sim_f1": 0.9606,
+     "sim_50_75": 0.8533,
+     "real_f1_v2": 0.7984
+    }
+   }
+  },
+  {
+   "run": "scn_v1_dr",
+   "path": "runs/scn_v1_dr",
+   "scheme": "单类 + 域随机化（距离噪声/丢线/地面扰动）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls",
+   "status": "对照（§11.4）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "best_ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 19.4,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 19.4,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 19.4,
+     "epoch": 20
+    },
+    {
+     "file": "ep22.pth",
+     "mb": 19.4,
+     "epoch": 22
+    },
+    {
+     "file": "ep24.pth",
+     "mb": 19.4,
+     "epoch": 24
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 24,
+   "best_epoch": 18,
+   "best_f1_train": 0.81555,
+   "args": {
+    "epochs": 24,
+    "batch": 8,
+    "lr": 0.003,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 1.0,
+    "real_root": "dataset_kitti_1cls",
+    "only_real": false,
+    "init": ""
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.3,
+    "real_f1": 0.8685,
+    "real_p": 0.8517,
+    "real_r": 0.8859,
+    "b20_35": 0.6974,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.9846,
+    "sim_35_50": 0.9735,
+    "sim_50_75": 0.8893,
+    "sim_best": 0.9864,
+    "split_half": [
+     0.8719,
+     0.865
+    ],
+    "map_eval": {
+     "f1": 0.7552,
+     "20-35": 0.6456,
+     "eff": 20.0
+    },
+    "bands": {
+     "sim_f1": 0.9765,
+     "sim_50_75": 0.8788,
+     "real_f1_v2": 0.7976
+    }
+   }
+  },
+  {
+   "run": "scn_v2",
+   "path": "runs/scn_v2",
+   "scheme": "单类 + v2 标签（≥1 点可见性）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "★ 默认交付（score 0.40）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep22.pth",
+     "mb": 19.4,
+     "epoch": 22
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 19.4,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 19.4,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 19.4,
+     "epoch": 20
+    },
+    {
+     "file": "ep22.pth",
+     "mb": 19.4,
+     "epoch": 22
+    },
+    {
+     "file": "ep24.pth",
+     "mb": 19.4,
+     "epoch": 24
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 24,
+   "best_epoch": 22,
+   "best_f1_train": 0.8474999999999999,
+   "args": {
+    "epochs": 24,
+    "batch": 8,
+    "lr": 0.003,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 0.0,
+    "real_root": "dataset_kitti_1cls_v2",
+    "only_real": false,
+    "init": ""
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.4,
+    "real_f1": 0.8923,
+    "real_p": 0.8415,
+    "real_r": 0.9497,
+    "b20_35": 0.8004,
+    "eff": 35.0,
+    "sim_f1_at_thr": 0.987,
+    "sim_35_50": 0.9736,
+    "sim_50_75": 0.9019,
+    "sim_best": 0.988,
+    "split_half": [
+     0.8951,
+     0.8896
+    ],
+    "map_eval": {
+     "f1": 0.6795,
+     "20-35": 0.6382,
+     "eff": 0.0
+    },
+    "bands": {
+     "sim_f1": 0.9688,
+     "sim_50_75": 0.8795,
+     "real_f1_v2": 0.7267
+    }
+   }
+  },
+  {
+   "run": "scn_v2_dr",
+   "path": "runs/scn_v2_dr",
+   "scheme": "v2 标签 + 域随机化（叠加）",
+   "data": "dataset_fsds_at128 + dataset_kitti_1cls_v2",
+   "status": "对照，无协同（§11.4.1）",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "best_ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "best_ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "best_ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "best_map.pth",
+     "mb": 19.4,
+     "epoch": null
+    },
+    {
+     "file": "ep10.pth",
+     "mb": 19.4,
+     "epoch": 10
+    },
+    {
+     "file": "ep12.pth",
+     "mb": 19.4,
+     "epoch": 12
+    },
+    {
+     "file": "ep14.pth",
+     "mb": 19.4,
+     "epoch": 14
+    },
+    {
+     "file": "ep16.pth",
+     "mb": 19.4,
+     "epoch": 16
+    },
+    {
+     "file": "ep18.pth",
+     "mb": 19.4,
+     "epoch": 18
+    },
+    {
+     "file": "ep2.pth",
+     "mb": 19.4,
+     "epoch": 2
+    },
+    {
+     "file": "ep20.pth",
+     "mb": 19.4,
+     "epoch": 20
+    },
+    {
+     "file": "ep22.pth",
+     "mb": 19.4,
+     "epoch": 22
+    },
+    {
+     "file": "ep24.pth",
+     "mb": 19.4,
+     "epoch": 24
+    },
+    {
+     "file": "ep4.pth",
+     "mb": 19.4,
+     "epoch": 4
+    },
+    {
+     "file": "ep6.pth",
+     "mb": 19.4,
+     "epoch": 6
+    },
+    {
+     "file": "ep8.pth",
+     "mb": 19.4,
+     "epoch": 8
+    }
+   ],
+   "epochs_trained": 24,
+   "best_epoch": 6,
+   "best_f1_train": 0.8551,
+   "args": {
+    "epochs": 24,
+    "batch": 8,
+    "lr": 0.003,
+    "workers": 4,
+    "eval_every": 2,
+    "dr": 1.0,
+    "real_root": "dataset_kitti_1cls_v2",
+    "only_real": false,
+    "init": ""
+   },
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.4,
+    "real_f1": 0.8779,
+    "real_p": 0.8762,
+    "real_r": 0.8797,
+    "b20_35": 0.6895,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.9717,
+    "sim_35_50": 0.9535,
+    "sim_50_75": 0.6639,
+    "sim_best": 0.985,
+    "split_half": [
+     0.8783,
+     0.8775
+    ],
+    "map_eval": {
+     "f1": 0.6613,
+     "20-35": 0.6011,
+     "eff": 0.0
+    },
+    "bands": {
+     "sim_f1": 0.9486,
+     "sim_50_75": 0.8164,
+     "real_f1_v2": 0.7073
+    }
+   }
+  }
+ ]
+}
