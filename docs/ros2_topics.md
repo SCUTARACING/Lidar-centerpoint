@@ -1,6 +1,6 @@
 # 雷达（LiDAR）检出的 ROS 2 话题清单
 
-依据仓库 `~/Document/GitHub/yolo-ros2bag/1_lidar/src/centerpoint_fsds` 的实际代码整理
+依据仓库 `FSDS/deploy/centerpoint_fsds`（2026-12-07 从 `yolo-ros2bag` 迁入）的实际代码整理
 （`centerpoint_bridge.py` / `cone_color_node.py` / `lidar_bev_viz.py` /
 `fusion_camera_projection.py` / `fusion_bev_viz.py` 与
 `launch/centerpoint_fsds.launch.py`）。**括号里是代码中的默认值/参数名。**

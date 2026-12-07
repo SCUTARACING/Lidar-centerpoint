@@ -1,0 +1,15 @@
+/**:
+  ros__parameters:
+    detections_in: /perception/lidar/cone_detections_fsds_raw
+    detections_out:
+      - /perception/lidar/cone_detections_middle
+      - /perception/lidar/cone_detections
+    cloud_topic: /rslidar_points
+    # auto | class | intensity
+    color_mode: auto
+    stripe_ratio_threshold: 1.5
+    min_points_for_color: 3
+    max_range_for_intensity_m: 35.0
+    color_confidence_scale: 0.8
+    summary_topic: /lidar_fsds/color_summary
+    cloud_max_age_s: 1.0

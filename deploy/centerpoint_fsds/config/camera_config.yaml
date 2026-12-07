@@ -1,0 +1,30 @@
+# Camera calibration used by the fusion visualisation.
+#
+# These are the values from 2_camera/p7p_slover/config/p7p_depth.yaml, i.e. the
+# same K / [R|t] that the P7P depth solver uses.  Using the P7P calibration is
+# deliberate: the camera-plane fusion view must line up with the P7P panel.
+# 3_fusion/config/camera_config.yaml has an older principal point (cy≈45 px
+# instead of ≈325 px); that copy is kept as camera_config_3fusion.yaml for
+# reference/legacy fusion only.
+/**:
+  ros__parameters:
+    camera_width: 1624
+    camera_height: 620
+
+    intrinsic_matrix_right:
+      [920.181757, 0.000000, 809.873402,
+       0.000000, 922.549387, 324.664292,
+       0.000000, 0.000000, 1.000000]
+    extrinsic_matrix_right:
+      [-0.4599078921, -0.8879213851, -0.0089635166, -0.0518987855,
+       -0.0172178878, +0.0190098028, -0.9996710318, +0.0794720000,
+       +0.8877996818, -0.4596022642, -0.0240308891, -0.1364621208]
+
+    intrinsic_matrix_left:
+      [929.044969, 0.000000, 799.712173,
+       0.000000, 931.189948, 314.868835,
+       0.000000, 0.000000, 1.000000]
+    extrinsic_matrix_left:
+      [+0.3865571879, -0.9222287431, -0.0082271497, +0.0386810375,
+       -0.0165729220, +0.0019730697, -0.9998607129, +0.0823910000,
+       +0.9221165213, +0.3866396934, -0.0145213207, -0.0520231369]

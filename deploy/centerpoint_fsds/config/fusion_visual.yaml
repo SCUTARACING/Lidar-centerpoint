@@ -1,0 +1,18 @@
+/**:
+  ros__parameters:
+    lidar_topic: /perception/lidar/cone_detections_middle
+    camera_topic: /p7p/fused/cones
+    target_frame: rear_axle
+    use_tf: true
+    tf_timeout_s: 0.03
+    match_distance_m: 0.75
+    max_message_age_s: 0.8
+    max_range_m: 60.0
+    meters_per_pixel: 0.10
+    image_width_px: 760
+    image_height_px: 760
+    jpeg_quality: 85
+    markers_topic: /fusion_visual/bev_markers
+    image_topic: /fusion_visual/bev_fusion/compressed
+    summary_topic: /fusion_visual/summary
+    detail_topic: /lidar_fsds/summary

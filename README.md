@@ -38,6 +38,7 @@
 | `REPORT.md` | 总报告（结论 / 指标 / 复现 / 待办） |
 | `WEIGHTS.md` | **权重清单**：每次训练的方案/环境/超参/指标/权重位置（自动生成） |
 | `docs/racetrack_maps.md` | 赛道地图转换、变体、坐标约定 |
+| `deploy/centerpoint_fsds/` | **ROS 2 部署包**：桥接节点 + pillar worker + 颜色判色（权重复用 `runs/`） |
 | `docs/at128.md` | AT128 传感器建模与验证 |
 | `docs/centerpoint_contract.md` | 与部署仓库的逐项对齐表 |
 | `docs/portability.md` | **换机器/换显卡**：能不能直接跑、各架构怎么做 |
