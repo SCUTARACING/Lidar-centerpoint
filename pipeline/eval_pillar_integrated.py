@@ -51,7 +51,8 @@ def run(net, items, cfg, dev, res=0.4, batch=8, workers=2):
                     iy = int(np.floor((b[1] - cfg.pc_range[1]) / res))
                     ix = min(max(ix, 0), Ww - 1)
                     iy = min(max(iy, 0), Hh - 1)
-                    win = c[:, max(iy - 1, 0):iy + 2, max(ix - 1, 0):ix + 2].mean(axis=(1, 2))
+                    # 评估窗口：1×1（0.4 m），避免串到相邻锥桶
+                    win = c[:, iy, ix]
                     labels.append(int(np.argmax(win)))
             rows.append((p, np.asarray(labels) if labels is not None else None, gt, gcls))
     return rows
@@ -117,11 +118,12 @@ def main():
         cc = 2
     arch = ck.get("arch") or "v1"
     Base = {"v1": PillarConfig, "v2": PillarV2Config, "v3": PillarV3Config}[arch]
+    _attrs = {k: v for k, v in (ck.get("cfg") or {}).items() if k != "grid_size"}
     if arch == "v1":
         net = CenterPointPillar(Base, color_classes=cc).to(dev)
     else:
         Net = {"v2": CenterPointPillarV2, "v3": CenterPointPillarV3}[arch]
-        net = Net(type("CfgC", (Base,), {"color_classes": cc})).to(dev)
+        net = Net(type("CfgC", (Base,), {**_attrs, "color_classes": cc})).to(dev)
     net.load_state_dict(ck["model"])
     net.eval()
     print(f"[ckpt] {args.ckpt} epoch={ck.get('epoch')} color_classes={cc}")

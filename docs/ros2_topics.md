@@ -95,6 +95,8 @@ float64 color_confidence
 | `score_threshold` | `0.25`（launch 可覆盖） | 换模型必须重标 |
 | `nms_radius` / `topk` | `0.45` / `100` | 中心距 NMS、top-k |
 | `roi_min` / `roi_max` | `[-0.5,-20,-3]` / `[75.5,20,1]` | 与 `CPConfig.pc_range` 一致 |
+| **`--color-model`** | `models/cone_color_best.pth` | **锥桶级颜色分类器**（条纹/桶身强度比 + MLP）；<5 点输出 `u` |
+| `--color-radius` / `--color-min-points` | `0.2` / `5` | 取点半径、最少点数 |
 
 协议：`<u32 长度><u8 kind><payload>`，`kind 0` 点云（`<u32 n><u32 4><float32[n*4]>`），
 `kind 1` 配置 JSON，`kind 2` ping；返回 `<u32 长度><utf8 json>`。

@@ -114,14 +114,8 @@ class CenterPointPillar(nn.Module):
         if self.color_classes:
             # 颜色头**完全独立**：读原始点的 7 通道分高度强度 BEV（0.2 m），
             # 不碰检测主干，输出 2 通道颜色热图（avg-pool 到 0.4 m，与 V3 同格式）
-            from pipeline.color_head import intensity_bev_points
-            self._intensity_bev = intensity_bev_points
-            self.color_head = nn.Sequential(
-                nn.Conv2d(7, 64, 3, padding=1, bias=False), nn.BatchNorm2d(64),
-                nn.ReLU(inplace=True),
-                nn.Conv2d(64, 32, 3, padding=1, bias=False), nn.BatchNorm2d(32),
-                nn.ReLU(inplace=True),
-                nn.Conv2d(32, self.color_classes, 1))
+            from pipeline.color_head_v2 import ColorHeadV2
+            self.color_head = ColorHeadV2(nc=self.color_classes)
         self._init()
 
     def _init(self):
@@ -133,19 +127,13 @@ class CenterPointPillar(nn.Module):
             nn.init.constant_(m.bias, 0)
         nn.init.normal_(self.head.hm.weight, 0, 0.01)
         nn.init.constant_(self.head.hm.bias, -2.19)
-        if self.color_classes:
-            nn.init.normal_(self.color_head[-1].weight, 0, 0.01)
-            nn.init.constant_(self.color_head[-1].bias, -2.19)
+
 
     def forward(self, pts_list, batch_size, detach_color=True):
         bev = self.backbone(pts_list, batch_size)
         out = self.head(bev)
         if self.color_classes:
-            cols = []
-            for pts in pts_list:
-                c = self.color_head(self._intensity_bev(pts, self.cfg).unsqueeze(0))
-                cols.append(torch.nn.functional.avg_pool2d(c, 2))
-            out["color_hm"] = torch.cat(cols, 0)
+            out["color_hm"] = torch.cat([self.color_head(p, self.cfg) for p in pts_list], 0)
         return out
 
 

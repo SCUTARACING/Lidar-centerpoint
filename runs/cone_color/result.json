@@ -1,0 +1,34 @@
+{
+ "best_real": 0.691164972634871,
+ "args": {
+  "sim_root": "dataset_fsds_at128_tall",
+  "real_root": "dataset_kitti",
+  "epochs": 60,
+  "lr": 0.003,
+  "device": "auto",
+  "radius": 0.2,
+  "limit_train": 0,
+  "out": "runs/cone_color",
+  "seed": 0
+ },
+ "eval_history": [
+  {
+   "epoch": 1,
+   "sim": {
+    "all": {
+     "f1": 0.0
+    },
+    "color_acc": 0.989,
+    "color_n": 29303
+   },
+   "real": {
+    "all": {
+     "f1": 0.0
+    },
+    "color_acc": 0.691,
+    "color_n": 1279
+   }
+  }
+ ],
+ "note": "\u9525\u6876\u7ea7\u7279\u5f81\uff1b>15 \u70b9 0.869"
+}

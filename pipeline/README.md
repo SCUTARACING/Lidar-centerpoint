@@ -168,4 +168,13 @@ python3 pipeline/vis_cone_cloud.py --scene-real-frame 000027_keyframe
 | `export_fsds_map.py` | 把 cfs_vargarda8 的锥桶地图导出成 FSDS CSV（单赛道旧流程） |
 | `fsds_capture.py` / `fsds_collect_dataset.py` | 早期 64 线采数脚本（已被 `fsds_gen_dataset.py` 取代） |
 | `cpu_baseline_train.py` | 早期 CPU 弱基线（已被 GPU SCN 结果取代） |
+| `profile_color.py` | **高度剖面颜色**：10 层归一化强度 + 点数 → MLP；并从点云聚类判色（与检测解耦） |
+| `build_deploy_ckpt.py` | 把 v3b 检测 + 剖面颜色头合并成一个部署 checkpoint |
+| `train_profile_color.py` | 剖面颜色分类器训练（真实权重 1.5） |
+| `color_head_v2.py` | BEV 颜色头 v2（锥桶足印聚合 7 通道 + stride-2 卷积） |
+| `train_color_head_v2.py` | BEV 颜色头 v2 训练（冻结检测器，含 unknown 类） |
+| `point_color.py` | 点级颜色分类 + 投票；含锥桶级物理特征分类器 |
+| `train_point_color.py` / `train_cone_color.py` | 点级 / 锥桶级颜色训练 |
+| `multiframe.py` | 多帧点云配准累积（离线分析用，**未进模型**） |
+| `eval_pillar_integrated.py` | 检测 + 颜色端到端评估（1×1 采样窗、分距离/点数） |
 | `openpcdet/*.yaml` | OpenPCDet 参考配置（单类、无速度头、ROI 对齐），换到 CUDA 12.x 机器可直接用 |

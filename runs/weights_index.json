@@ -177,6 +177,40 @@
    }
   },
   {
+   "run": "cone_color",
+   "path": "runs/cone_color",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.0,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 60,
+    "lr": 0.003,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null,
+    "color": {
+     "thr": 0.1,
+     "real_f1": 0.0,
+     "color_acc": 0.691,
+     "color_n": 1279,
+     "b20_35": null,
+     "eff": null,
+     "at_train_eval": true
+    }
+   }
+  },
+  {
    "run": "pillar_at128",
    "path": "runs/pillar_at128",
    "scheme": "pillar 主干 + 单类（v1 标签，第一版 0.22 M）",
@@ -1110,6 +1144,208 @@
     "real_root": "dataset_kitti",
     "init": "runs/pillar_v3b/best.pth",
     "num_classes": 1
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v3b_color_v2",
+   "path": "runs/pillar_v3b_color_v2",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.6,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": 10,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 10,
+    "batch": 8,
+    "lr": 0.002,
+    "workers": 2,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v3b_color_v3",
+   "path": "runs/pillar_v3b_color_v3",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.5,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": 5,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 10,
+    "batch": 8,
+    "lr": 0.002,
+    "workers": 2,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v3b_color_v4",
+   "path": "runs/pillar_v3b_color_v4",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.5,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": 10,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 10,
+    "batch": 8,
+    "lr": 0.002,
+    "workers": 2,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v3b_color_v5",
+   "path": "runs/pillar_v3b_color_v5",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.5,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": 3,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 10,
+    "batch": 8,
+    "lr": 0.002,
+    "workers": 2,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null
+   }
+  },
+  {
+   "run": "pillar_v3b_profile",
+   "path": "runs/pillar_v3b_profile",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 34.4,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {},
+   "metrics": {
+    "source": "map_gt",
+    "thr": 0.2,
+    "real_f1": 0.8567,
+    "real_p": 0.8471,
+    "real_r": 0.8664,
+    "b20_35": 0.6324,
+    "eff": 20.0,
+    "sim_f1_at_thr": 0.9596,
+    "sim_35_50": 0.9164,
+    "sim_50_75": 0.8718,
+    "sim_best": 0.9665,
+    "split_half": [
+     0.8521,
+     0.8589
+    ]
+   }
+  },
+  {
+   "run": "point_color_v3b",
+   "path": "runs/point_color_v3b",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.0,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": 8,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 8,
+    "lr": 0.003,
+    "real_root": "dataset_kitti"
+   },
+   "metrics": {
+    "source": null,
+    "color": {
+     "thr": 0.1,
+     "real_f1": 0.0,
+     "color_acc": 0.633,
+     "color_n": 2551,
+     "b20_35": null,
+     "eff": null,
+     "at_train_eval": true
+    }
+   }
+  },
+  {
+   "run": "profile_color",
+   "path": "runs/profile_color",
+   "scheme": "（未登记）",
+   "data": "?",
+   "status": "?",
+   "weights": [
+    {
+     "file": "best.pth",
+     "mb": 0.0,
+     "epoch": null
+    }
+   ],
+   "epochs_trained": null,
+   "best_epoch": null,
+   "best_f1_train": null,
+   "args": {
+    "epochs": 80,
+    "lr": 0.003,
+    "real_root": "dataset_kitti"
    },
    "metrics": {
     "source": null

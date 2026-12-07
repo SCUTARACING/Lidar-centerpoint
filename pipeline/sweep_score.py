@@ -191,8 +191,8 @@ def main():
         from pipeline.pillar_v3 import CenterPointPillarV3, PillarV3Config
         _arch = ck.get("arch") or "v1"
         _Base = {"v1": PillarConfig, "v2": PillarV2Config, "v3": PillarV3Config}[_arch]
-        _Cfg = (_Base if _ncls == 1
-                else type("CfgP", (_Base,), {"num_classes": _ncls}))
+        _attrs = {k: v for k, v in (ck.get("cfg") or {}).items() if k != "grid_size"}
+        _Cfg = type("CfgP", (_Base,), {**_attrs, "num_classes": _ncls})
         _Net = {"v1": CenterPointPillar, "v2": CenterPointPillarV2,
                 "v3": CenterPointPillarV3}[_arch]
         net = _Net(_Cfg).to(args.device)

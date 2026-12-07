@@ -1,0 +1,14 @@
+{
+ "best_real": 0.7709954936501434,
+ "args": {
+  "sim_root": "dataset_fsds_at128_tall",
+  "real_root": "dataset_kitti",
+  "n_layers": 10,
+  "epochs": 80,
+  "lr": 0.003,
+  "device": "auto",
+  "radius": 0.25,
+  "out": "runs/profile_color",
+  "seed": 0
+ }
+}

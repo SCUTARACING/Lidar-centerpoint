@@ -69,6 +69,7 @@ def resolve_device(spec="auto", verbose=True, require_spconv=True):
     else:
         order = [int(spec.split(":")[-1]) if ":" in spec else int(spec)]
 
+    order = [i for i in order if 0 <= i < n] or list(range(n))
     tried = []
     for idx in order:
         tried.append((idx, caps[idx]))

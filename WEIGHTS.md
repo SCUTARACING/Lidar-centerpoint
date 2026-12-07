@@ -23,6 +23,7 @@
 | `centerpoint_pillar` | 上一版 pillar 模型（0.2 m 体素，仅真实数据） | — | `best.pth` | — | — | — | — | — | 历史对照（§6.3） |
 | `color_head` | 冻结检测器 + 颜色头（RPN 特征），8 轮 | 8 | `best.pth …` | 0.862 | 0.50 | 0.376 | — | 0.528 | ❌ 学不出颜色（特征无颜色信息，§15.3） |
 | `color_head_int` | 冻结检测器 + 强度 BEV 颜色头（4 通道，0.4 m 栅格），8 轮 | 8 | `best.pth …` | 0.863 | 0.50 | 0.380 | — | 0.626 | 颜色 0.62（真实）/0.73（仿真），受限栅格；详见 §15.3 |
+| `cone_color` | （未登记） | — | `best.pth` | — | — | — | — | 0.691 | ? |
 | `pillar_at128` | pillar 主干 + 单类（v1 标签，第一版 0.22 M） | 24 | `best.pth …` | 0.578 | 0.15 | 0.694 | 0.889 | — | 50 系验证用（§19.2） |
 | `pillar_color_head` | A1：0.2 m 强度 BEV 颜色头（7 通道，分带强度比），8 轮 | — | `best.pth` | — | — | — | — | 0.649 | 颜色 0.94（仿真）/0.65（真实，GT 位置）；端到端见 §19.6 |
 | `pillar_color_tall` | pillar 主干 + 2 类头（条纹 0.19–0.30），50 系可训 | 24 | `best.pth …` | 0.546 | 0.50 | 0.158 | — | 0.549 | 50 系可行但真实掉点（检测 0.55 / 颜色 0.55，见 §19.5） |
@@ -37,6 +38,13 @@
 | `pillar_v3` | （未登记） | — | `best.pth …` | — | — | — | — | — | ? |
 | `pillar_v3b` | pillar v3：高度/BEV 双分支 + 门控融合 + ResNet/SE/FPN（20 轮） | 20 | `best.pth …` | 0.857 | 0.20 | 0.632 | 0.872 | — | 真实地图 F1 0.857（SCN 的 96%），§21.5 |
 | `pillar_v3b_color` | pillar v3 检测器（冻结）+ 独立强度颜色头（7 通道 0.2 m） | 8 | `best.pth …` | — | — | — | — | — | 仿真颜色 0.946 / 真实 0.626；检测不变 |
+| `pillar_v3b_color_v2` | （未登记） | 10 | `best.pth` | — | — | — | — | — | ? |
+| `pillar_v3b_color_v3` | （未登记） | 5 | `best.pth` | — | — | — | — | — | ? |
+| `pillar_v3b_color_v4` | （未登记） | 10 | `best.pth` | — | — | — | — | — | ? |
+| `pillar_v3b_color_v5` | （未登记） | 3 | `best.pth` | — | — | — | — | — | ? |
+| `pillar_v3b_profile` | （未登记） | — | `best.pth` | 0.857 | 0.20 | 0.632 | 0.872 | — | ? |
+| `point_color_v3b` | （未登记） | 8 | `best.pth` | — | — | — | — | 0.633 | ? |
+| `profile_color` | （未登记） | — | `best.pth` | — | — | — | — | — | ? |
 | `scn_at128` | 单类 SCN 基线（v1 标签，无 DR） | 16 | `best.pth …` | 0.809 | 0.10 | 0.716 | 0.898 | — | 历史基线（§6） |
 | `scn_at128_realft` | 基线 ep4 上做 real-only 微调 | 5 | `best.pth` | 0.675* | — | — | 0.803 | — | 失败案例（§6.4） |
 | `scn_color` | 2 类（整体增益材质，§12 版），6 轮探针 | 6 | `best.pth …` | — | — | — | — | 0.741 | 探针，已被 §13 取代 |
@@ -79,6 +87,16 @@
 - **权重**：`best.pth`, `ep1.pth`(ep1), `ep2.pth`(ep2), `ep3.pth`(ep3), `ep4.pth`(ep4), `ep5.pth`(ep5) …共 9 个
 - **真实（标签 GT，匹配 0.40 m）**：thr 0.50 → F1 **0.863** (P 0.808 / R 0.925), 20–35 m 0.380
 - **颜色**：thr 0.50 → 准确率 **0.626** (n=2361, 随机 0.52)
+
+### cone_color
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/cone_color`
+- **超参**：epochs=60, lr=0.003, real_root=dataset_kitti
+- **权重**：`best.pth`
+- **颜色**：thr 0.10 → 准确率 **0.691** (n=1279, 随机 0.52)（训练内评估，阈值 0.1）
 
 ### pillar_at128
 
@@ -230,6 +248,77 @@
 - **超参**：epochs=8, batch=6, lr=0.001, workers=2, eval_every=2, dr=0.0, real_root=dataset_kitti, init=runs/pillar_v3b/best.pth, num_classes=1
 - **训练**：8 轮，训练内 best ep4 (mean sim/real F1=0.868)
 - **权重**：`best.pth`, `ep2.pth`(ep2), `ep4.pth`(ep4), `ep6.pth`(ep6), `ep8.pth`(ep8)
+
+### pillar_v3b_color_v2
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/pillar_v3b_color_v2`
+- **超参**：epochs=10, batch=8, lr=0.002, workers=2, real_root=dataset_kitti
+- **训练**：10 轮
+- **权重**：`best.pth`
+
+### pillar_v3b_color_v3
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/pillar_v3b_color_v3`
+- **超参**：epochs=10, batch=8, lr=0.002, workers=2, real_root=dataset_kitti
+- **训练**：5 轮
+- **权重**：`best.pth`
+
+### pillar_v3b_color_v4
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/pillar_v3b_color_v4`
+- **超参**：epochs=10, batch=8, lr=0.002, workers=2, real_root=dataset_kitti
+- **训练**：10 轮
+- **权重**：`best.pth`
+
+### pillar_v3b_color_v5
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/pillar_v3b_color_v5`
+- **超参**：epochs=10, batch=8, lr=0.002, workers=2, real_root=dataset_kitti
+- **训练**：3 轮
+- **权重**：`best.pth`
+
+### pillar_v3b_profile
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/pillar_v3b_profile`
+- **权重**：`best.pth`
+- **真实（地图 GT，匹配 0.40 m）**：thr 0.20 → F1 **0.857** (P 0.847 / R 0.866), 20–35 m 0.632, 有效距离 20 m
+- **仿真（未见赛道，匹配 0.50 m）**：同阈值 F1 0.960，35–50 m 0.916，50–75 m 0.872；该模型自身最优 0.967
+- **分半验证（阈值泛化）**：[0.852, 0.859]
+
+### point_color_v3b
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/point_color_v3b`
+- **超参**：epochs=8, lr=0.003, real_root=dataset_kitti
+- **训练**：8 轮
+- **权重**：`best.pth`
+- **颜色**：thr 0.10 → 准确率 **0.633** (n=2551, 随机 0.52)（训练内评估，阈值 0.1）
+
+### profile_color
+
+- **方案**：（未登记）
+- **数据**：`?`
+- **状态**：?
+- **目录**：`runs/profile_color`
+- **超参**：epochs=80, lr=0.003, real_root=dataset_kitti
+- **权重**：`best.pth`
 
 ### scn_at128
 

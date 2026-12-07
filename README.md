@@ -44,6 +44,8 @@
 | `docs/model_io_spec.md` | **模型输入/输出契约**（强制）：键名/形状/解码/权重格式/改造规则 |
 | `docs/ros2_topics.md` | **雷达检出的 ROS 2 话题清单**：订阅/发布/消息结构/启动方式 |
 | `docs/datasets.md` | **数据集清单**：目录/帧数/标签口径/各模型用到哪些 |
+| `docs/color_head_review.md` | **颜色头复盘**：锥顶丢弃/峰值稀释等 8 个问题与改进 |
+| `docs/color_head_review.md` | **颜色头复盘**：锥顶丢弃/峰值稀释等 8 个问题与改进方案 |
 | `pipeline/check_model_io.py` | 按契约自检（新模型合入前必须通过） |
 | `maps/racetrack_dataset/` | FSDS 地图 CSV、中心线、meta |
 | `dataset_fsds_at128/` | 仿真数据集（KITTI 风格 + 每帧 meta） |

@@ -194,14 +194,16 @@ class CenterPointPillarV3(nn.Module):
         self.head = CenterHead(self.backbone.out_ch, 64, self.num_classes)
         # 通用颜色头：**完全独立**，读原始点的 7 通道分高度强度 BEV（0.2 m），
         # 不经检测主干、不回传梯度；输出 avg-pool 到 0.4 m，与检测头同分辨率
-        from pipeline.color_head import intensity_bev_points
-        self._intensity_bev = intensity_bev_points
-        self.color_head = nn.Sequential(
-            nn.Conv2d(7, 64, 3, padding=1, bias=False), nn.BatchNorm2d(64),
-            nn.ReLU(inplace=True),
-            nn.Conv2d(64, 32, 3, padding=1, bias=False), nn.BatchNorm2d(32),
-            nn.ReLU(inplace=True),
-            nn.Conv2d(32, self.color_classes, 1))
+        self.color_mode = str(getattr(cfg, "color_head", "dense"))
+        if self.color_mode == "profile":
+            # 高度剖面颜色头：作为子模块挂在模型里，但只读原始点云（与检测解耦）
+            from pipeline.profile_color import ProfileColorHead
+            self.color_clf = ProfileColorHead.cold_start(
+                n=int(getattr(cfg, "color_n_layers", 10)),
+                radius=float(getattr(cfg, "color_radius", 0.25)))
+        else:
+            from pipeline.color_head_v2 import ColorHeadV2
+            self.color_head = ColorHeadV2(nc=self.color_classes)
         self._init()
 
     def _init(self):
@@ -213,8 +215,7 @@ class CenterPointPillarV3(nn.Module):
             nn.init.constant_(m.bias, 0)
         nn.init.normal_(self.head.hm.weight, 0, 0.01)
         nn.init.constant_(self.head.hm.bias, -2.19)
-        nn.init.normal_(self.color_head[-1].weight, 0, 0.01)
-        nn.init.constant_(self.color_head[-1].bias, -2.19)
+
 
     def forward(self, pts_list, batch_size, detach_color=True):
         """detach_color=True 时颜色头只读特征、不回传梯度 —— 颜色学习不会扰动
@@ -227,12 +228,14 @@ class CenterPointPillarV3(nn.Module):
             bev[b], hgt[b] = voxelize_inputs(pts, self.cfg)
         feat = self.backbone(bev, hgt)
         out = self.head(feat)
-        cols = []
-        for p in pts_list:
-            c = self.color_head(self._intensity_bev(p, self.cfg).unsqueeze(0))
-            cols.append(F.avg_pool2d(c, 2))
-        out["color_hm"] = torch.cat(cols, 0)
+        # 颜色头：只读原始点云，与 feat（检测特征）完全无关
+        if self.color_classes > 0 and self.color_mode != "profile":
+            out["color_hm"] = torch.cat([self.color_head(p, self.cfg) for p in pts_list], 0)
         return out
+
+    def classify_cloud(self, pts):
+        """与检测**解耦**的颜色接口：点云 -> [(x, y, colour, conf, n)]."""
+        return self.color_clf.classify_cloud(pts)
 
 
 if __name__ == "__main__":
