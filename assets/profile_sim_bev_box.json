@@ -1,0 +1,46 @@
+{
+ "ckpt": "runs/pillar_v3b_profile/best.pth",
+ "thr": 0.15,
+ "color_source": "box",
+ "frames": [
+  {
+   "gt": 55,
+   "tp": 54,
+   "fp": 0,
+   "fn": 1,
+   "colour_ok": 28,
+   "colour_n": 28,
+   "unknown": 26,
+   "frame": "track9_0028"
+  },
+  {
+   "gt": 74,
+   "tp": 74,
+   "fp": 0,
+   "fn": 0,
+   "colour_ok": 35,
+   "colour_n": 36,
+   "unknown": 38,
+   "frame": "track7_mirror_0031"
+  },
+  {
+   "gt": 62,
+   "tp": 62,
+   "fp": 0,
+   "fn": 0,
+   "colour_ok": 48,
+   "colour_n": 49,
+   "unknown": 13,
+   "frame": "track8_mirror_0081"
+  }
+ ],
+ "total": {
+  "gt": 191,
+  "tp": 190,
+  "fp": 0,
+  "fn": 1,
+  "colour_ok": 111,
+  "colour_n": 113,
+  "unknown": 77
+ }
+}

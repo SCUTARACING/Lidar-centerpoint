@@ -55,8 +55,8 @@ def classify_cone(net, pts, box, device="cpu", n=10, radius=0.25):
     return int(torch.argmax(p)), float(p.max())
 
 
-def cluster_cones(pts, res=0.15, z_min=0.06, z_max=0.7, min_pts=3,
-                  max_height=0.9, max_footprint=0.9):
+def cluster_cones(pts, res=0.10, z_min=0.06, z_max=0.7, min_pts=3,
+                  max_height=0.9, max_footprint=0.45, conn=4):
     """**不依赖检测框**：直接从原始点云聚类出锥桶候选（连通域），返回中心列表."""
     m = (pts[:, 2] >= z_min) & (pts[:, 2] <= z_max)
     p = pts[m]
@@ -80,12 +80,13 @@ def cluster_cones(pts, res=0.15, z_min=0.06, z_max=0.7, min_pts=3,
             parent[rb] = ra
 
     index = {tuple(k): i for i, k in enumerate(keys)}
+    nbrs = [(-1, 0), (1, 0), (0, -1), (0, 1)] if conn == 4 else \
+           [(dx, dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1) if (dx, dy) != (0, 0)]
     for (cx, cy), i in index.items():
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                j = index.get((cx + dx, cy + dy))
-                if j is not None:
-                    union(i, j)
+        for dx, dy in nbrs:
+            j = index.get((cx + dx, cy + dy))
+            if j is not None:
+                union(i, j)
     roots = np.array([find(i) for i in range(nc)])
     comp_of_cell = roots
     comp = comp_of_cell[inv]                 # 每个点所属连通域
@@ -146,7 +147,7 @@ class ProfileColorClassifier:
         return int(torch.argmax(p)), float(p.max())
 
     @torch.no_grad()
-    def classify_cloud(self, pts, res=0.15, min_pts=3, min_points_for_color=5):
+    def classify_cloud(self, pts, res=0.10, min_pts=3, min_points_for_color=5):
         out = []
         for c in cluster_cones(pts, res=res, min_pts=min_pts):
             if c["n"] < min_points_for_color:
@@ -192,7 +193,7 @@ class ProfileColorHead(nn.Module):
         return int(torch.argmax(p)), float(p.max())
 
     @torch.no_grad()
-    def classify_cloud(self, pts, res=0.15, min_pts=3, min_points_for_color=5):
+    def classify_cloud(self, pts, res=0.10, min_pts=3, min_points_for_color=5):
         out = []
         for c in cluster_cones(pts, res=res, min_pts=min_pts):
             if c["n"] < min_points_for_color:
